@@ -191,6 +191,12 @@
 "points": 84,
 "words": 3108
 },
+"https://blog.cloudflare.com/tepd-disaggregation/": {
+"code": "200",
+"hn": "51052631",
+"points": 1,
+"words": 3205
+},
 "https://blog.cloudflare.com/vinext/": {
 "code": "200",
 "hn": "47142156",
@@ -359,6 +365,12 @@
 "points": 3,
 "words": 706
 },
+"https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong": {
+"code": "200",
+"hn": "50949582",
+"points": 5,
+"words": 3029
+},
 "https://discord.com/blog/how-discord-stores-trillions-of-messages": {
 "code": "200",
 "hn": "41683293",
@@ -394,6 +406,12 @@
 "hn": null,
 "points": 0,
 "words": 0
+},
+"https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2701
 },
 "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/": {
 "code": "200",
@@ -436,6 +454,12 @@
 "hn": "36965993",
 "points": 436,
 "words": 13595
+},
+"https://eugeneyan.com/writing/public-evals": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 8324
 },
 "https://eugeneyan.com/writing/recsys-llm/": {
 "code": "200",
@@ -544,6 +568,12 @@
 "hn": "46757067",
 "points": 813,
 "words": 1673
+},
+"https://hamel.dev/blog/posts/benchmarks/": {
+"code": "200",
+"hn": "50948647",
+"points": 553,
+"words": 5479
 },
 "https://hamel.dev/blog/posts/evals-faq/": {
 "code": "200",
@@ -820,6 +850,12 @@
 "hn": "44622608",
 "points": 418,
 "words": 14320
+},
+"https://magazine.sebastianraschka.com/p/understanding-positional-embeddings": {
+"code": "200",
+"hn": "50506376",
+"points": 248,
+"words": 9357
 },
 "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms": {
 "code": "200",
@@ -1132,6 +1168,12 @@
 "hn": "7618657",
 "points": 159,
 "words": 1900
+},
+"https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/": {
+"code": "200",
+"hn": "51009936",
+"points": 1,
+"words": 1708
 },
 "https://research.google/blog/looking-back-at-speculative-decoding/": {
 "code": "200",
@@ -1492,6 +1534,12 @@
 "hn": "45215755",
 "points": 3,
 "words": 3257
+},
+"https://www.anthropic.com/research/components-of-agent-memory": {
+"code": "200",
+"hn": "50402212",
+"points": 190,
+"words": 4113
 },
 "https://www.anthropic.com/research/small-samples-poison": {
 "code": "200",

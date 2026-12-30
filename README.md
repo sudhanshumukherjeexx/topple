@@ -18,7 +18,7 @@ It is free. It has no account, no ads, and no tracking. All the text is in simpl
 - **14 units.** Each unit has a short explanation, worked code, two Python problems with tests, and a quiz.
 - **28 problems that run in the browser.** You do not install Python.
 - **A broken AI product to repair.** The [library bot](https://sudhanshumukherjeexx.github.io/topple/lab.html) gives wrong answers until you correct its search, its rules, and its tools.
-- **150 engineering posts and 40 videos.** The posts come from teams such as Anthropic, OpenAI, Meta, Pinterest, LinkedIn, Apple, and Netflix.
+- **158 engineering posts and 40 videos.** The posts come from teams such as Anthropic, OpenAI, Meta, Pinterest, LinkedIn, Apple, and Netflix.
 
 ## The units
 
@@ -83,13 +83,17 @@ Then open `http://localhost:8000`.
 
 If you find an error, please open an issue.
 
+## Keep it correct with Claude
+
+This repository has a [skill](.claude/skills/update-topple/SKILL.md) for Claude. Ask Claude to “check Topple”. It tests the code, looks for dead links and old facts, and adds the best new posts. To find dead links without Claude, run `python3 tools/check_links.py`.
+
 ## Daily update
 
 GitHub runs `.github/workflows/refresh.yml` each day. It collects new posts from 33 engineering blogs and updates the Hacker News points.
 
 ## Read more
 
-[Take Five](https://sudhanshumukherjeexx.github.io/old-news/) is the library of this project. It gives you five good things to read, from a vault of more than 800 free essays, memos, letters, and blog posts.
+[Take Five](https://sudhanshumukherjeexx.github.io/old-news/) is the library of this project. It gives you five good things to read, from a vault of more than 900 free essays, memos, letters, and blog posts.
 
 ## Credits
 

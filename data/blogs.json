@@ -2312,5 +2312,131 @@
 "min":3,
 "pts":1,
 "hn":"39934427"
+},
+{
+"by":"Hamel Husain",
+"t":"Lies, Damned Lies, and AI Benchmarks",
+"y":2026,
+"tags":[
+"evals"
+],
+"kind":"post",
+"note":"Public scores tell people which model is best. The authors open the tests and find tasks and graders that are wrong.",
+"url":"https://hamel.dev/blog/posts/benchmarks/",
+"site":"hamel.dev",
+"min":24,
+"pts":553,
+"hn":"50948647"
+},
+{
+"by":"Eugene Yan",
+"t":"Lessons from 12 Evals",
+"y":2026,
+"tags":[
+"evals",
+"agents"
+],
+"kind":"post",
+"note":"In eight of twelve public tests, the grader failed good work. Read this before you trust a score or make your own test.",
+"url":"https://eugeneyan.com/writing/public-evals",
+"site":"eugeneyan.com",
+"min":36,
+"pts":0,
+"hn":null
+},
+{
+"by":"Spotify",
+"t":"When Can You Ship on Offline Evals Alone?",
+"y":2026,
+"tags":[
+"evals",
+"production"
+],
+"kind":"post",
+"note":"A test with real users is slow. Spotify calculates when a quick test on sample prompts can replace it.",
+"url":"https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/",
+"site":"engineering.atspotify.com",
+"min":12,
+"pts":0,
+"hn":null
+},
+{
+"by":"Sebastian Raschka",
+"t":"Understanding Positional Embeddings in Modern LLMs",
+"y":2026,
+"tags":[
+"attention"
+],
+"kind":"guide",
+"note":"How does a model know the sequence of the words? He explains RoPE and other methods with pictures and code.",
+"url":"https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+"site":"magazine.sebastianraschka.com",
+"min":41,
+"pts":248,
+"hn":"50506376"
+},
+{
+"by":"Anthropic",
+"t":"The Components of Agent Memory",
+"y":2026,
+"tags":[
+"context",
+"agents"
+],
+"kind":"post",
+"note":"An agent can read its old logs and correct its own notes. The author tests which parts of a memory system help.",
+"url":"https://www.anthropic.com/research/components-of-agent-memory",
+"site":"anthropic.com",
+"min":18,
+"pts":190,
+"hn":"50402212"
+},
+{
+"by":"Cloudflare",
+"t":"Beyond Prefill-Decode: Scaling Multimodal LLMs",
+"y":2026,
+"tags":[
+"inference",
+"production"
+],
+"kind":"post",
+"note":"They moved two early steps to separate computers. The slowest requests got their first token in half the time.",
+"url":"https://blog.cloudflare.com/tepd-disaggregation/",
+"site":"blog.cloudflare.com",
+"min":14,
+"pts":1,
+"hn":"51052631"
+},
+{
+"by":"Google",
+"t":"Embedding-Free Topic Discovery in Google Shopping",
+"y":2026,
+"tags":[
+"vectors",
+"retrieval"
+],
+"kind":"research",
+"note":"You can find groups in millions of searches without vectors. A language model does it with words only.",
+"url":"https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+"site":"research.google",
+"min":7,
+"pts":1,
+"hn":"51009936"
+},
+{
+"by":"Discord",
+"t":"How Discord Sheds the Right Traffic When Things Go Wrong",
+"y":2026,
+"tags":[
+"production",
+"systems"
+],
+"kind":"post",
+"note":"When too many requests arrive, some must wait. Discord explains how to refuse the correct ones.",
+"url":"https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+"site":"discord.com",
+"min":13,
+"pts":5,
+"hn":"50949582"
 }
 ]
