@@ -1,8 +1,8 @@
-# Marbleworks
+# Topple
 
-Marbleworks is a free course about how AI works. You follow one marble through 14 machines. Each machine is one part of a language model. Then you build that part yourself.
+Topple is a free course about how AI works. In a language model, one word pushes the next, like a line of dominoes. You see the 14 parts of a model, and then you build each part yourself.
 
-- **The machine:** a 3D marble run, made with code. It works on phones, tablets, and computers.
+- **The dominoes:** a 3D scene, made with code. It works on phones, tablets, and computers.
 - **The small model:** a real language model with 935,040 weights runs in the page. You can type a sentence and see its tokens, its attention, and its next word.
 - **Course:** 14 units, from tokens to system design. Each unit has worked code and two Python problems. The problems run in the browser, and tests check them.
 - **Blogs:** 150 engineering posts from teams such as Anthropic, OpenAI, Meta, Pinterest, LinkedIn, Apple, Netflix, and Stripe.
@@ -31,12 +31,12 @@ Then open `http://localhost:8000`.
 
 | File | Contents |
 | --- | --- |
-| `machine.js` | The 3D machine, made with three.js |
+| `chain.js` | The 3D dominoes, made with three.js |
 | `mind.js` | The language model, in plain JavaScript |
 | `data/mind.json` | The weights of the model, as 8-bit numbers |
 | `tools/mind/` | The Python code that trained the model |
 | `app.js`, `style.css` | The pages |
-| `img/` | Pictures of the machine, for visitors who do not use 3D |
+| `img/` | Pictures of the dominoes, for visitors who do not use 3D |
 
 The front page uses the pictures when the visitor asks for less motion, saves data, or has no WebGL.
 

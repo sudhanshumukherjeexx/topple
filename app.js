@@ -3,8 +3,8 @@ const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [..
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';');
 const app = $('#app'), IN_CLAUDE = !!window.claude;
 let D = {}, st = {done:{}, read:{}, save:{}, code:{}, flat:{}};
-try { const o = JSON.parse((localStorage.getItem('marbleworks') || localStorage.getItem('nightschool')) || '{}'); for (const k in st) if (o[k] && typeof o[k] === 'object') st[k] = o[k]; } catch {}
-const keep = () => { try { localStorage.setItem('marbleworks', JSON.stringify(st)); } catch {} };
+try { const o = JSON.parse((localStorage.getItem('topple') || localStorage.getItem('marbleworks') || localStorage.getItem('nightschool')) || '{}'); for (const k in st) if (o[k] && typeof o[k] === 'object') st[k] = o[k]; } catch {}
+const keep = () => { try { localStorage.setItem('topple', JSON.stringify(st)); } catch {} };
 const plural = (n, w) => n.toLocaleString('en-US') + ' ' + w + (n === 1 ? '' : 's');
 const NAMES = {tokens:'Tokens', vectors:'Vectors', learning:'Learning', 'next-token':'Next token', attention:'Attention', training:'Training', inference:'Inference', retrieval:'Retrieval', evals:'Evals', agents:'Agents', context:'Context', security:'Security', production:'Production', systems:'Systems'};
 const parts = u => u.problems.length + u.quiz.length;
@@ -73,33 +73,36 @@ app.addEventListener('click', e => {
   if (p) p.outerHTML = `<iframe class="play" src="https://www.youtube-nocookie.com/embed/${esc(p.dataset.play)}?autoplay=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
 });
 
-/* ---------- the marble machine ---------- */
+/* ---------- the domino chain ---------- */
 const root = document.documentElement, calm = matchMedia('(prefers-reduced-motion:reduce)').matches, LIBRARY = window.LIBRARY_URL || '../old-news/';
 const can3D = () => { if (st.flat.on || calm || navigator.connection?.saveData) return false; try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } };
-/* [name, colour of the page, 1 = light text, what the machine shows] */
+/* [name, colour of the page, 1 = light title, what the machine shows] */
 const STOPS = [
   ['home', '#ffc52e', 0, ''],
   ['tokens', '#ffa6cd', 0, 'A model cannot read words. The blade cuts your sentence into tokens. Each token is a number.'],
-  ['vectors', '#2c50ff', 1, 'Each token becomes a place in space. Words with related meanings are near each other. A small model found these places by itself.'],
-  ['learning', '#ff5c3e', 0, 'To learn, a model rolls down a hill. The bottom is the smallest error. Each step goes a little lower.'],
-  ['next-token', '#97e3b8', 0, 'The model gives a chance to each possible next word. More marbles show a higher chance.'],
-  ['attention', '#bfa9ff', 0, 'Each word looks back at the other words. A thick arc shows more attention. These arcs are from the model in this page.'],
-  ['training', '#ff9a3c', 0, 'The wheel brings text to the model, again and again. Each turn makes the error smaller.'],
-  ['inference', '#84d0ff', 0, 'Many questions go through at the same time. Good engineers keep the tubes full.'],
-  ['retrieval', '#0c7650', 1, 'A model does not know your documents. The arm finds the correct drawer and gives the page to the model.'],
+  ['vectors', '#2c50ff', 1, 'Each token gets a place on a map. Words with related meanings stand together. The model found these places by itself.'],
+  ['learning', '#ff5c3e', 0, 'The columns show the error of a model. Each step of training makes the error smaller. The first steps are the largest.'],
+  ['next-token', '#97e3b8', 0, 'The model gives a chance to each possible next word. A high stack shows a high chance.'],
+  ['attention', '#bfa9ff', 0, 'The last word looks back at the words before it. A thick arc shows more attention. The numbers are from the model in this page.'],
+  ['training', '#ff9a3c', 0, 'The wheel brings text to the model, again and again. Each turn makes the model a little better.'],
+  ['inference', '#84d0ff', 0, 'Each chain is one question. Good engineers run many questions at the same time.'],
+  ['retrieval', '#0c7650', 1, 'A model does not know your documents. Search finds the correct tile and gives it to the model.'],
   ['evals', '#ffd04a', 0, 'Do not trust a feeling. Put each answer on the scale, and count.'],
   ['agents', '#ff6a4d', 0, 'An agent is a model in a loop. It thinks, it acts, and it looks at the result.'],
-  ['context', '#ffe3b8', 0, 'A model can hold a fixed quantity of text. When a new block goes in, the oldest block falls out.'],
-  ['security', '#2340d8', 1, 'Some text tries to control your model. Find it before it goes through.'],
+  ['context', '#ffe3b8', 0, 'A model can hold a fixed quantity of text. When a new tile goes in, the oldest tile falls out.'],
+  ['security', '#2340d8', 1, 'Some text tries to control your model. Find the black tile before it goes through.'],
   ['production', '#8fdfc4', 0, 'Real users arrive at the same time. Divide the work, and watch the gauges.'],
-  ['systems', '#ffb0d2', 0, 'One slow gear makes all the gears slow. Design the full machine, not one part.'],
+  ['systems', '#ffb0d2', 0, 'One push goes through the full system. Design all the parts together.'],
   ['end', '#ffd21f', 0, '']];
+/* a small domino. The two halves add up to n */
+const PIPS = [[], [4], [0, 8], [0, 4, 8], [0, 2, 6, 8], [0, 2, 4, 6, 8], [0, 2, 3, 5, 6, 8], [0, 2, 3, 4, 5, 6, 8]];
+const domino = n => { const h = [Math.floor(n / 2), Math.ceil(n / 2)]; return `<svg class="dom" viewBox="0 0 84 42" aria-hidden="true"><rect x="1.500" y="1.500" width="81" height="39" rx="8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M42 8v26" stroke="currentColor" stroke-width="2.500"/>${h.map((c, i) => PIPS[c].map(p => `<circle cx="${i * 41 + 11 + p % 3 * 10.500}" cy="${10.500 + Math.floor(p / 3) * 10.500}" r="3.700" fill="currentColor"/>`).join('')).join('')}</svg>`; };
 const stopOf = id => STOPS.findIndex(s => s[0] === id);
-const stage = $('#stage'), cv = $('#world'), words = $('#words');
+const stage = $('#stage'), cv = $('#world');
 let world = null, making = null, leave = () => {}, mind = null, minding = null, story = '';
 const paint = (c, light) => { root.style.setProperty('--page', c); root.classList.toggle('light', !!light); };
 const getWorld = () => making ??= (async () => {
-  const [m] = await Promise.all([import('./machine.js'), document.fonts?.load?.('40px "Bagel Fat One"').catch(() => {}), document.fonts?.load?.('600 20px Figtree').catch(() => {})]);
+  const [m] = await Promise.all([import('./chain.js'), document.fonts?.load?.('40px "Bagel Fat One"').catch(() => {}), document.fonts?.load?.('800 20px Figtree').catch(() => {})]);
   const w = m.start(cv, {data:D.start, low:matchMedia('(pointer:coarse)').matches || innerWidth < 800}); w.lost = () => { st.flat.on = 1; world = null; route(); };
   let d = null; cv.onpointerdown = e => { d = {x:e.clientX, y:e.clientY, l:e.clientX, m:0}; };
   cv.onpointermove = e => { const r = cv.getBoundingClientRect(); if (d && (e.buttons || e.pointerType === 'touch')) { const q = e.clientX - d.l; d.l = e.clientX; d.m = Math.max(d.m, Math.hypot(e.clientX - d.x, e.clientY - d.y)); if (Math.abs(e.clientX - d.x) > 8) w.drag(q / r.width * 3); } else if (e.pointerType !== 'touch') w.move(e.clientX - r.left, e.clientY - r.top); };
@@ -111,33 +114,35 @@ const show3 = m => { const d = {tokens:m.tokens(), next:m.next(), attention:m.at
 
 const NAME = i => i === 0 ? 'Start' : i === STOPS.length - 1 ? 'The library' : NAMES[STOPS[i][0]];
 function home(){
-  const n = nextUnit(), done = D.course.filter(lit).length, flat = !can3D(), last = STOPS.length - 1;
+  const n = nextUnit(), done = D.course.filter(lit).length, flat = !can3D(), last = STOPS.length - 1, total = D.course.length;
   app.innerHTML = `<div id="ride">${STOPS.map(([id, c, l, text], i) => { const u = D.course.find(x => x.id === id), pic = flat ? `<img src="img/${id}.webp" alt="" width="620" height="500" ${i > 1 ? 'loading="lazy"' : ''}>` : '';
-    const shell = b => `<section class="stop ${i ? '' : 'first'} ${l ? 'pale' : ''}" id="s-${id}" data-i="${i}" ${flat ? `style="background:${c}"` : ''}>${pic}<div class="say">${b}</div></section>`;
-    if (!i) return shell(`<h1 class="${flat ? 'giant' : 'hid'}">How AI thinks</h1><p>Follow one marble through 14 machines. Each machine is one part of a language model. Then build that part yourself.</p><p class="acts"><a class="btn full" href="#${n.id}">${done ? 'Continue' : 'Start'}: ${esc(NAMES[n.id])}</a><a class="btn" href="#course">See all units</a></p>`);
-    if (i === last) return shell(`<h2 class="${flat ? 'giant' : 'hid'}">Never stop</h2><p>The library has more than 800 essays, memos, letters, and blog posts. All are free to read, and each day has a new front page.</p><p class="acts"><a class="btn full" href="${LIBRARY}" ${IN_CLAUDE ? 'target="_blank" rel="noopener"' : ''}>Open Old News</a><a class="btn" href="#blogs">Engineering blogs</a></p>`);
+    const shell = (h, top, b) => `<section class="stop ${l ? 'pale' : ''}" id="s-${id}" data-i="${i}" ${flat ? `style="background:${c}"` : ''}><div class="col">${h}${pic}<div class="tile"><div class="cap">${top}</div>${b}</div></div></section>`;
+    if (!i) return shell('<h1><span>How AI</span> thinks</h1>', `${domino(1)}<b>A free course</b>`, `<p>One word pushes the next, like a line of dominoes. See the 14 parts of a language model. Then build each part yourself.</p><p class="acts"><a class="btn full" href="#${n.id}">${done ? 'Continue' : 'Start'}: ${esc(NAMES[n.id])}</a><a class="btn" href="#course">See all units</a></p>`);
+    if (i === last) return shell('<h2>Never stop</h2>', `${domino(12)}<b>The library</b>`, `<p>Old News has more than 800 essays, memos, letters, and blog posts. All are free to read. Each day has a new front page.</p><p class="acts"><a class="btn full" href="${LIBRARY}" ${IN_CLAUDE ? 'target="_blank" rel="noopener"' : ''}>Open Old News</a><a class="btn" href="#blogs">Engineering blogs</a></p>`);
     const play = id === 'tokens' ? `<form class="try" data-try><input id="mine" maxlength="160" autocomplete="off" aria-label="Your sentence" value="${esc(D.start.text)}"><button class="btn">Cut it</button></form>` : id === 'next-token' ? `<p class="story" aria-live="polite"><span id="story"></span></p>` : '';
-    return shell(`<h2 class="${flat ? 'giant' : 'hid'}">${NAMES[id]}</h2><p>${text}</p>${play}<p class="acts"><a class="btn full" href="#${id}">${lit(u) ? 'Open again' : 'Open this unit'}</a>${id === 'next-token' ? '<button class="btn" data-word="1">Add one token</button><button class="btn" data-word="24">Write more</button>' : ''}</p>`); }).join('')}</div>
-    <nav id="rail" aria-label="Machines">${STOPS.map(([id], i) => `<a href="#" data-go="${i}" aria-label="${NAME(i)}" title="${NAME(i)}" class="${D.course.some(u => u.id === id && lit(u)) ? 'lit' : ''}"></a>`).join('')}</nav>`;
+    return shell(`<h2>${NAMES[id]}</h2>`, `${domino(i)}<b>Unit ${i} of ${total}</b>${lit(u) ? '<span>Complete</span>' : ''}`, `<p>${text}</p>${play}<p class="acts"><a class="btn full" href="#${id}">${lit(u) ? 'Open again' : 'Open this unit'}</a>${id === 'next-token' ? '<button class="btn" data-word="1">Add one token</button><button class="btn" data-word="24">Write more</button>' : ''}</p>`); }).join('')}</div>
+    <nav id="rail" aria-label="Parts">${STOPS.map(([id], i) => `<a href="#" data-go="${i}" aria-label="${NAME(i)}" title="${NAME(i)}" class="${D.course.some(u => u.id === id && lit(u)) ? 'lit' : ''}"></a>`).join('')}</nav>`;
   const secs = $$('.stop'), rail = $$('#rail a'), off = new AbortController(), o = {signal:off.signal, passive:true};
   const setStory = () => { const e = $('#story'); if (e) e.textContent = story || D.start.text; }; setStory();
   const near = i => rail.forEach((a, k) => a.toggleAttribute('aria-current', k === i));
-  const go = i => scrollTo({top:scrollY + secs[i].getBoundingClientRect().top, behavior:calm ? 'auto' : 'smooth'});
+  const go = i => scrollTo({top:scrollY + secs[i].getBoundingClientRect().top + (secs[i].offsetHeight - innerHeight) / 2, behavior:calm ? 'auto' : 'smooth'});
   $('#rail').onclick = e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); go(+a.dataset.go); };
   $('[data-try]').onsubmit = async e => { e.preventDefault(); const b = $('button', e.target), v = $('#mine').value.trim() || D.start.text; b.disabled = true; b.textContent = 'Loading'; const m = await getMind().catch(() => null); b.disabled = false; b.textContent = 'Cut it'; if (!m) return; m.read(v); story = m.text; setStory(); show3(m); $('#mine').blur(); };
   let writing = 0; $$('[data-word]').forEach(b => b.onclick = async () => { const n = +b.dataset.word; if (writing) { writing = 0; return; } writing = n; b.disabled = n === 1; const m = await getMind().catch(() => null); b.disabled = false; if (!m) { writing = 0; return; } if (!story) story = m.text; if (n > 1) b.textContent = 'Stop'; for (let i = 0; i < n && writing && b.isConnected; i++) { const k = m.draw(); if (!k) { story += ' The end.'; m.read(D.start.text); setStory(); story = ''; break; } story += m.add(k); setStory(); if (n > 1) await new Promise(r => setTimeout(r, 130)); } writing = 0; b.textContent = n > 1 ? 'Write more' : 'Add one token'; show3(m); world?.poke(); });
   const place = () => { const c = secs.map(s => { const r = s.getBoundingClientRect(); return r.top + r.height / 2; }), y = innerHeight / 2; if (y <= c[0]) return 0; for (let i = 0; i < c.length - 1; i++) if (y < c[i + 1]) return i + (y - c[i]) / (c[i + 1] - c[i]); return c.length - 1; };
   if (flat) { paint(STOPS[0][1], 0); const tick = () => { const p = Math.round(place()); near(p); paint(STOPS[p][1], STOPS[p][2]); }; addEventListener('scroll', tick, o); tick(); root.classList.add('ride'); leave = () => { off.abort(); root.classList.remove('ride', 'light'); leave = () => {}; }; return; }
-  root.classList.add('ride'); document.body.prepend(stage); stage.className = 'on'; let on = true;
-  words.innerHTML = STOPS.map(([id, , l], i) => `<b class="${l ? 'pale' : ''}">${(i === 0 ? '<i class="j">How </i><i class="j">AI</i><i>thinks</i>' : (i === last ? ['Never', 'stop'] : NAMES[id].split(' ')).map(w => `<i>${w}</i>`).join(''))}</b>`).join('');
-  const big = $$('b', words); let W = 1, H = 1, tall = false, wP = 0;
-  const size = () => { W = stage.clientWidth; H = stage.clientHeight; const vis = innerHeight; tall = W / vis < .95; const low = vis < 520; words.className = tall ? 'tall' : ''; big.forEach((b, i) => { b.style.fontSize = '100px'; const r = b.offsetWidth, h = b.offsetHeight, f = tall ? Math.min(W * (i === 0 ? .88 : .85) / r, vis * (vis < 700 ? (i && i < last && b.children.length < 2 ? .15 : .2) : .27) / h) : Math.min(W * (i === 0 ? .5 : .6) / r, vis * (i === 0 ? (vis < 700 ? .5 : .56) : low ? .29 : vis < 760 ? .38 : .46) / h); b.style.fontSize = f * 100 + 'px'; b.style.top = (tall ? 58 : low ? 44 : 76) + 'px'; b.style.left = tall ? '4vw' : 'max(16px,5vw)'; }); slide(wP);
-    world?.view(tall ? {cx:.5, cy:(vis < 620 ? .42 : vis < 700 ? .455 : .5) * vis / H, w:.97, h:(vis < 620 ? .33 : vis < 700 ? .39 : .45) * vis / H} : {cx:low ? .7 : .68, cy:.55 * vis / H, w:low ? .5 : .57, h:(low ? .86 : .78) * vis / H}); };
-  const slide = p => { wP = p; big.forEach((b, i) => { const d = i - p, v = Math.abs(d) < .98; b.style.visibility = v ? 'visible' : 'hidden'; if (v) { const e = Math.sign(d) * Math.max(0, Math.abs(d) - .16) / .84; b.style.transform = `translate3d(${(e * W * 1.05).toFixed(1)}px,0,0)`; } }); };
-  slide(0); near(0); paint(STOPS[0][1], 0); addEventListener('scroll', () => { const p = place(); world?.scroll(p); if (!world) { slide(p); } }, o);
-  let iw = innerWidth, ih = innerHeight; addEventListener('resize', () => { if (innerWidth === iw && Math.abs(innerHeight - ih) < 120) return; iw = innerWidth; ih = innerHeight; size(); }, o); document.fonts?.ready.then(() => on && size()); size();
-  leave = () => { on = false; writing = 0; off.abort(); world?.stop(); if (world) world.onframe = null; stage.className = ''; words.innerHTML = ''; root.classList.remove('ride', 'light'); leave = () => {}; };
-  getWorld().then(w => { if (!on) return; if (!w) return route(); let was = -1; w.onframe = (p, c, l) => { slide(p); if (c !== was) { was = c; paint(c, l); } const i = Math.round(p); if (i !== w.near) { w.near = i; near(i); } }; w.near = -1; size(); w.jump(place()); w.ready = () => cv.classList.add('live'); w.go(); (window.requestIdleCallback || setTimeout)(() => { if (on) w.prepare(1); }); });
+  root.classList.add('ride', 'deep'); document.body.prepend(stage); stage.className = 'on'; let on = true, now = -1, wP = 0;
+  const cols = secs.map(s => $('.col', s));
+  /* Only one topic shows its text. Measure the free space, and put the machine there. */
+  const show = p => { wP = p; const i = Math.round(p), k = Math.abs(p - i) < .355 ? i : -1; if (k === now) return; now = k; cols.forEach((c, j) => { c.classList.toggle('on', j === k); c.classList.toggle('past', j < (k < 0 ? p : k)); }); if (k >= 0) near(k); };
+  const size = () => { const W = stage.clientWidth, H = stage.clientHeight, vis = innerHeight, tall = W / vis < .95, bar = $('#bar').offsetHeight, edge = $('#rail').getBoundingClientRect().left - 6;
+    cols.forEach(c => { const h = $('h1,h2', c), t = $('.tile', c); t.style.zoom = 1; const room = c.clientHeight - h.offsetHeight - (tall ? vis * .27 : 34), need = t.offsetHeight; if (need > room) t.style.zoom = Math.max(.76, room / need).toFixed(3); });
+    const list = cols.map(c => { const h = $('h1,h2', c), t = $('.tile', c), o = c.offsetTop, x = c.offsetLeft; let L, R, U, B; if (tall) { L = 4; R = edge; U = o + h.offsetTop + h.offsetHeight + 4; B = o + c.clientHeight - t.getBoundingClientRect().height - 10; if (!c.classList.contains('on')) B = o + c.clientHeight - t.offsetHeight * (+t.style.zoom || 1) - 10; } else { const g = document.createRange(); g.selectNodeContents(h); L = Math.max(x + c.offsetWidth, g.getBoundingClientRect().right) + 14; R = edge; U = bar + 4; B = vis - 18; } const w = Math.max(80, R - L), z = Math.max(80, B - U); return {cx:(L + w / 2) / W, cy:(U + z / 2) / H, w:w / W * .97, h:z / H * .97}; });
+    world?.view(list[0], 'ride', list); };
+  const foot = $('footer'); let was0 = 0; show(0); paint(STOPS[0][1], 0); addEventListener('scroll', () => { const p = place(); world?.scroll(p); if (!world) show(p); const v = Math.max(0, Math.round(innerHeight - foot.getBoundingClientRect().top)); if (v !== was0) root.style.setProperty('--foot', (was0 = v) + 'px'); }, o);
+  let iw = innerWidth, ih = innerHeight; addEventListener('resize', () => { if (innerWidth === iw && Math.abs(innerHeight - ih) < 120) return; iw = innerWidth; ih = innerHeight; size(); }, o); document.fonts?.ready.then(() => on && size());
+  leave = () => { on = false; writing = 0; off.abort(); world?.stop(); if (world) world.onframe = null; stage.className = ''; root.classList.remove('ride', 'deep', 'light'); leave = () => {}; };
+  getWorld().then(w => { if (!on) return; if (!w) return route(); let was = -1; w.onframe = (p, c, l) => { show(p); if (c !== was) { was = c; paint(c, l); } }; size(); w.jump(place()); w.ready = () => cv.classList.add('live'); w.go(); (window.requestIdleCallback || setTimeout)(() => { if (on) w.prepare(1); }); });
 }
 /* the same machine, at the top of a unit page */
 function mount(u){
@@ -145,12 +150,12 @@ function mount(u){
   const io = new IntersectionObserver(([e]) => { if (!world) return; if (e.isIntersecting) world.go(); else world.stop(); });
   const old = leave; leave = () => { on = false; io.disconnect(); world?.stop(); document.body.prepend(stage); stage.className = ''; root.classList.remove('unit', 'light'); leave = old; leave(); };
   if (!can3D()) { box.innerHTML = `<img src="img/${u.id}.webp" alt="" width="620" height="500">`; return; }
-  getWorld().then(w => { if (!on) return; if (!w) { box.innerHTML = `<img src="img/${u.id}.webp" alt="">`; return; } words.innerHTML = ''; const uh = box.closest('.uh'); uh.prepend(stage); stage.className = 'in'; w.onframe = null; fitted = () => { const R = uh.getBoundingClientRect(), r = box.getBoundingClientRect(); w.view({cx:(r.left - R.left + r.width / 2) / R.width, cy:(r.top - R.top + r.height * .52) / R.height, w:r.width / R.width * .97, h:r.height / R.height * .93}, 'one'); }; fitted(); w.jump(i); w.ready = () => cv.classList.add('live'); w.go(); io.observe(box); });
+  getWorld().then(w => { if (!on) return; if (!w) { box.innerHTML = `<img src="img/${u.id}.webp" alt="">`; return; } const uh = box.closest('.uh'); uh.prepend(stage); stage.className = 'in'; w.onframe = null; fitted = () => { const R = uh.getBoundingClientRect(), r = box.getBoundingClientRect(); w.view({cx:(r.left - R.left + r.width / 2) / R.width, cy:(r.top - R.top + r.height * .52) / R.height, w:r.width / R.width * .97, h:r.height / R.height * .93}, 'one'); }; fitted(); w.jump(i); w.ready = () => cv.classList.add('live'); w.go(); io.observe(box); });
   const f = () => { if (on) fitted?.(); else removeEventListener('resize', f); }; addEventListener('resize', f);
 }
 function course(){
   const n = nextUnit(); app.innerHTML = `<header class="head" style="--c:#ffc52e"><div class="in"><div><h1>The course</h1><p>Do the units in sequence, because each one uses the one before it. A good speed is one unit each week. You must know basic Python: lists, dictionaries, loops, and functions.</p></div></div></header><section class="band"><div class="in">
-  <ol class="cards">${D.course.map((u, i) => { const [, c, l] = STOPS[i + 1]; return `<li><a href="#${u.id}" class="${l ? 'pale' : ''}" style="--c:${c}"><img src="img/${u.id}.webp" alt="" width="620" height="500" loading="lazy"><span class="nm">${NAMES[u.id]}</span><span class="gl">${esc(u.goal)}</span>${lit(u) ? '<span class="ok">Complete</span>' : got(u) ? `<span class="ok">${got(u)} of ${parts(u)}</span>` : u === n ? '<span class="ok">Do this next</span>' : ''}</a></li>`; }).join('')}</ol>
+  <ol class="cards">${D.course.map((u, i) => { const [, c, l] = STOPS[i + 1]; return `<li><a href="#${u.id}" class="${l ? 'pale' : ''}" style="--c:${c}"><img src="img/${u.id}.webp" alt="" width="620" height="500" loading="lazy"><span class="half"><span class="nm">${NAMES[u.id]}</span>${domino(i + 1)}<span class="gl">${esc(u.goal)}</span>${lit(u) ? '<span class="ok">Complete</span>' : got(u) ? `<span class="ok">${got(u)} of ${parts(u)} done</span>` : u === n ? '<span class="ok">Do this next</span>' : ''}</span></a></li>`; }).join('')}</ol>
   <div class="sec"><h2>See all the parts together</h2><p>The library bot is a broken AI product. Repair its search, its rules, and its tools until each test passes. Do this after unit 9.</p><p><a class="btn" href="lab.html">Open the library bot</a></p></div>
   <div class="sec"><h2>Six projects to show an employer</h2><p>Units teach you the parts. Projects show that you can use them. A project is complete only when a stranger can check it.</p><ol class="proj">
   <li><h3>A test set</h3><p>Select a subject that you know well. Write 30 real questions and the answers that you accept.</p><p><b>Complete when:</b> five questions have no answer in the source, and two friends agree with your marks.</p></li>
@@ -163,7 +168,7 @@ function course(){
 const hl = c => esc(c).replace(/(#(?![0-9]+;)[^\n]*)|(f?&#39;.*?&#39;|f?&#34;.*?&#34;)|\b(def|return|for|in|if|else|elif|while|import|from|as|class|not|and|or|try|except|raise|break|True|False|None|lambda|pass)\b/g, (m, a, b, k) => a ? `<span class="c">${a}</span>` : b ? `<span class="s">${b}</span>` : `<span class="k">${k}</span>`);
 function unit(u){
   const i = D.course.indexOf(u), nx = D.course[i + 1], vids = u.videos.map(v => D.videos.find(x => x.id === v)).filter(Boolean), more = D.videos.filter(v => v.tags.includes(u.id) && !u.videos.includes(v.id)), posts = D.blogs.filter(b => b.tags.includes(u.id)).sort((a, b) => b.tags.includes(u.id) - a.tags.includes(u.id) || (a.tags[0] === u.id ? 0 : 1) - (b.tags[0] === u.id ? 0 : 1) || b.pts - a.pts).slice(0, 8);
-  app.innerHTML = `<header class="uh ${STOPS[i + 1][2] ? 'pale' : ''}" style="--c:${STOPS[i + 1][1]}"><div class="in"><div class="tx"><p><a href="#course">The course</a>, unit ${i + 1} of ${D.course.length}</p><h1>${esc(NAMES[u.id])}</h1><p>${esc(u.goal)}</p></div><div id="mach"></div></div></header><section class="band"><div class="in" style="max-width:820px">
+  app.innerHTML = `<header class="uh ${STOPS[i + 1][2] ? 'pale' : ''}" style="--c:${STOPS[i + 1][1]}"><div class="in"><div class="tx"><h1>${esc(NAMES[u.id])}</h1><div class="tile"><div class="cap">${domino(i + 1)}<b>Unit ${i + 1} of ${D.course.length}</b></div><p>${esc(u.goal)}</p></div></div><div id="mach"></div></div></header><section class="band"><div class="in" style="max-width:820px">
   <div class="sec"><h2>The idea</h2>${u.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>
   <div class="sec"><h2>Do it by hand</h2>${u.walk.map(w => `<div class="cell"><p>${esc(w.say)}</p><pre class="${w.out ? '' : 'solo'}"><code>${hl(w.code)}</code></pre>${w.out ? `<pre class="out"><code>${esc(w.out)}</code></pre>` : ''}</div>`).join('')}</div>
   <div class="sec"><h2>Solve these problems</h2><p>Write the function and press Run. The first run takes some seconds, because Python must load.</p>${u.problems.map((p, j) => { const id = u.id + 'p' + j; return `<div class="prob ${st.done[id] ? 'ok' : ''}" id="${id}"><h3>${esc(p.t)}</h3><p>${esc(p.task)}</p><textarea class="code" id="c-${id}" rows="${Math.max(9, p.start.split('\n').length + 5)}" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Your code: ${esc(p.t)}">${esc(st.code[id] ?? p.start)}</textarea><div class="acts" style="margin-top:10px"><button class="btn full" data-run="${j}">Run</button><button class="btn" data-hint="${j}">Hint</button><button class="btn" data-sol="${j}">Solution</button><button class="btn" data-reset="${j}">Start again</button></div><div class="res" role="status">${st.done[id] ? '<b>Solved.</b>' : ''}</div></div>`; }).join('')}</div>
@@ -243,8 +248,8 @@ function about(){
   <div class="sec"><h2>The language</h2><p>We write this site with the main rules of ASD-STE100, Simplified Technical English. Aircraft companies use this standard so that all people can understand their manuals. Sentences are short. Each sentence has one idea. We use the same word for the same thing.</p><p>No official body checked the text. Titles and linked texts keep their own words.</p></div>
   <div class="sec"><h2>The points</h2><p>The points come from Hacker News. When a text appeared there more than one time, we show the highest number. A text with no points can be excellent, because Hacker News readers prefer technology.</p></div>
   <div class="sec"><h2>The daily update</h2><p>Each day, GitHub runs a small program. It reads ${D.fresh.blogs} blogs and adds the new posts. It also updates the points. The last update was on ${esc(D.fresh.updated)}.</p></div>
-  <div class="sec"><h2>The marble machine</h2><p>We draw the machine with three.js. All of it is code. There are no models from other people. It stops when you do not look at it.</p><p><button class="btn" id="flat">${st.flat.on ? 'Use the 3D machine' : 'Use pictures, not 3D'}</button></p></div>
-  <div class="sec"><h2>The small model</h2><p>A real language model runs in this page. It has 935,040 weights. We trained it for this site on TinyStories, a set of simple children's stories. It writes only such stories, and it makes many errors. ChatGPT-size models use the same method with many more weights.</p><p>The tokens, the word map, the chances, and the arcs on the front page come from this model. The other machines show an idea, not a measurement. Your text stays in your browser.</p></div>
+  <div class="sec"><h2>The dominoes</h2><p>We draw the dominoes with three.js. All of it is code. There are no models from other people. It stops when you do not look at it.</p><p><button class="btn" id="flat">${st.flat.on ? 'Use the 3D dominoes' : 'Use pictures, not 3D'}</button></p></div>
+  <div class="sec"><h2>The small model</h2><p>A real language model runs in this page. It has 935,040 weights. We trained it for this site on TinyStories, a set of simple children's stories. It writes only such stories, and it makes many errors. ChatGPT-size models use the same method with many more weights.</p><p>The tokens, the word map, the chances, and the arcs on the front page come from this model. We made the map flat, so the distances are not exact. The other machines show an idea, not a measurement. Your text stays in your browser.</p></div>
   <div class="sec"><h2>Your data</h2><p>The site saves your code, your progress, and your list in this browser only. If you clear the browser data, you lose them.</p></div>
   <div class="sec"><h2>The selection</h2><p>We selected each text by hand, with the help of Claude. The notes are our own words. Each author keeps all rights to the linked text. Some sites ask you to register.</p></div></div></section>`;
   $('#flat').onclick = () => { if (st.flat.on) delete st.flat.on; else st.flat.on = 1; keep(); making = world ? making : null; location.hash = 'home'; };
@@ -257,7 +262,7 @@ function show(){
   const h = location.hash.slice(1) || 'home', u = D.course.find(x => x.id === h);
   if (h === 'essays') { location.replace(LIBRARY); return; } if (!u && h !== 'home' && h) paint(L[h]?.c || '#ffc52e', 0); if (u) unit(u); else if (L[h]) list(h); else ({course, about}[h] || home)();
   $$('#bar a').forEach(a => { const t = a.hash.slice(1); t === h || (t === 'course' && u) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
-  document.title = (u ? u.title + ' | ' : L[h] ? L[h].h + ' | ' : '') + 'Marbleworks';
+  document.title = (u ? u.title + ' | ' : L[h] ? L[h].h + ' | ' : '') + 'Topple';
   if (!first) { scrollTo(0, 0); const t = $('h1', app); t.tabIndex = -1; t.focus({preventScroll:true}); } first = false;
 }
 { const l = $('#lib'); l.href = LIBRARY; if (IN_CLAUDE) { l.target = '_blank'; l.rel = 'noopener'; } }
