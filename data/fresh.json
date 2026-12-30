@@ -1,0 +1,828 @@
+{
+"updated": "2026-12-30",
+"blogs": 33,
+"posts": [
+{
+"by": "Simon Willison",
+"t": "Datasette video advent calendar retrospective",
+"url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+"d": "2026-12-29"
+},
+{
+"by": "GitHub",
+"t": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+"d": "2026-12-29"
+},
+{
+"by": "Databricks",
+"t": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+"url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+"d": "2026-12-29"
+},
+{
+"by": "Databricks",
+"t": "How a global trading firm runs real-time dashboards on 100x more data",
+"url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+"d": "2026-12-29"
+},
+{
+"by": "AWS",
+"t": "Reuse Layer: What compounds when AI engineers leave the room",
+"url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+"d": "2026-12-29"
+},
+{
+"by": "AWS",
+"t": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+"d": "2026-12-29"
+},
+{
+"by": "Netflix",
+"t": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+"url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4",
+"d": "2026-12-28"
+},
+{
+"by": "Meta",
+"t": "Astryx: Building a Design System With the Community",
+"url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+"d": "2026-12-28"
+},
+{
+"by": "Latent Space",
+"t": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+"url": "https://latent.space/p/ai-media-2026/",
+"d": "2026-12-28"
+},
+{
+"by": "GitHub",
+"t": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+"url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+"d": "2026-12-28"
+},
+{
+"by": "AWS",
+"t": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+"d": "2026-12-28"
+},
+{
+"by": "AWS",
+"t": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+"url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+"d": "2026-12-28"
+},
+{
+"by": "AWS",
+"t": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+"url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+"d": "2026-12-28"
+},
+{
+"by": "Latent Space",
+"t": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+"url": "https://latent.space/p/goodfire-2/",
+"d": "2026-12-26"
+},
+{
+"by": "Lyft",
+"t": "Why causality is hard in a two-sided market (aired Jun 13, 2023)",
+"url": "https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b",
+"d": "2026-12-24"
+},
+{
+"by": "Latent Space",
+"t": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+"url": "https://latent.space/p/greptile/",
+"d": "2026-12-24"
+},
+{
+"by": "AWS",
+"t": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+"d": "2026-12-24"
+},
+{
+"by": "Dropbox",
+"t": "Shaping how AI tools save files: Building the MCP upload standard with Claude",
+"url": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
+"d": "2026-12-23"
+},
+{
+"by": "Cloudflare",
+"t": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+"url": "https://blog.cloudflare.com/tepd-disaggregation/",
+"d": "2026-12-23"
+},
+{
+"by": "OpenAI",
+"t": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+"url": "https://openai.com/index/chatgpt-financial-services-updates",
+"d": "2026-12-22"
+},
+{
+"by": "Lyft",
+"t": "Simple or optimal? Trade-offs in running Lyft’s airport marketplace (aired Oct 31, 2023)",
+"url": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb",
+"d": "2026-12-22"
+},
+{
+"by": "Lyft",
+"t": "Lyft’s ML infrastructure journey (aired Jan 18, 2024)",
+"url": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8",
+"d": "2026-12-22"
+},
+{
+"by": "Lyft",
+"t": "How Lyft ships its ETA models (aired May 9, 2024)",
+"url": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422",
+"d": "2026-12-22"
+},
+{
+"by": "Lyft",
+"t": "From ETAs to dynamic pricing (aired Nov 4, 2024)",
+"url": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224",
+"d": "2026-12-22"
+},
+{
+"by": "LinkedIn",
+"t": "Scaling Self-Hosted Temporal at LinkedIn with Application-Layer Payload Compression",
+"url": "https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression",
+"d": "2026-12-22"
+},
+{
+"by": "Google DeepMind",
+"t": "Bringing real-time security oversight to AI agents",
+"url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+"d": "2026-12-22"
+},
+{
+"by": "Google",
+"t": "Embedding-free topic discovery in Google Shopping",
+"url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+"d": "2026-12-22"
+},
+{
+"by": "GitHub",
+"t": "What if your data analytics agent can learn in between requests?",
+"url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+"d": "2026-12-22"
+},
+{
+"by": "Cloudflare",
+"t": "How we built UDP flood protection for Cloudflare Realtime",
+"url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+"d": "2026-12-22"
+},
+{
+"by": "Cloudflare",
+"t": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+"url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+"d": "2026-12-22"
+},
+{
+"by": "Apple",
+"t": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+"url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+"d": "2026-12-22"
+},
+{
+"by": "Sebastian Raschka",
+"t": "Is It Still Worth Learning to Code in the Age of AI?",
+"url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+"d": "2026-12-21"
+},
+{
+"by": "OpenAI",
+"t": "GPT-Ada helps physicists make progress on decades-old problems",
+"url": "https://openai.com/index/gpt-ada-physics",
+"d": "2026-12-21"
+},
+{
+"by": "OpenAI",
+"t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+"url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+"d": "2026-12-21"
+},
+{
+"by": "OpenAI",
+"t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+"url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+"d": "2026-12-21"
+},
+{
+"by": "Netflix",
+"t": "Building a Real-Time Ads Entity Graph",
+"url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371",
+"d": "2026-12-21"
+},
+{
+"by": "Lyft",
+"t": "Real-Time Forecasting Faceoff: Time series or deep learning? (aired Apr 11, 2025)",
+"url": "https://eng.lyft.com/time-series-or-deep-learning-real-time-forecasting-at-lyft-josh-xi-on-mlops-community-79ffa5239709",
+"d": "2026-12-21"
+},
+{
+"by": "Latent Space",
+"t": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+"url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+"d": "2026-12-21"
+},
+{
+"by": "Latent Space",
+"t": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+"url": "https://latent.space/p/yc-ai/",
+"d": "2026-12-21"
+},
+{
+"by": "Hugging Face",
+"t": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+"url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+"d": "2026-12-21"
+},
+{
+"by": "Databricks",
+"t": "AI for insurance underwriting, built on your own data",
+"url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+"d": "2026-12-21"
+},
+{
+"by": "Databricks",
+"t": "Multi-AI on Databricks: the 2026 models and how to choose",
+"url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+"d": "2026-12-21"
+},
+{
+"by": "Databricks",
+"t": "Production ML for the agentic era: 2026 in review",
+"url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+"d": "2026-12-21"
+},
+{
+"by": "Netflix",
+"t": "Generative Recommendation at Netflix with Semantic IDs",
+"url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+"d": "2026-12-19"
+},
+{
+"by": "OpenAI",
+"t": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+"url": "https://openai.com/index/human-oversight-of-ai-research",
+"d": "2026-12-18"
+},
+{
+"by": "OpenAI",
+"t": "How we built Intelligent UI in ChatGPT",
+"url": "https://openai.com/index/how-we-built-intelligent-ui",
+"d": "2026-12-18"
+},
+{
+"by": "Latent Space",
+"t": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+"url": "https://latent.space/p/databricks-unity-ontology/",
+"d": "2026-12-18"
+},
+{
+"by": "Hugging Face",
+"t": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+"url": "https://huggingface.co/blog/qwen4-harness-adapters",
+"d": "2026-12-18"
+},
+{
+"by": "Google",
+"t": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+"url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+"d": "2026-12-18"
+},
+{
+"by": "Google",
+"t": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+"url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+"d": "2026-12-18"
+},
+{
+"by": "GitHub",
+"t": "Adding custom CodeQL queries to Code Scanning",
+"url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+"d": "2026-12-18"
+},
+{
+"by": "Figma",
+"t": "Jeetu Patel’s 10 rules for building AI products at scale",
+"url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+"d": "2026-12-18"
+},
+{
+"by": "Databricks",
+"t": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+"url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+"d": "2026-12-18"
+},
+{
+"by": "Apple",
+"t": "Scaling Laws for Speech-Only Language Models",
+"url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+"d": "2026-12-18"
+},
+{
+"by": "Stripe",
+"t": "The 10-year Stripe Atlas census: How AI is reshaping startups",
+"url": "https://stripe.com/blog/atlas-10-year-census",
+"d": "2026-12-17"
+},
+{
+"by": "Meta",
+"t": "A Framework for Anonymizing Unstructured Data",
+"url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+"d": "2026-12-17"
+},
+{
+"by": "Hugging Face",
+"t": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+"url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+"d": "2026-12-17"
+},
+{
+"by": "Hugging Face",
+"t": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+"url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+"d": "2026-12-17"
+},
+{
+"by": "Hugging Face",
+"t": "SmolSwarm: learning to collaborate through self-distillation",
+"url": "https://huggingface.co/blog/smolswarm",
+"d": "2026-12-17"
+},
+{
+"by": "Hamel Husain",
+"t": "Lies, Damned Lies, and AI Benchmarks",
+"url": "https://hamel.dev/blog/posts/benchmarks/",
+"d": "2026-12-17"
+},
+{
+"by": "GitHub",
+"t": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+"url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+"d": "2026-12-17"
+},
+{
+"by": "Figma",
+"t": "How we built a data ecosystem for AI agents",
+"url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+"d": "2026-12-17"
+},
+{
+"by": "Dropbox",
+"t": "How AI Protected helps creators share their work with an invisible watermark",
+"url": "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
+"d": "2026-12-17"
+},
+{
+"by": "Discord",
+"t": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+"url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+"d": "2026-12-17"
+},
+{
+"by": "Apple",
+"t": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+"url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+"d": "2026-12-17"
+},
+{
+"by": "Google",
+"t": "Building planetary resilience against disease outbreaks",
+"url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+"d": "2026-12-16"
+},
+{
+"by": "GitHub",
+"t": "How to use evals to make GitHub Copilot more effective",
+"url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+"d": "2026-12-16"
+},
+{
+"by": "Cloudflare",
+"t": "So much crawling goes to waste. We looked at how to make it smarter.",
+"url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+"d": "2026-12-16"
+},
+{
+"by": "Stripe",
+"t": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
+"url": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
+"d": "2026-12-15"
+},
+{
+"by": "Netflix",
+"t": "Isolating, observing and controlling AI agents",
+"url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+"d": "2026-12-15"
+},
+{
+"by": "Netflix",
+"t": "How Netflix Sees Inside GenAI Requests",
+"url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+"d": "2026-12-15"
+},
+{
+"by": "Hugging Face",
+"t": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+"url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+"d": "2026-12-15"
+},
+{
+"by": "Google DeepMind",
+"t": "How Gemini 4 is helping scientists accelerate their research",
+"url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+"d": "2026-12-15"
+},
+{
+"by": "Google DeepMind",
+"t": "Gemini Decision 2: A frontier decision model",
+"url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+"d": "2026-12-15"
+},
+{
+"by": "Figma",
+"t": "9 updates that change how you work with the Figma agent",
+"url": "https://www.figma.com/blog/9-figma-agent-updates/",
+"d": "2026-12-15"
+},
+{
+"by": "Figma",
+"t": "How we brought code to the Figma platform",
+"url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+"d": "2026-12-15"
+},
+{
+"by": "Figma",
+"t": "Explore, design, and build with the Figma plugin in ChatGPT",
+"url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+"d": "2026-12-15"
+},
+{
+"by": "Stripe",
+"t": "Expanding Stripe Radar to protect AI companies from token abuse",
+"url": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
+"d": "2026-12-14"
+},
+{
+"by": "Meta",
+"t": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+"url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+"d": "2026-12-14"
+},
+{
+"by": "Meta",
+"t": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+"url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+"d": "2026-12-14"
+},
+{
+"by": "Figma",
+"t": "Workflow lab: From existing code to editable designs with MCP",
+"url": "https://www.figma.com/blog/workflow-lab-mcp/",
+"d": "2026-12-14"
+},
+{
+"by": "Cloudflare",
+"t": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+"url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+"d": "2026-12-14"
+},
+{
+"by": "Simon Willison",
+"t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+"url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+"d": "2026-12-13"
+},
+{
+"by": "Sebastian Raschka",
+"t": "How US and Chinese LLMs Build on Each Other",
+"url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+"d": "2026-12-12"
+},
+{
+"by": "Eugene Yan",
+"t": "NeurIPS 2026 Workshop Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+"url": "https://eugeneyan.com/speaking/neurips-2026",
+"d": "2026-12-12"
+},
+{
+"by": "Pinterest",
+"t": "Building an internal data science agent at Pinterest",
+"url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4",
+"d": "2026-12-11"
+},
+{
+"by": "Netflix",
+"t": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+"url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+"d": "2026-12-11"
+},
+{
+"by": "Google",
+"t": "10 years: From a landmark paper to one million AI eye screenings",
+"url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+"d": "2026-12-11"
+},
+{
+"by": "Cloudflare",
+"t": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+"url": "https://blog.cloudflare.com/pq-your-domain/",
+"d": "2026-12-11"
+},
+{
+"by": "Stripe",
+"t": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
+"url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+"d": "2026-12-10"
+},
+{
+"by": "Apple",
+"t": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+"url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+"d": "2026-12-10"
+},
+{
+"by": "Apple",
+"t": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+"url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+"d": "2026-12-10"
+},
+{
+"by": "Apple",
+"t": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+"url": "https://machinelearning.apple.com/research/astra-bench",
+"d": "2026-12-10"
+},
+{
+"by": "Slack",
+"t": "Speck: We moved the agent, not the work",
+"url": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
+"d": "2026-12-09"
+},
+{
+"by": "Simon Willison",
+"t": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+"url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+"d": "2026-12-09"
+},
+{
+"by": "Meta",
+"t": "Battery Life Engineering for AI Glasses",
+"url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+"d": "2026-12-09"
+},
+{
+"by": "Dropbox",
+"t": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI",
+"url": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
+"d": "2026-12-09"
+},
+{
+"by": "Stripe",
+"t": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+"url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+"d": "2026-12-08"
+},
+{
+"by": "Google",
+"t": "Global models, local rivers: our flood forecasting pilot with the WMO",
+"url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+"d": "2026-12-08"
+},
+{
+"by": "Pinterest",
+"t": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+"url": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e",
+"d": "2026-12-07"
+},
+{
+"by": "Meta",
+"t": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+"url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+"d": "2026-12-07"
+},
+{
+"by": "Shopify",
+"t": "Product option standardization: Making product choices clear to AI",
+"url": "https://shopify.engineering/option-standardization",
+"d": "2026-12-04"
+},
+{
+"by": "Pinterest",
+"t": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+"url": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae",
+"d": "2026-12-01"
+},
+{
+"by": "LinkedIn",
+"t": "Liger-Kernel: Towards a multi-DSL kernel library",
+"url": "https://www.linkedin.com/blog/engineering/infrastructure/liger-kernel-towards-a-multi-dsl-kernel-library",
+"d": "2026-12-01"
+},
+{
+"by": "Google DeepMind",
+"t": "Accurate scientific data curation and citation verification with Google Antigravity",
+"url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+"d": "2026-12-01"
+},
+{
+"by": "Simon Willison",
+"t": "Code-driven AI illustrations are more useful than images from dedicated image models",
+"url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+"d": "2026-11-28"
+},
+{
+"by": "Spotify",
+"t": "September 29 Outage Incident Report: What we learnt",
+"url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
+"d": "2026-11-27"
+},
+{
+"by": "LinkedIn",
+"t": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
+"url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
+"d": "2026-11-26"
+},
+{
+"by": "Anthropic",
+"t": "Migrating our Messages API to Rust",
+"url": "https://www.anthropic.com/research/migrating-api-to-rust",
+"d": "2026-11-25"
+},
+{
+"by": "Simon Willison",
+"t": "Three LLM inflection points in twelve months",
+"url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+"d": "2026-11-24"
+},
+{
+"by": "LinkedIn",
+"t": "Where Agents Meet the Browser: Building a Browser-Native Agent",
+"url": "https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent",
+"d": "2026-11-24"
+},
+{
+"by": "Google DeepMind",
+"t": "Finding faster quantum algorithms with agents and formal verification",
+"url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+"d": "2026-11-23"
+},
+{
+"by": "Eugene Yan",
+"t": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+"url": "https://eugeneyan.com/writing/public-evals",
+"d": "2026-11-22"
+},
+{
+"by": "LinkedIn",
+"t": "Composable Torch Dataloader: A High-Performance, Modular Dataloader For PyTorch",
+"url": "https://www.linkedin.com/blog/engineering/infrastructure/composable-torch-dataloader-a-high-performance-modular-dataloader-for-pytorch",
+"d": "2026-11-20"
+},
+{
+"by": "Spotify",
+"t": "When Can You Ship on Offline Evals Alone?",
+"url": "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/",
+"d": "2026-11-19"
+},
+{
+"by": "Shopify",
+"t": "Building secure mobile apps in the agentic era",
+"url": "https://shopify.engineering/secure-agentic-apps",
+"d": "2026-11-18"
+},
+{
+"by": "Simon Willison",
+"t": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
+"url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+"d": "2026-11-17"
+},
+{
+"by": "Airbnb",
+"t": "De-identifying text at scale: How Airbnb protects personal data in AI training",
+"url": "https://medium.com/airbnb-engineering/de-identifying-text-at-scale-how-airbnb-protects-personal-data-in-ai-training-32f3ff8ff7d0",
+"d": "2026-11-17"
+},
+{
+"by": "Pinterest",
+"t": "Rebuilding Guardian: How Pinterest Upgraded Its Real-Time Abuse Platform to Modern Infrastructure…",
+"url": "https://medium.com/pinterest-engineering/rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-platform-to-modern-infrastructure-56e45ee8f471",
+"d": "2026-11-16"
+},
+{
+"by": "Sebastian Raschka",
+"t": "Understanding Positional Embeddings in Modern LLMs",
+"url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+"d": "2026-11-15"
+},
+{
+"by": "Anthropic",
+"t": "Building strong safety evaluations",
+"url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+"d": "2026-11-13"
+},
+{
+"by": "Shopify",
+"t": "Cyber Chaos Monkey: Staying ahead of security threats with AI agents",
+"url": "https://shopify.engineering/cyber-chaos-monkey",
+"d": "2026-11-12"
+},
+{
+"by": "Pinterest",
+"t": "How Pinterest Improved Analytics Agent Compliance with Loop Engineering",
+"url": "https://medium.com/pinterest-engineering/how-pinterest-improved-analytics-agent-compliance-with-loop-engineering-d3c52d0abaa2",
+"d": "2026-11-12"
+},
+{
+"by": "Shopify",
+"t": "Shopify’s generative discovery model",
+"url": "https://shopify.engineering/generative-discovery",
+"d": "2026-11-11"
+},
+{
+"by": "Google DeepMind",
+"t": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+"url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+"d": "2026-11-11"
+},
+{
+"by": "All Things Distributed",
+"t": "AWS Emulator and the engineer's job when agents write the code",
+"url": "https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html",
+"d": "2026-11-11"
+},
+{
+"by": "Shopify",
+"t": "How we rebuilt the Shopify app in 12 weeks",
+"url": "https://shopify.engineering/shopify-app-rebuild",
+"d": "2026-11-10"
+},
+{
+"by": "Airbnb",
+"t": "Skipper, Airbnb’s embedded workflow engine, is now open source",
+"url": "https://medium.com/airbnb-engineering/skipper-airbnbs-embedded-workflow-engine-is-now-open-source-78dd354f472b",
+"d": "2026-11-10"
+},
+{
+"by": "Spotify",
+"t": "AI Product Management at Spotify: A View From Three Angles",
+"url": "https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles/",
+"d": "2026-11-09"
+},
+{
+"by": "Pinterest",
+"t": "Safe and Efficient Multi-Epoch Embedding Training",
+"url": "https://medium.com/pinterest-engineering/safe-and-efficient-multi-epoch-embedding-training-103bec2abc83",
+"d": "2026-11-06"
+},
+{
+"by": "Anthropic",
+"t": "The components of agent memory",
+"url": "https://www.anthropic.com/research/components-of-agent-memory",
+"d": "2026-11-06"
+},
+{
+"by": "Shopify",
+"t": "Reflex: an architecture for building mobile apps with agents",
+"url": "https://shopify.engineering/reflex",
+"d": "2026-11-05"
+},
+{
+"by": "Dropbox",
+"t": "How two engineer side projects became the agent taking action inside Dropbox",
+"url": "https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox",
+"d": "2026-11-05"
+},
+{
+"by": "Dropbox",
+"t": "How AI-assisted development helped us build the new Dropbox experience",
+"url": "https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience",
+"d": "2026-11-05"
+},
+{
+"by": "Sebastian Raschka",
+"t": "Building Reasoning Models from the Ground Up: A Full Video Course",
+"url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+"d": "2026-10-24"
+},
+{
+"by": "Hamel Husain",
+"t": "How To Use Decision Models for Evals",
+"url": "https://hamel.dev/blog/posts/decision-model-evals/",
+"d": "2026-10-20"
+},
+{
+"by": "Spotify",
+"t": "Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM",
+"url": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm/",
+"d": "2026-10-16"
+}
+]
+}

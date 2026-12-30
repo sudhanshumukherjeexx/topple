@@ -1,0 +1,41 @@
+# youtube id|title|who|units|note
+zduSFxRajkE|Let's build the GPT Tokenizer|Andrej Karpathy|tokens|He writes a full tokenizer from an empty file. You will see why many strange model errors start here.
+fNk_zzaMoSs|Vectors: Essence of Linear Algebra, Chapter 1|3Blue1Brown|vectors|If math makes you nervous, start with this video. It shows vectors as arrows that move.
+aircAruvnKk|But What Is a Neural Network?|3Blue1Brown|learning|This is the best first video on neural networks. It uses pictures of written numbers.
+IHZwWFHWa-w|Gradient Descent, How Neural Networks Learn|3Blue1Brown|learning|See the loss as a landscape. Training is a walk down the hill.
+Ilg3gGewQ5U|Backpropagation, Intuitively|3Blue1Brown|learning|He explains how one example changes each weight, without difficult math.
+VMj-3S1tku0|The Spelled-Out Intro to Neural Networks and Backpropagation|Andrej Karpathy|learning|Build a small training engine in pure Python. After this video, PyTorch has no more secrets.
+PaCmpygFfXo|The Spelled-Out Intro to Language Modeling: Building Makemore|Andrej Karpathy|next-token|He makes a model that writes names. First he counts, then he trains the same thing.
+LPZh9BOjkQs|Large Language Models Explained Briefly|3Blue1Brown|next-token|This is the short version. Send it to a person who asks what you study.
+wjZofJX0v4M|Transformers, the Tech Behind LLMs|3Blue1Brown|attention|Follow a sentence through GPT, with excellent animations.
+eMlx5fFNoYc|Attention in Transformers, Step by Step|3Blue1Brown|attention|Watch this after you do the attention unit by hand. The two together make it permanent.
+9-Jl0dxWQs8|How Might LLMs Store Facts|3Blue1Brown|attention|Where does the model keep the fact that a player plays basketball? This video looks inside.
+kCc8FmEb1nY|Let's Build GPT: From Scratch, in Code|Andrej Karpathy|attention|This is the most famous video in the field. Type each line with him, and do not only watch.
+bCz4OMemCcA|Attention Is All You Need: Model Explanation|Umar Jamil|attention|He goes through the original paper with drawings and math.
+l8pRSuU81PU|Let's Reproduce GPT-2 (124M)|Andrej Karpathy|training,attention|This is the large next step. He trains a real model and makes it fast.
+quh7z1q7-uc|Building LLMs from the Ground Up: A 3-Hour Coding Workshop|Sebastian Raschka|attention,training|He goes from data to a tuned model in one workshop.
+7xTGNNLPyMI|Deep Dive into LLMs Like ChatGPT|Andrej Karpathy|training|He explains the full life of a chat model, from internet text to rewards. You need no math.
+9vM4p9NN0Ts|Stanford CS229: Building Large Language Models|Yann Dubois, Stanford|training|This lecture speaks about the parts that matter in practice: data, evaluation, and systems.
+SQ3fZ1sAqXI|Stanford CS336: Language Modeling from Scratch, Lecture 1|Stanford Online|training,tokens|This is the start of a full university course. It is difficult, and it is free.
+PXWYUTMt-AU|LoRA Explained Visually, with PyTorch Code|Umar Jamil|training|He explains the idea and then writes it without a library.
+2MBJOuVq380|Reinforcement Learning from Human Feedback|Hugging Face|training|Learn how human choices become a reward for the model.
+bAWV_yrqx4w|GRPO Explained: DeepSeekMath|Yannic Kilcher|training|GRPO is the method behind many reasoning models. He reads the paper with you.
+Mn_9W1nCFLo|LLaMA Explained: KV Cache, Rotary Embeddings, and More|Umar Jamil|inference,attention|He explains each part that changed after the first transformer.
+5ZlavKF_98U|Fast LLM Serving with vLLM and PagedAttention|Anyscale|inference|The makers of vLLM explain how they got more users on one GPU.
+S-8yr_RibJ4|Speculative Decoding: When Two LLMs Are Faster than One|Efficient NLP|inference|This short video shows why two models can be faster than one.
+h9Z4oGN89MU|How Do Graphics Cards Work?|Branch Education|inference|Look inside a GPU with 3D animation. It makes the word 'parallel' clear.
+sVcwVQRHIc8|Learn RAG from Scratch|freeCodeCamp, LangChain|retrieval|This is a full course on retrieval in one video, with code.
+BsWxPI9UM4c|Why AI Evals Are the Hottest New Skill|Hamel Husain and Shreya Shankar|evals|They do a real error analysis on the screen. Copy their method.
+D7_ipDqhtwk|How We Build Effective Agents|Barry Zhang, Anthropic|agents|He gives three rules in 15 minutes. The first rule: do not build agents for everything.
+LP5OCa20Zpg|Tips for Building AI Agents|Anthropic|agents|The authors of the famous guide discuss what they learned after it.
+kQmXtrmQ5Zg|Building Agents with Model Context Protocol|Mahesh Murag, Anthropic|agents|This is a full workshop on MCP from a person who works on it.
+ysPbXH0LpIE|Prompting 101|Anthropic|context|Two engineers make one prompt better, step by step, on a real task.
+EWvNQjAaOHw|How I Use LLMs|Andrej Karpathy|context|See how an expert uses these tools each day.
+jkrNMKz9pWU|A Hackers' Guide to Language Models|Jeremy Howard|next-token,training|He uses code to show what models can do and cannot do.
+2vlCqD6igVA|Improving Recommendation Systems and Search in the Age of LLMs|Eugene Yan|systems|He gives a fast summary of what large companies do now.
+LCEmiRjPEtQ|Software Is Changing (Again)|Andrej Karpathy|agents,systems|He says that we now program computers in English. It is one of the most discussed talks of 2025.
+OFS90-FX6pg|The 35 Year History of ChatGPT|Art of the Problem|next-token|Learn where the idea of next-token prediction came from.
+SxdOUGdseq4|Simple Made Easy|Rich Hickey|production|Simple and easy are not the same. This talk will change how you design software.
+PUv66718DII|Inventing on Principle|Bret Victor|craft|Find a principle, and give your work to it. The demos in this talk are still ahead of our tools.
+UF8uR6Z6KLc|Stanford Commencement Address, 2005|Steve Jobs|craft|Watch the speech after you read it. It takes 15 minutes.
+a1zDuOPkMSw|You and Your Research|Richard Hamming|craft|He asks why you do not work on the important problems.

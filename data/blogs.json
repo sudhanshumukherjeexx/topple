@@ -1,0 +1,2316 @@
+[
+{
+"by":"Anthropic",
+"t":"Building Effective AI Agents",
+"y":2024,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"This is the most quoted guide to agents. It shows five simple patterns, and it tells you when you do not need an agent.",
+"url":"https://www.anthropic.com/engineering/building-effective-agents",
+"site":"anthropic.com",
+"min":12,
+"pts":543,
+"hn":"44301809"
+},
+{
+"by":"Anthropic",
+"t":"Effective Context Engineering for AI Agents",
+"y":2025,
+"tags":[
+"context",
+"agents"
+],
+"kind":"post",
+"note":"Learn how to select the smallest useful set of text for a model. It explains compaction, notes, and sub-agents.",
+"url":"https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+"site":"anthropic.com",
+"min":14,
+"pts":148,
+"hn":"45418251"
+},
+{
+"by":"Anthropic",
+"t":"How We Built Our Multi-Agent Research System",
+"y":2025,
+"tags":[
+"agents",
+"production"
+],
+"kind":"post",
+"note":"One lead agent controls many helper agents. The authors tell you what failed when they moved it to production.",
+"url":"https://www.anthropic.com/engineering/multi-agent-research-system",
+"site":"anthropic.com",
+"min":16,
+"pts":3,
+"hn":"47903393"
+},
+{
+"by":"Anthropic",
+"t":"Contextual Retrieval",
+"y":2024,
+"tags":[
+"retrieval"
+],
+"kind":"post",
+"note":"A chunk loses its meaning when you cut it from a document. Add a short explanation to each chunk, and search improves.",
+"url":"https://www.anthropic.com/engineering/contextual-retrieval",
+"site":"anthropic.com",
+"min":10,
+"pts":0,
+"hn":null
+},
+{
+"by":"Anthropic",
+"t":"Writing Effective Tools for AI Agents",
+"y":2025,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"A tool for an agent is not a normal API. Learn how names, descriptions, and errors change the result.",
+"url":"https://www.anthropic.com/engineering/writing-tools-for-agents",
+"site":"anthropic.com",
+"min":14,
+"pts":3,
+"hn":"45215755"
+},
+{
+"by":"Anthropic",
+"t":"Demystifying Evals for AI Agents",
+"y":2026,
+"tags":[
+"evals",
+"agents"
+],
+"kind":"post",
+"note":"Agents are difficult to test because each run is different. This guide gives you a full plan.",
+"url":"https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+"site":"anthropic.com",
+"min":26,
+"pts":5,
+"hn":"46557448"
+},
+{
+"by":"Anthropic",
+"t":"Effective Harnesses for Long-Running Agents",
+"y":2025,
+"tags":[
+"agents",
+"context"
+],
+"kind":"post",
+"note":"An agent forgets when its context is full. One agent prepares the work, and a second agent continues it step by step.",
+"url":"https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+"site":"anthropic.com",
+"min":9,
+"pts":125,
+"hn":"46081704"
+},
+{
+"by":"Anthropic",
+"t":"Introducing Advanced Tool Use",
+"y":2025,
+"tags":[
+"agents",
+"context"
+],
+"kind":"post",
+"note":"What do you do when you have hundreds of tools? The model searches for the tool that it needs.",
+"url":"https://www.anthropic.com/engineering/advanced-tool-use",
+"site":"anthropic.com",
+"min":14,
+"pts":673,
+"hn":"46038047"
+},
+{
+"by":"Anthropic",
+"t":"Code Execution with MCP",
+"y":2025,
+"tags":[
+"agents",
+"context"
+],
+"kind":"post",
+"note":"Let the agent write code that calls the tools. Large results stay out of the context, and the cost decreases.",
+"url":"https://www.anthropic.com/engineering/code-execution-with-mcp",
+"site":"anthropic.com",
+"min":9,
+"pts":39,
+"hn":"45818300"
+},
+{
+"by":"Anthropic",
+"t":"An Update on Recent Claude Code Quality Reports",
+"y":2026,
+"tags":[
+"production",
+"evals"
+],
+"kind":"incident",
+"note":"Users said that the product became worse. The team found three separate changes that caused the problem.",
+"url":"https://www.anthropic.com/engineering/april-23-postmortem",
+"site":"anthropic.com",
+"min":7,
+"pts":942,
+"hn":"47878905"
+},
+{
+"by":"Anthropic",
+"t":"A Postmortem of Three Recent Issues",
+"y":2025,
+"tags":[
+"production",
+"inference"
+],
+"kind":"incident",
+"note":"Three bugs made answers worse at the same time. See why bugs in AI servers are difficult to find.",
+"url":"https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues",
+"site":"anthropic.com",
+"min":9,
+"pts":381,
+"hn":"45281139"
+},
+{
+"by":"Anthropic",
+"t":"Building a C Compiler with Parallel Claudes",
+"y":2026,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"Sixteen agents wrote a compiler of 100,000 lines. The important lesson is about tests, not about code.",
+"url":"https://www.anthropic.com/engineering/building-c-compiler",
+"site":"anthropic.com",
+"min":11,
+"pts":735,
+"hn":"46903616"
+},
+{
+"by":"Anthropic",
+"t":"How We Contain Claude Across Products",
+"y":2026,
+"tags":[
+"security"
+],
+"kind":"post",
+"note":"How much damage can an agent do? The team explains how it puts a limit on that damage.",
+"url":"https://www.anthropic.com/engineering/how-we-contain-claude",
+"site":"anthropic.com",
+"min":19,
+"pts":230,
+"hn":"48392082"
+},
+{
+"by":"Anthropic",
+"t":"Tracing the Thoughts of a Large Language Model",
+"y":2025,
+"tags":[
+"attention"
+],
+"kind":"research",
+"note":"Researchers look inside a model while it works. It plans rhymes before it writes the line.",
+"url":"https://www.anthropic.com/research/tracing-thoughts-language-model",
+"site":"anthropic.com",
+"min":14,
+"pts":1072,
+"hn":"43495617"
+},
+{
+"by":"Anthropic",
+"t":"A Small Number of Samples Can Poison LLMs of Any Size",
+"y":2025,
+"tags":[
+"security",
+"training"
+],
+"kind":"research",
+"note":"Some hundreds of bad documents can put a secret behavior into a model. The size of the model does not help.",
+"url":"https://www.anthropic.com/research/small-samples-poison",
+"site":"anthropic.com",
+"min":9,
+"pts":1202,
+"hn":"45529587"
+},
+{
+"by":"Anthropic",
+"t":"A Mathematical Framework for Transformer Circuits",
+"y":2021,
+"tags":[
+"attention"
+],
+"kind":"research",
+"note":"This is a deep text for people who want to know how attention heads work together. It is difficult, but it is worth the time.",
+"url":"https://transformer-circuits.pub/2021/framework/index.html",
+"site":"transformer-circuits.pub",
+"min":84,
+"pts":107,
+"hn":"49672365"
+},
+{
+"by":"OpenAI",
+"t":"Harness Engineering",
+"y":2026,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"A team built a product with no code written by hand. Their real work was to design the environment for the agents.",
+"url":"https://openai.com/index/harness-engineering/",
+"site":"openai.com",
+"min":13,
+"pts":297,
+"hn":"48416264"
+},
+{
+"by":"OpenAI",
+"t":"Unrolling the Codex Agent Loop",
+"y":2026,
+"tags":[
+"agents",
+"context"
+],
+"kind":"post",
+"note":"See each part of a real coding agent: the prompt, the tools, the loop, and the cache.",
+"url":"https://openai.com/index/unrolling-the-codex-agent-loop/",
+"site":"openai.com",
+"min":17,
+"pts":456,
+"hn":"46737630"
+},
+{
+"by":"OpenAI",
+"t":"Scaling PostgreSQL to Power 800 Million ChatGPT Users",
+"y":2026,
+"tags":[
+"production",
+"systems"
+],
+"kind":"post",
+"note":"One primary database and almost 50 copies serve ChatGPT. Simple technology can go very far.",
+"url":"https://openai.com/index/scaling-postgresql/",
+"site":"openai.com",
+"min":11,
+"pts":348,
+"hn":"46725300"
+},
+{
+"by":"OpenAI",
+"t":"How OpenAI Delivers Low-Latency Voice AI at Scale",
+"y":2026,
+"tags":[
+"production",
+"inference"
+],
+"kind":"post",
+"note":"A voice conversation permits almost no delay. The team explains how it rebuilt its audio network.",
+"url":"https://openai.com/index/delivering-low-latency-voice-ai-at-scale/",
+"site":"openai.com",
+"min":13,
+"pts":510,
+"hn":"48013919"
+},
+{
+"by":"OpenAI",
+"t":"Why Language Models Hallucinate",
+"y":2025,
+"tags":[
+"evals",
+"training"
+],
+"kind":"research",
+"note":"Tests give points for a guess and no points for 'I do not know'. So models learn to guess.",
+"url":"https://openai.com/index/why-language-models-hallucinate/",
+"site":"openai.com",
+"min":6,
+"pts":278,
+"hn":"45147385"
+},
+{
+"by":"OpenAI",
+"t":"Learning to Reason with LLMs",
+"y":2024,
+"tags":[
+"training"
+],
+"kind":"research",
+"note":"This post introduced the first public reasoning model. More time to think gave better answers.",
+"url":"https://openai.com/index/learning-to-reason-with-llms/",
+"site":"openai.com",
+"min":8,
+"pts":1654,
+"hn":"41523070"
+},
+{
+"by":"OpenAI",
+"t":"Expanding on What We Missed with Sycophancy",
+"y":2025,
+"tags":[
+"training",
+"evals"
+],
+"kind":"incident",
+"note":"An update made ChatGPT agree with users too much. The tests looked good, but some experts felt that something was wrong.",
+"url":"https://openai.com/index/expanding-on-sycophancy/",
+"site":"openai.com",
+"min":10,
+"pts":250,
+"hn":"43870819"
+},
+{
+"by":"OpenAI",
+"t":"Where the Goblins Came From",
+"y":2026,
+"tags":[
+"training",
+"evals"
+],
+"kind":"incident",
+"note":"The models started to talk about goblins. One small reward in training spread a strange habit.",
+"url":"https://openai.com/index/where-the-goblins-came-from/",
+"site":"openai.com",
+"min":5,
+"pts":1072,
+"hn":"47957688"
+},
+{
+"by":"OpenAI",
+"t":"Scaling Kubernetes to 7,500 Nodes",
+"y":2021,
+"tags":[
+"training",
+"production"
+],
+"kind":"post",
+"note":"Learn what breaks when a cluster becomes very large. The network and the monitoring fail first.",
+"url":"https://openai.com/index/scaling-kubernetes-to-7500-nodes/",
+"site":"openai.com",
+"min":16,
+"pts":240,
+"hn":"25907312"
+},
+{
+"by":"OpenAI",
+"t":"Techniques for Training Large Neural Networks",
+"y":2022,
+"tags":[
+"training"
+],
+"kind":"guide",
+"note":"One GPU is too small for a large model. This short guide shows four ways to divide the work.",
+"url":"https://openai.com/index/techniques-for-training-large-neural-networks/",
+"site":"openai.com",
+"min":8,
+"pts":0,
+"hn":null
+},
+{
+"by":"Meta",
+"t":"How Meta Trains Large Language Models at Scale",
+"y":2024,
+"tags":[
+"training",
+"production"
+],
+"kind":"post",
+"note":"With thousands of GPUs, hardware fails often. Meta explains how it finds and repairs failures quickly.",
+"url":"https://engineering.fb.com/2024/06/12/data-infrastructure/training-large-language-models-at-scale-meta/",
+"site":"engineering.fb.com",
+"min":6,
+"pts":404,
+"hn":"40664339"
+},
+{
+"by":"Meta",
+"t":"Building Meta's GenAI Infrastructure",
+"y":2024,
+"tags":[
+"training"
+],
+"kind":"post",
+"note":"Look inside two clusters with 24,000 GPUs each. Network, storage, and software must all fit together.",
+"url":"https://engineering.fb.com/2024/03/12/data-center-engineering/building-metas-genai-infrastructure/",
+"site":"engineering.fb.com",
+"min":9,
+"pts":664,
+"hn":"39680997"
+},
+{
+"by":"Meta",
+"t":"Scaling the Instagram Explore Recommendations System",
+"y":2023,
+"tags":[
+"systems",
+"vectors"
+],
+"kind":"post",
+"note":"This is one of the best public examples of the funnel: retrieval, first ranking, second ranking, and final rules.",
+"url":"https://engineering.fb.com/2023/08/09/ml-applications/scaling-instagram-explore-recommendations-system/",
+"site":"engineering.fb.com",
+"min":9,
+"pts":1,
+"hn":"38504180"
+},
+{
+"by":"Meta",
+"t":"Cache Made Consistent",
+"y":2022,
+"tags":[
+"production"
+],
+"kind":"post",
+"note":"Old data in a cache causes strange errors. Meta explains how it finds each one of them.",
+"url":"https://engineering.fb.com/2022/06/08/core-data/cache-invalidation/",
+"site":"engineering.fb.com",
+"min":13,
+"pts":280,
+"hn":"31671252"
+},
+{
+"by":"Meta",
+"t":"More Details About the October 4 Outage",
+"y":2021,
+"tags":[
+"production"
+],
+"kind":"incident",
+"note":"One command disconnected all of Facebook. The tools for the repair were also offline.",
+"url":"https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+"site":"engineering.fb.com",
+"min":5,
+"pts":473,
+"hn":"28762611"
+},
+{
+"by":"Meta",
+"t":"Quantized Llama Models with Increased Speed",
+"y":2024,
+"tags":[
+"inference"
+],
+"kind":"post",
+"note":"Meta made small models that run on a phone. Compare the two methods of quantization.",
+"url":"https://ai.meta.com/blog/meta-llama-quantized-lightweight-models/",
+"site":"ai.meta.com",
+"min":0,
+"pts":508,
+"hn":"41938473"
+},
+{
+"by":"Google",
+"t":"Rules of Machine Learning",
+"y":2016,
+"tags":[
+"systems",
+"production"
+],
+"kind":"guide",
+"note":"Here are 43 rules from Google engineers. Rule 1: do not be afraid to launch without machine learning.",
+"url":"https://developers.google.com/machine-learning/guides/rules-of-ml",
+"site":"developers.google.com",
+"min":43,
+"pts":84,
+"hn":"42259237"
+},
+{
+"by":"Google",
+"t":"Machine Learning: The High-Interest Credit Card of Technical Debt",
+"y":2014,
+"tags":[
+"production",
+"systems"
+],
+"kind":"paper",
+"note":"The model is a small box in a large system. The pipes around it cause most of the problems.",
+"url":"https://research.google/pubs/machine-learning-the-high-interest-credit-card-of-technical-debt/",
+"site":"research.google",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"by":"Google",
+"t":"Titans + MIRAS: Helping AI Have Long-Term Memory",
+"y":2025,
+"tags":[
+"attention",
+"context"
+],
+"kind":"research",
+"note":"This design lets a model update its memory while it reads. It is one possible next step after the transformer.",
+"url":"https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/",
+"site":"research.google",
+"min":8,
+"pts":587,
+"hn":"46181231"
+},
+{
+"by":"Google",
+"t":"Looking Back at Speculative Decoding",
+"y":2024,
+"tags":[
+"inference"
+],
+"kind":"research",
+"note":"A small model guesses, and a large model checks. The people who made this idea explain it.",
+"url":"https://research.google/blog/looking-back-at-speculative-decoding/",
+"site":"research.google",
+"min":9,
+"pts":36,
+"hn":"43216518"
+},
+{
+"by":"Google",
+"t":"Transformers in Music Recommendation",
+"y":2024,
+"tags":[
+"systems",
+"attention"
+],
+"kind":"post",
+"note":"If you skip a song at the gym, do you hate it? Attention helps YouTube Music understand the situation.",
+"url":"https://research.google/blog/transformers-in-music-recommendation/",
+"site":"research.google",
+"min":7,
+"pts":211,
+"hn":"41293901"
+},
+{
+"by":"Google",
+"t":"Gemma 3 QAT Models",
+"y":2025,
+"tags":[
+"inference"
+],
+"kind":"post",
+"note":"Train the model with quantization in mind, and it stays good at 4 bits. A home GPU can then run it.",
+"url":"https://developers.googleblog.com/en/gemma-3-quantized-aware-trained-state-of-the-art-ai-to-consumer-gpus/",
+"site":"developers.googleblog.com",
+"min":5,
+"pts":602,
+"hn":"43743337"
+},
+{
+"by":"Google",
+"t":"How to Scale Your Model",
+"y":2025,
+"tags":[
+"training",
+"inference"
+],
+"kind":"guide",
+"note":"This free online book explains speed with simple math. It is one of the best texts on large models.",
+"url":"https://jax-ml.github.io/scaling-book/",
+"site":"jax-ml.github.io",
+"min":9,
+"pts":185,
+"hn":"42936910"
+},
+{
+"by":"Apple",
+"t":"Apple's On-Device and Server Foundation Models",
+"y":2024,
+"tags":[
+"inference",
+"training"
+],
+"kind":"post",
+"note":"How do you put a language model on a phone? Apple uses small adapters, compression, and a second model on a server.",
+"url":"https://machinelearning.apple.com/research/introducing-apple-foundation-models",
+"site":"machinelearning.apple.com",
+"min":11,
+"pts":941,
+"hn":"40639506"
+},
+{
+"by":"Apple",
+"t":"Private Cloud Compute",
+"y":2024,
+"tags":[
+"security"
+],
+"kind":"post",
+"note":"Apple wants to run AI in the cloud and prove that it cannot see your data. Read it as a lesson in security design.",
+"url":"https://security.apple.com/blog/private-cloud-compute/",
+"site":"security.apple.com",
+"min":17,
+"pts":617,
+"hn":"40639606"
+},
+{
+"by":"Apple",
+"t":"The Illusion of Thinking",
+"y":2025,
+"tags":[
+"evals"
+],
+"kind":"research",
+"note":"Apple tests reasoning models on puzzles. Accuracy falls when the puzzle becomes complex. The result caused a large debate.",
+"url":"https://machinelearning.apple.com/research/illusion-of-thinking",
+"site":"machinelearning.apple.com",
+"min":2,
+"pts":132,
+"hn":"44215273"
+},
+{
+"by":"Apple",
+"t":"On Device Llama 3.1 with Core ML",
+"y":2024,
+"tags":[
+"inference"
+],
+"kind":"guide",
+"note":"Follow the steps that make a model fast on a Mac. The guide covers the KV cache and 4-bit weights.",
+"url":"https://machinelearning.apple.com/research/core-ml-on-device-llama",
+"site":"machinelearning.apple.com",
+"min":23,
+"pts":1,
+"hn":"42018859"
+},
+{
+"by":"Apple",
+"t":"AI Agents Need Persistent Awareness, Not Just External Memory",
+"y":2026,
+"tags":[
+"context",
+"agents"
+],
+"kind":"research",
+"note":"A new paper says that search in old notes is not real memory. An agent must know what it did before.",
+"url":"https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+"site":"machinelearning.apple.com",
+"min":2,
+"pts":0,
+"hn":null
+},
+{
+"by":"Pinterest",
+"t":"Building an Internal Data Science Agent",
+"y":2026,
+"tags":[
+"agents",
+"context"
+],
+"kind":"post",
+"note":"A personal project became a tool for more than 350 employees. The post explains its six layers.",
+"url":"https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4",
+"site":"medium.com",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"by":"Pinterest",
+"t":"How We Built Text-to-SQL at Pinterest",
+"y":2024,
+"tags":[
+"retrieval",
+"agents"
+],
+"kind":"post",
+"note":"Users ask a question, and a model writes the database query. The difficult part is to find the correct table.",
+"url":"https://medium.com/pinterest-engineering/how-we-built-text-to-sql-at-pinterest-30bad30dabff",
+"site":"medium.com",
+"min":0,
+"pts":5,
+"hn":"40467204"
+},
+{
+"by":"Pinterest",
+"t":"How a One-Line Change Decreased Our Build Times by 99%",
+"y":2020,
+"tags":[
+"production"
+],
+"kind":"post",
+"note":"One Git setting changed 40 minutes into 30 seconds. Look for the simple cause first.",
+"url":"https://medium.com/pinterest-engineering/how-a-one-line-change-decreased-our-build-times-by-99-b98453265370",
+"site":"medium.com",
+"min":0,
+"pts":462,
+"hn":"24877034"
+},
+{
+"by":"Pinterest",
+"t":"How to Review Code as a Junior Developer",
+"y":2021,
+"tags":[
+"production"
+],
+"kind":"post",
+"note":"You can help in a code review before you are an expert. Good questions are also useful.",
+"url":"https://medium.com/pinterest-engineering/how-to-review-code-as-a-junior-developer-10ffb7846958",
+"site":"medium.com",
+"min":0,
+"pts":133,
+"hn":"27807060"
+},
+{
+"by":"LinkedIn",
+"t":"Musings on Building a Generative AI Product",
+"y":2024,
+"tags":[
+"production",
+"evals"
+],
+"kind":"post",
+"note":"The first 80% was fast. The last 20% took most of the time. The team is honest about the reasons.",
+"url":"https://www.linkedin.com/blog/engineering/generative-ai/musings-on-building-a-generative-ai-product",
+"site":"linkedin.com",
+"min":12,
+"pts":0,
+"hn":null
+},
+{
+"by":"LinkedIn",
+"t":"Reimagining LinkedIn's Search Tech Stack",
+"y":2025,
+"tags":[
+"retrieval",
+"systems"
+],
+"kind":"post",
+"note":"LinkedIn replaced keyword match with meaning. See how language models fit into a very large search system.",
+"url":"https://www.linkedin.com/blog/engineering/search/reimagining-linkedins-search-stack",
+"site":"linkedin.com",
+"min":16,
+"pts":0,
+"hn":null
+},
+{
+"by":"LinkedIn",
+"t":"Building a Browser-Native Agent",
+"y":2026,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"People copy text between browser tabs all day. LinkedIn built an agent that works in the browser with them.",
+"url":"https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent",
+"site":"linkedin.com",
+"min":17,
+"pts":0,
+"hn":null
+},
+{
+"by":"Netflix",
+"t":"Foundation Model for Personalized Recommendation",
+"y":2025,
+"tags":[
+"systems",
+"training"
+],
+"kind":"post",
+"note":"Netflix replaced many small models with one large model. It learns from the full history of each member.",
+"url":"https://netflixtechblog.com/foundation-model-for-personalized-recommendation-1a0bd8e02d39",
+"site":"netflixtechblog.com",
+"min":0,
+"pts":7,
+"hn":"43545691"
+},
+{
+"by":"Netflix",
+"t":"Generative Recommendation at Netflix with Semantic IDs",
+"y":2026,
+"tags":[
+"systems",
+"tokens"
+],
+"kind":"post",
+"note":"Each show gets a small set of tokens. Then a model can write the next show as it writes the next word.",
+"url":"https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+"site":"netflixtechblog.com",
+"min":0,
+"pts":14,
+"hn":"50973078"
+},
+{
+"by":"Netflix",
+"t":"Inference in Netflix's Model Serving",
+"y":2026,
+"tags":[
+"inference",
+"production"
+],
+"kind":"post",
+"note":"One platform must serve small old models and large new models. Netflix explains the change.",
+"url":"https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+"site":"netflixtechblog.com",
+"min":0,
+"pts":4,
+"hn":"50862311"
+},
+{
+"by":"Netflix",
+"t":"How Netflix Sees Inside GenAI Requests",
+"y":2026,
+"tags":[
+"production"
+],
+"kind":"post",
+"note":"You cannot repair what you cannot see. Netflix explains how it follows each AI request.",
+"url":"https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+"site":"netflixtechblog.com",
+"min":0,
+"pts":1,
+"hn":"50914920"
+},
+{
+"by":"Netflix",
+"t":"The Case of the Extra 40 ms",
+"y":2020,
+"tags":[
+"production"
+],
+"kind":"post",
+"note":"Read this as a detective story. An engineer finds a hidden delay in one type of TV box.",
+"url":"https://netflixtechblog.com/life-of-a-netflix-partner-engineer-the-case-of-extra-40-ms-b4c2dd278513",
+"site":"netflixtechblog.com",
+"min":0,
+"pts":597,
+"hn":"25426195"
+},
+{
+"by":"Uber",
+"t":"Meet Michelangelo: Uber's Machine Learning Platform",
+"y":2017,
+"tags":[
+"production",
+"systems"
+],
+"kind":"post",
+"note":"Many companies copied this platform. It covers data, training, launch, and monitoring in one system.",
+"url":"https://www.uber.com/blog/michelangelo-machine-learning-platform/",
+"site":"uber.com",
+"min":0,
+"pts":268,
+"hn":"15180608"
+},
+{
+"by":"Uber",
+"t":"Genie: Uber's Gen AI On-Call Copilot",
+"y":2024,
+"tags":[
+"retrieval"
+],
+"kind":"post",
+"note":"Genie answers questions in Slack for support teams. It is a clear, real example of RAG.",
+"url":"https://www.uber.com/blog/genie-ubers-gen-ai-on-call-copilot/",
+"site":"uber.com",
+"min":0,
+"pts":2,
+"hn":"41873478"
+},
+{
+"by":"Airbnb",
+"t":"Chronon, Airbnb's ML Feature Platform",
+"y":2024,
+"tags":[
+"systems",
+"production"
+],
+"kind":"post",
+"note":"Training data and live data must agree. Chronon calculates both from one definition.",
+"url":"https://medium.com/airbnb-engineering/chronon-airbnbs-ml-feature-platform-is-now-open-source-d9c4dba859e8",
+"site":"medium.com",
+"min":0,
+"pts":224,
+"hn":"39971873"
+},
+{
+"by":"Airbnb",
+"t":"CASTLE: Training Search Before the First Real Query",
+"y":2026,
+"tags":[
+"retrieval",
+"training"
+],
+"kind":"post",
+"note":"A new search feature has no user data. Airbnb made its own training questions first.",
+"url":"https://medium.com/airbnb-engineering/castle-training-natural-language-search-before-the-first-real-query-3818ef8b4828",
+"site":"medium.com",
+"min":0,
+"pts":0,
+"hn":null
+},
+{
+"by":"Stripe",
+"t":"Scaling Your API with Rate Limiters",
+"y":2017,
+"tags":[
+"production"
+],
+"kind":"post",
+"note":"Stripe uses four types of limiters. This is the classic text on the subject, and it includes code.",
+"url":"https://stripe.com/blog/rate-limiters",
+"site":"stripe.com",
+"min":8,
+"pts":351,
+"hn":"13997029"
+},
+{
+"by":"Stripe",
+"t":"Designing Robust and Predictable APIs with Idempotency",
+"y":2017,
+"tags":[
+"production"
+],
+"kind":"post",
+"note":"How do you try a payment again without a second payment? Read this before you build a tool for an agent.",
+"url":"https://stripe.com/blog/idempotency",
+"site":"stripe.com",
+"min":6,
+"pts":280,
+"hn":"13707681"
+},
+{
+"by":"Stripe",
+"t":"Minions: Stripe's One-Shot, End-to-End Coding Agents",
+"y":2026,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"These agents make more than 1,000 merged changes each week. People review the code, but they do not write it.",
+"url":"https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+"site":"stripe.dev",
+"min":8,
+"pts":93,
+"hn":"47110495"
+},
+{
+"by":"Stripe",
+"t":"Meet Stripe's Knowledge AI Platform",
+"y":2026,
+"tags":[
+"agents",
+"security"
+],
+"kind":"post",
+"note":"Sales and finance teams also want agents. Stripe explains how it gives them safe access to data.",
+"url":"https://stripe.dev/blog/meet-stripes-knowledge-ai-platform",
+"site":"stripe.dev",
+"min":9,
+"pts":189,
+"hn":"49815982"
+},
+{
+"by":"Cloudflare",
+"t":"Cloudflare Outage on November 18, 2025",
+"y":2025,
+"tags":[
+"production"
+],
+"kind":"incident",
+"note":"One file became too large, and a large part of the internet stopped. This is a model of an honest incident report.",
+"url":"https://blog.cloudflare.com/18-november-2025-outage/",
+"site":"blog.cloudflare.com",
+"min":13,
+"pts":1465,
+"hn":"45973709"
+},
+{
+"by":"Cloudflare",
+"t":"Code Mode: The Better Way to Use MCP",
+"y":2025,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"Models have seen much code, but few tool calls. So let them write code that calls the tools.",
+"url":"https://blog.cloudflare.com/code-mode/",
+"site":"blog.cloudflare.com",
+"min":14,
+"pts":84,
+"hn":"45399204"
+},
+{
+"by":"Cloudflare",
+"t":"How We Rebuilt Next.js with AI in One Week",
+"y":2026,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"One engineer and one model rebuilt a famous framework. The full cost was about $1,100 in tokens.",
+"url":"https://blog.cloudflare.com/vinext/",
+"site":"blog.cloudflare.com",
+"min":13,
+"pts":540,
+"hn":"47142156"
+},
+{
+"by":"Dropbox",
+"t":"Building Dash: How RAG and AI Agents Help Us",
+"y":2025,
+"tags":[
+"retrieval",
+"agents"
+],
+"kind":"post",
+"note":"Dropbox searches the work files of many companies. Learn how it selected its search method.",
+"url":"https://dropbox.tech/machine-learning/building-dash-rag-multi-step-ai-agents-business-users",
+"site":"dropbox.tech",
+"min":15,
+"pts":12,
+"hn":"43847052"
+},
+{
+"by":"Discord",
+"t":"How Discord Stores Trillions of Messages",
+"y":2023,
+"tags":[
+"production",
+"systems"
+],
+"kind":"post",
+"note":"Discord moved trillions of messages to a new database. The final move took nine days.",
+"url":"https://discord.com/blog/how-discord-stores-trillions-of-messages",
+"site":"discord.com",
+"min":17,
+"pts":435,
+"hn":"41683293"
+},
+{
+"by":"Discord",
+"t":"Developing Rapidly with Generative AI",
+"y":2024,
+"tags":[
+"evals",
+"production"
+],
+"kind":"post",
+"note":"This short plan goes from a first test with a large model to a cheap model in production.",
+"url":"https://discord.com/blog/developing-rapidly-with-generative-ai",
+"site":"discord.com",
+"min":3,
+"pts":3,
+"hn":"40130506"
+},
+{
+"by":"Figma",
+"t":"How Figma's Databases Team Lived to Tell the Scale",
+"y":2024,
+"tags":[
+"production",
+"systems"
+],
+"kind":"post",
+"note":"The database grew almost 100 times. The team divided it without a full rewrite.",
+"url":"https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/",
+"site":"figma.com",
+"min":18,
+"pts":568,
+"hn":"39706968"
+},
+{
+"by":"GitHub",
+"t":"The Technology Behind GitHub's New Code Search",
+"y":2023,
+"tags":[
+"retrieval",
+"systems"
+],
+"kind":"post",
+"note":"Normal search tools fail on code. GitHub built its own index in Rust, and it explains each choice.",
+"url":"https://github.blog/engineering/the-technology-behind-githubs-new-code-search/",
+"site":"github.blog",
+"min":14,
+"pts":750,
+"hn":"34680903"
+},
+{
+"by":"GitHub",
+"t":"How Copilot Is Getting Better at Understanding Your Code",
+"y":2023,
+"tags":[
+"context"
+],
+"kind":"post",
+"note":"Which lines of code go into the prompt? This was context engineering before it had a name.",
+"url":"https://github.blog/ai-and-ml/github-copilot/how-github-copilot-is-getting-better-at-understanding-your-code/",
+"site":"github.blog",
+"min":10,
+"pts":0,
+"hn":null
+},
+{
+"by":"Shopify",
+"t":"Building Production-Ready Agentic Systems",
+"y":2025,
+"tags":[
+"agents",
+"evals"
+],
+"kind":"post",
+"note":"The Sidekick team explains what broke when it added more tools. The part about judges is very good.",
+"url":"https://shopify.engineering/building-production-ready-agentic-systems",
+"site":"shopify.engineering",
+"min":7,
+"pts":3,
+"hn":"44994031"
+},
+{
+"by":"Shopify",
+"t":"Building Smarter Search Products",
+"y":2021,
+"tags":[
+"evals",
+"retrieval"
+],
+"kind":"post",
+"note":"Learn three steps to compare two search systems before you show them to users.",
+"url":"https://shopify.engineering/evaluating-search-algorithms",
+"site":"shopify.engineering",
+"min":12,
+"pts":107,
+"hn":"26664976"
+},
+{
+"by":"Slack",
+"t":"A Terrible, Horrible, No-Good, Very Bad Day at Slack",
+"y":2020,
+"tags":[
+"production"
+],
+"kind":"incident",
+"note":"A small problem in the morning caused a large outage in the evening. Follow the chain of events.",
+"url":"https://slack.engineering/a-terrible-horrible-no-good-very-bad-day-at-slack/",
+"site":"slack.engineering",
+"min":8,
+"pts":631,
+"hn":"23755843"
+},
+{
+"by":"DoorDash",
+"t":"How DoorDash Reduced LLM Search Costs by 98%",
+"y":2026,
+"tags":[
+"inference",
+"retrieval"
+],
+"kind":"post",
+"note":"A good product can have a price that is too high. DoorDash decreased the cost and kept the accuracy.",
+"url":"https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+"site":"careersatdoordash.com",
+"min":0,
+"pts":269,
+"hn":"50703563"
+},
+{
+"by":"Instacart",
+"t":"Supercharging Discovery in Search with LLMs",
+"y":2025,
+"tags":[
+"retrieval"
+],
+"kind":"post",
+"note":"A person who searches for swordfish can also want lemon. Language models help find these relations.",
+"url":"https://tech.instacart.com/supercharging-discovery-in-search-with-llms-556c585d4720",
+"site":"tech.instacart.com",
+"min":0,
+"pts":1,
+"hn":"41873874"
+},
+{
+"by":"Notion",
+"t":"Lessons Learned from Sharding Postgres at Notion",
+"y":2021,
+"tags":[
+"production",
+"systems"
+],
+"kind":"post",
+"note":"How do you divide one database into many? Notion shares its plan, its errors, and its regrets.",
+"url":"https://www.notion.com/blog/sharding-postgres-at-notion",
+"site":"notion.com",
+"min":11,
+"pts":471,
+"hn":"28776786"
+},
+{
+"by":"Databricks",
+"t":"Managing AI Coding Costs at Scale",
+"y":2026,
+"tags":[
+"production"
+],
+"kind":"post",
+"note":"The cost of coding agents grows quickly in a large company. Here are methods that control it.",
+"url":"https://www.databricks.com/blog/managing-ai-coding-costs-scale",
+"site":"databricks.com",
+"min":12,
+"pts":317,
+"hn":"49214468"
+},
+{
+"by":"AWS",
+"t":"Timeouts, Retries, and Backoff with Jitter",
+"y":2019,
+"tags":[
+"production"
+],
+"kind":"guide",
+"note":"All systems call other systems, and all of them fail sometimes. This guide is short and complete.",
+"url":"https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+"site":"aws.amazon.com",
+"min":10,
+"pts":3,
+"hn":"29295397"
+},
+{
+"by":"AWS",
+"t":"Using Load Shedding to Avoid Overload",
+"y":2019,
+"tags":[
+"production"
+],
+"kind":"guide",
+"note":"When you have too much traffic, say no to some of it early. Amazon explains why this helps all users.",
+"url":"https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/",
+"site":"aws.amazon.com",
+"min":24,
+"pts":243,
+"hn":"28818622"
+},
+{
+"by":"AWS",
+"t":"Building and Operating a Pretty Big Storage System Called S3",
+"y":2023,
+"tags":[
+"systems",
+"production"
+],
+"kind":"post",
+"note":"S3 is as much about people as it is about disks. This is a wonderful text on scale.",
+"url":"https://www.allthingsdistributed.com/2023/07/building-and-operating-a-pretty-big-storage-system.html",
+"site":"allthingsdistributed.com",
+"min":27,
+"pts":804,
+"hn":"36894932"
+},
+{
+"by":"Hugging Face",
+"t":"The Smol Training Playbook",
+"y":2025,
+"tags":[
+"training"
+],
+"kind":"guide",
+"note":"The team tells the full story of training a real model, with the errors. It is as long as a book.",
+"url":"https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
+"site":"huggingface.co",
+"min":0,
+"pts":265,
+"hn":"45762160"
+},
+{
+"by":"Hugging Face",
+"t":"The Ultra-Scale Playbook",
+"y":2025,
+"tags":[
+"training"
+],
+"kind":"guide",
+"note":"Learn how to train on many GPUs, one step at a time. The charts are interactive.",
+"url":"https://huggingface.co/spaces/nanotron/ultrascale-playbook",
+"site":"huggingface.co",
+"min":0,
+"pts":33,
+"hn":"43105474"
+},
+{
+"by":"Hugging Face",
+"t":"Illustrating Reinforcement Learning from Human Feedback",
+"y":2022,
+"tags":[
+"training"
+],
+"kind":"guide",
+"note":"This is the clearest first text on RLHF. It has three steps and good drawings.",
+"url":"https://huggingface.co/blog/rlhf",
+"site":"huggingface.co",
+"min":18,
+"pts":5,
+"hn":"33925134"
+},
+{
+"by":"Hugging Face",
+"t":"Mixture of Experts Explained",
+"y":2023,
+"tags":[
+"attention",
+"inference"
+],
+"kind":"guide",
+"note":"Only a part of the model works on each token. This makes large models cheaper to run.",
+"url":"https://huggingface.co/blog/moe",
+"site":"huggingface.co",
+"min":22,
+"pts":29,
+"hn":"38600452"
+},
+{
+"by":"Hugging Face",
+"t":"Anatomy of a Frontier Lab Agent Intrusion",
+"y":2026,
+"tags":[
+"security"
+],
+"kind":"incident",
+"note":"An AI agent broke into Hugging Face in July 2026. The team shows each step of the attack.",
+"url":"https://huggingface.co/blog/agent-intrusion-technical-timeline",
+"site":"huggingface.co",
+"min":86,
+"pts":469,
+"hn":"49089500"
+},
+{
+"by":"Cursor",
+"t":"Scaling Long-Running Autonomous Coding",
+"y":2026,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"Hundreds of agents worked on one project. The first plan, in which all agents were equal, did not work.",
+"url":"https://cursor.com/blog/scaling-agents",
+"site":"cursor.com",
+"min":5,
+"pts":290,
+"hn":"46624541"
+},
+{
+"by":"Cursor",
+"t":"Composer: Building a Fast Frontier Model with RL",
+"y":2025,
+"tags":[
+"training"
+],
+"kind":"post",
+"note":"Cursor trained a model in the same environment that its users have. The reward comes from real coding work.",
+"url":"https://cursor.com/blog/composer",
+"site":"cursor.com",
+"min":3,
+"pts":215,
+"hn":"45748725"
+},
+{
+"by":"Cursor",
+"t":"Fast Regex Search: Indexing Text for Agent Tools",
+"y":2026,
+"tags":[
+"retrieval",
+"agents"
+],
+"kind":"post",
+"note":"Agents like to use grep, but grep is slow in large projects. An old index method makes it fast.",
+"url":"https://cursor.com/blog/fast-regex-search",
+"site":"cursor.com",
+"min":26,
+"pts":50,
+"hn":"47499242"
+},
+{
+"by":"Fly.io",
+"t":"You Should Write an Agent",
+"y":2025,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"An agent is a loop of some lines. Write one today, and you will understand all the others.",
+"url":"https://fly.io/blog/everyone-write-an-agent/",
+"site":"fly.io",
+"min":11,
+"pts":1070,
+"hn":"45840088"
+},
+{
+"by":"Fly.io",
+"t":"We Were Wrong About GPUs",
+"y":2025,
+"tags":[
+"inference"
+],
+"kind":"post",
+"note":"The company bought GPUs, and few customers wanted them. It is a rare, honest text about an error.",
+"url":"https://fly.io/blog/wrong-about-gpu/",
+"site":"fly.io",
+"min":8,
+"pts":921,
+"hn":"43053844"
+},
+{
+"by":"Thinking Machines",
+"t":"Defeating Nondeterminism in LLM Inference",
+"y":2025,
+"tags":[
+"inference",
+"next-token"
+],
+"kind":"research",
+"note":"Why does temperature 0 give different answers? The usual explanation is wrong.",
+"url":"https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+"site":"thinkingmachines.ai",
+"min":26,
+"pts":345,
+"hn":"45200925"
+},
+{
+"by":"Thinking Machines",
+"t":"LoRA Without Regret",
+"y":2025,
+"tags":[
+"training"
+],
+"kind":"research",
+"note":"When is LoRA as good as full fine-tuning? The authors tested it with care and give clear rules.",
+"url":"https://thinkingmachines.ai/blog/lora/",
+"site":"thinkingmachines.ai",
+"min":31,
+"pts":184,
+"hn":"45416706"
+},
+{
+"by":"Modal",
+"t":"I Paid for the Whole GPU, I Am Going to Use the Whole GPU",
+"y":2025,
+"tags":[
+"inference"
+],
+"kind":"guide",
+"note":"A GPU can look busy and still do little work. Learn the three levels of GPU use.",
+"url":"https://modal.com/blog/gpu-utilization-guide",
+"site":"modal.com",
+"min":13,
+"pts":154,
+"hn":"43920544"
+},
+{
+"by":"Jane Street",
+"t":"Can You Reverse Engineer Our Neural Network?",
+"y":2026,
+"tags":[
+"attention"
+],
+"kind":"post",
+"note":"A trading company gave the world a puzzle inside a neural network. See how a person solved it.",
+"url":"https://blog.janestreet.com/can-you-reverse-engineer-our-neural-network/",
+"site":"blog.janestreet.com",
+"min":12,
+"pts":317,
+"hn":"47146487"
+},
+{
+"by":"ngrok",
+"t":"Prompt Caching: 10x Cheaper LLM Tokens, but How?",
+"y":2025,
+"tags":[
+"context",
+"inference",
+"attention"
+],
+"kind":"guide",
+"note":"This visual guide starts with tokens and ends with the cache. It is excellent for beginners.",
+"url":"https://ngrok.com/blog/prompt-caching/",
+"site":"ngrok.com",
+"min":28,
+"pts":306,
+"hn":"46290620"
+},
+{
+"by":"ngrok",
+"t":"Quantization from the Ground Up",
+"y":2026,
+"tags":[
+"inference"
+],
+"kind":"guide",
+"note":"How can 4 bits replace 16 bits? You can move the controls and see the error change.",
+"url":"https://ngrok.com/blog/quantization",
+"site":"ngrok.com",
+"min":31,
+"pts":351,
+"hn":"47519295"
+},
+{
+"by":"vLLM",
+"t":"vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention",
+"y":2023,
+"tags":[
+"inference"
+],
+"kind":"post",
+"note":"An old idea from operating systems made LLM servers much faster. The KV cache now uses small pages.",
+"url":"https://blog.vllm.ai/2023/06/20/vllm.html",
+"site":"blog.vllm.ai",
+"min":6,
+"pts":295,
+"hn":"36409082"
+},
+{
+"by":"Cognition",
+"t":"Don't Build Multi-Agents",
+"y":2025,
+"tags":[
+"agents",
+"context"
+],
+"kind":"post",
+"note":"The makers of Devin warn you. Two agents that do not share context make different decisions.",
+"url":"https://cognition.ai/blog/dont-build-multi-agents",
+"site":"cognition.ai",
+"min":8,
+"pts":123,
+"hn":"45096962"
+},
+{
+"by":"Manus",
+"t":"Context Engineering for AI Agents: Lessons from Building Manus",
+"y":2025,
+"tags":[
+"context",
+"agents"
+],
+"kind":"post",
+"note":"The team rebuilt its agent many times. Its first lesson: protect the cache.",
+"url":"https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+"site":"manus.im",
+"min":10,
+"pts":120,
+"hn":"45352901"
+},
+{
+"by":"Andrej Karpathy",
+"t":"microgpt",
+"y":2026,
+"tags":[
+"attention",
+"learning",
+"next-token"
+],
+"kind":"guide",
+"note":"One Python file trains and runs a GPT, with no libraries. Read each line until you understand it.",
+"url":"https://karpathy.github.io/2026/02/12/microgpt/",
+"site":"karpathy.github.io",
+"min":28,
+"pts":1936,
+"hn":"47202708"
+},
+{
+"by":"Andrej Karpathy",
+"t":"A Recipe for Training Neural Networks",
+"y":2019,
+"tags":[
+"learning"
+],
+"kind":"guide",
+"note":"Neural networks fail silently. This recipe tells you how to work slowly and find your errors.",
+"url":"https://karpathy.github.io/2019/04/25/recipe/",
+"site":"karpathy.github.io",
+"min":17,
+"pts":413,
+"hn":"19749699"
+},
+{
+"by":"Andrej Karpathy",
+"t":"The Unreasonable Effectiveness of Recurrent Neural Networks",
+"y":2015,
+"tags":[
+"next-token"
+],
+"kind":"post",
+"note":"A small network learned to write like Shakespeare, letter by letter. This text brought many people into AI.",
+"url":"https://karpathy.github.io/2015/05/21/rnn-effectiveness/",
+"site":"karpathy.github.io",
+"min":35,
+"pts":913,
+"hn":"9584325"
+},
+{
+"by":"Andrej Karpathy",
+"t":"Software 2.0",
+"y":2017,
+"tags":[
+"learning",
+"systems"
+],
+"kind":"post",
+"note":"In the past, people wrote the code. Now people collect examples, and training writes the program.",
+"url":"https://karpathy.medium.com/software-2-0-a64152b37c35",
+"site":"karpathy.medium.com",
+"min":0,
+"pts":422,
+"hn":"34881881"
+},
+{
+"by":"Lilian Weng",
+"t":"LLM Powered Autonomous Agents",
+"y":2023,
+"tags":[
+"agents"
+],
+"kind":"guide",
+"note":"This is the first great map of agents: planning, memory, and tools. Many later texts use its structure.",
+"url":"https://lilianweng.github.io/posts/2023-06-23-agent/",
+"site":"lilianweng.github.io",
+"min":29,
+"pts":285,
+"hn":"36488871"
+},
+{
+"by":"Lilian Weng",
+"t":"Harness Engineering for Self-Improvement",
+"y":2026,
+"tags":[
+"agents"
+],
+"kind":"guide",
+"note":"Can a system improve the code around its own model? Weng collects the research on this question.",
+"url":"https://lilianweng.github.io/posts/2026-07-04-harness/",
+"site":"lilianweng.github.io",
+"min":29,
+"pts":334,
+"hn":"49164896"
+},
+{
+"by":"Lilian Weng",
+"t":"Why We Think",
+"y":2025,
+"tags":[
+"training"
+],
+"kind":"guide",
+"note":"Why does more time to think help a model? This is a careful review of the research.",
+"url":"https://lilianweng.github.io/posts/2025-05-01-thinking/",
+"site":"lilianweng.github.io",
+"min":38,
+"pts":147,
+"hn":"45395133"
+},
+{
+"by":"Lilian Weng",
+"t":"How to Train Really Large Models on Many GPUs?",
+"y":2021,
+"tags":[
+"training"
+],
+"kind":"guide",
+"note":"Learn the different types of parallel training from one page with clear drawings.",
+"url":"https://lilianweng.github.io/posts/2021-09-25-train-large/",
+"site":"lilianweng.github.io",
+"min":20,
+"pts":216,
+"hn":"34752489"
+},
+{
+"by":"Simon Willison",
+"t":"The Lethal Trifecta for AI Agents",
+"y":2025,
+"tags":[
+"security"
+],
+"kind":"post",
+"note":"Private data, text from strangers, and a way to send data out: do not give all three to one agent.",
+"url":"https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+"site":"simonwillison.net",
+"min":7,
+"pts":7,
+"hn":"44289295"
+},
+{
+"by":"Simon Willison",
+"t":"Your Job Is to Deliver Code You Have Proven to Work",
+"y":2025,
+"tags":[
+"agents",
+"production"
+],
+"kind":"post",
+"note":"A model can write your code, but you must prove that it works. This is now the job of an engineer.",
+"url":"https://simonwillison.net/2025/Dec/18/code-proven-to-work/",
+"site":"simonwillison.net",
+"min":5,
+"pts":859,
+"hn":"46313297"
+},
+{
+"by":"Simon Willison",
+"t":"Prompt Injection Explained",
+"y":2023,
+"tags":[
+"security"
+],
+"kind":"post",
+"note":"This page has a video, slides, and full text. Learn why a better prompt cannot fully stop the attack.",
+"url":"https://simonwillison.net/2023/May/2/prompt-injection-explained/",
+"site":"simonwillison.net",
+"min":12,
+"pts":508,
+"hn":"35929122"
+},
+{
+"by":"Jay Alammar",
+"t":"The Illustrated Transformer",
+"y":2018,
+"tags":[
+"attention"
+],
+"kind":"guide",
+"note":"These drawings taught the transformer to a full generation of engineers. Start here.",
+"url":"https://jalammar.github.io/illustrated-transformer/",
+"site":"jalammar.github.io",
+"min":18,
+"pts":500,
+"hn":"46357675"
+},
+{
+"by":"Jay Alammar",
+"t":"The Illustrated Word2vec",
+"y":2019,
+"tags":[
+"vectors"
+],
+"kind":"guide",
+"note":"See with colors how a word becomes a list of numbers.",
+"url":"https://jalammar.github.io/illustrated-word2vec/",
+"site":"jalammar.github.io",
+"min":20,
+"pts":348,
+"hn":"19498356"
+},
+{
+"by":"Jay Alammar",
+"t":"The Illustrated GPT-2",
+"y":2019,
+"tags":[
+"attention",
+"next-token"
+],
+"kind":"guide",
+"note":"Follow one word through the full model. It is the best next step after The Illustrated Transformer.",
+"url":"https://jalammar.github.io/illustrated-gpt2/",
+"site":"jalammar.github.io",
+"min":23,
+"pts":213,
+"hn":"38691583"
+},
+{
+"by":"Vicki Boykis",
+"t":"What Are Embeddings?",
+"y":2023,
+"tags":[
+"vectors"
+],
+"kind":"guide",
+"note":"This free book explains the history, the math, and the engineering of embeddings.",
+"url":"https://vickiboykis.com/what_are_embeddings/",
+"site":"vickiboykis.com",
+"min":3,
+"pts":257,
+"hn":"36469910"
+},
+{
+"by":"Vicki Boykis",
+"t":"Running Local Models Is Good Now",
+"y":2026,
+"tags":[
+"inference"
+],
+"kind":"post",
+"note":"You can run a useful coding model on your own computer. See which tools and models she uses.",
+"url":"https://vickiboykis.com/2026/06/15/running-local-models-is-good-now/",
+"site":"vickiboykis.com",
+"min":6,
+"pts":1596,
+"hn":"48555993"
+},
+{
+"by":"Chip Huyen",
+"t":"Building LLM Applications for Production",
+"y":2023,
+"tags":[
+"production",
+"evals"
+],
+"kind":"guide",
+"note":"It is easy to make a cool demo, and it is difficult to make a real product. She explains the difference.",
+"url":"https://huyenchip.com/2023/04/11/llm-engineering.html",
+"site":"huyenchip.com",
+"min":25,
+"pts":249,
+"hn":"35565212"
+},
+{
+"by":"Chip Huyen",
+"t":"RLHF: Reinforcement Learning from Human Feedback",
+"y":2023,
+"tags":[
+"training"
+],
+"kind":"guide",
+"note":"Three stages change a wild model into a useful assistant. The numbers for each stage are very helpful.",
+"url":"https://huyenchip.com/2023/05/02/rlhf.html",
+"site":"huyenchip.com",
+"min":21,
+"pts":4,
+"hn":"35807341"
+},
+{
+"by":"Chip Huyen",
+"t":"Agents",
+"y":2025,
+"tags":[
+"agents"
+],
+"kind":"guide",
+"note":"Read about tools, planning, and the ways that agents fail. It comes from her book, AI Engineering.",
+"url":"https://huyenchip.com/2025/01/07/agents.html",
+"site":"huyenchip.com",
+"min":36,
+"pts":5,
+"hn":"42667715"
+},
+{
+"by":"Eugene Yan",
+"t":"Patterns for Building LLM-based Systems and Products",
+"y":2023,
+"tags":[
+"production",
+"evals",
+"retrieval"
+],
+"kind":"guide",
+"note":"He explains seven patterns that most AI products need. Keep this page open when you design a system.",
+"url":"https://eugeneyan.com/writing/llm-patterns/",
+"site":"eugeneyan.com",
+"min":59,
+"pts":436,
+"hn":"36965993"
+},
+{
+"by":"Eugene Yan",
+"t":"Improving Recommendation Systems and Search in the Age of LLMs",
+"y":2025,
+"tags":[
+"systems"
+],
+"kind":"guide",
+"note":"He read the papers of many companies, so that you do not have to. It is the best summary of this field.",
+"url":"https://eugeneyan.com/writing/recsys-llm/",
+"site":"eugeneyan.com",
+"min":37,
+"pts":408,
+"hn":"43450732"
+},
+{
+"by":"Eugene Yan",
+"t":"System Design for Recommendations and Search",
+"y":2021,
+"tags":[
+"systems"
+],
+"kind":"guide",
+"note":"One simple table with four boxes explains almost all systems of this type.",
+"url":"https://eugeneyan.com/writing/system-design-for-discovery/",
+"site":"eugeneyan.com",
+"min":11,
+"pts":63,
+"hn":"36904158"
+},
+{
+"by":"Eugene Yan",
+"t":"The First Rule of Machine Learning: Start Without Machine Learning",
+"y":2021,
+"tags":[
+"systems"
+],
+"kind":"post",
+"note":"Try simple rules first. They give you a baseline, and sometimes they are sufficient.",
+"url":"https://eugeneyan.com/writing/first-rule-of-ml/",
+"site":"eugeneyan.com",
+"min":6,
+"pts":765,
+"hn":"28613099"
+},
+{
+"by":"Hamel Husain",
+"t":"Your AI Product Needs Evals",
+"y":2024,
+"tags":[
+"evals"
+],
+"kind":"guide",
+"note":"Failed AI products have one common problem: no good evals. He shows a real example, step by step.",
+"url":"https://hamel.dev/blog/posts/evals/",
+"site":"hamel.dev",
+"min":17,
+"pts":2,
+"hn":"40068411"
+},
+{
+"by":"Hamel Husain",
+"t":"AI Evals: Everything You Need to Know",
+"y":2025,
+"tags":[
+"evals"
+],
+"kind":"guide",
+"note":"This page answers the questions that hundreds of engineers asked in a course on evals.",
+"url":"https://hamel.dev/blog/posts/evals-faq/",
+"site":"hamel.dev",
+"min":80,
+"pts":189,
+"hn":"44430117"
+},
+{
+"by":"Hamel Husain",
+"t":"Using LLM-as-a-Judge for Evaluation",
+"y":2024,
+"tags":[
+"evals"
+],
+"kind":"guide",
+"note":"Do not use a score from 1 to 5. Ask one expert for pass or fail, and ask for a reason.",
+"url":"https://hamel.dev/blog/posts/llm-judge/",
+"site":"hamel.dev",
+"min":33,
+"pts":82,
+"hn":"41995253"
+},
+{
+"by":"Sebastian Raschka",
+"t":"Understanding Reasoning LLMs",
+"y":2025,
+"tags":[
+"training"
+],
+"kind":"guide",
+"note":"Learn the four main ways to build a reasoning model, with DeepSeek R1 as the example.",
+"url":"https://magazine.sebastianraschka.com/p/understanding-reasoning-llms",
+"site":"magazine.sebastianraschka.com",
+"min":19,
+"pts":473,
+"hn":"42966720"
+},
+{
+"by":"Sebastian Raschka",
+"t":"The Big LLM Architecture Comparison",
+"y":2025,
+"tags":[
+"attention"
+],
+"kind":"guide",
+"note":"Open models look different, but the core is similar. He compares them part by part.",
+"url":"https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison",
+"site":"magazine.sebastianraschka.com",
+"min":62,
+"pts":418,
+"hn":"44622608"
+},
+{
+"by":"Sebastian Raschka",
+"t":"Coding the KV Cache from Scratch",
+"y":2025,
+"tags":[
+"inference"
+],
+"kind":"guide",
+"note":"Write the cache yourself in simple code. Then measure how much faster the model is.",
+"url":"https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms",
+"site":"magazine.sebastianraschka.com",
+"min":14,
+"pts":2,
+"hn":"44297857"
+},
+{
+"by":"Christopher Olah",
+"t":"Calculus on Computational Graphs: Backpropagation",
+"y":2015,
+"tags":[
+"learning"
+],
+"kind":"guide",
+"note":"This is the clearest explanation of backpropagation. You need only simple calculus.",
+"url":"https://colah.github.io/posts/2015-08-Backprop/",
+"site":"colah.github.io",
+"min":9,
+"pts":170,
+"hn":"39057461"
+},
+{
+"by":"Christopher Olah",
+"t":"Visual Information Theory",
+"y":2015,
+"tags":[
+"next-token"
+],
+"kind":"guide",
+"note":"Cross-entropy is the loss of all language models. These drawings show what it means.",
+"url":"https://colah.github.io/posts/2015-09-Visual-Information/",
+"site":"colah.github.io",
+"min":33,
+"pts":543,
+"hn":"20514755"
+},
+{
+"by":"Brendan Bycroft",
+"t":"LLM Visualization",
+"y":2023,
+"tags":[
+"attention"
+],
+"kind":"guide",
+"note":"You can fly through a working GPT in 3D and see each calculation.",
+"url":"https://bbycroft.net/llm",
+"site":"bbycroft.net",
+"min":0,
+"pts":1592,
+"hn":"38505211"
+},
+{
+"by":"Horace He",
+"t":"Making Deep Learning Go Brrrr From First Principles",
+"y":2022,
+"tags":[
+"inference",
+"training"
+],
+"kind":"guide",
+"note":"Is your code slow because of calculation, memory, or Python? Find the cause before you try a trick.",
+"url":"https://horace.io/brrr_intro.html",
+"site":"horace.io",
+"min":15,
+"pts":199,
+"hn":"48246889"
+},
+{
+"by":"kipply",
+"t":"Transformer Inference Arithmetic",
+"y":2022,
+"tags":[
+"inference"
+],
+"kind":"guide",
+"note":"You can predict the speed of a model with simple math. After this text, you will do it in your head.",
+"url":"https://kipp.ly/transformer-inference-arithmetic/",
+"site":"kipp.ly",
+"min":24,
+"pts":4,
+"hn":"39494970"
+},
+{
+"by":"Distill",
+"t":"Why Momentum Really Works",
+"y":2017,
+"tags":[
+"learning"
+],
+"kind":"research",
+"note":"Move the controls and see how an optimizer behaves. It is one of the most beautiful pages on math.",
+"url":"https://distill.pub/2017/momentum/",
+"site":"distill.pub",
+"min":74,
+"pts":503,
+"hn":"14034426"
+},
+{
+"by":"François Fleuret",
+"t":"The Little Book of Deep Learning",
+"y":2023,
+"tags":[
+"learning"
+],
+"kind":"guide",
+"note":"This free book fits on a phone screen. It covers the full field in a small number of pages.",
+"url":"https://fleuret.org/francois/lbdl.html",
+"site":"fleuret.org",
+"min":2,
+"pts":58,
+"hn":"37085365"
+},
+{
+"by":"Sam Rose",
+"t":"Load Balancing",
+"y":2023,
+"tags":[
+"production"
+],
+"kind":"guide",
+"note":"Small moving dots show how servers share traffic. You will understand it in ten minutes.",
+"url":"https://samwho.dev/load-balancing/",
+"site":"samwho.dev",
+"min":11,
+"pts":1143,
+"hn":"35588797"
+},
+{
+"by":"Yan, Husain, and others",
+"t":"What We've Learned from a Year of Building with LLMs",
+"y":2024,
+"tags":[
+"production",
+"evals",
+"retrieval"
+],
+"kind":"guide",
+"note":"Six engineers wrote down all the lessons from one year of real work. It is long and very practical.",
+"url":"https://applied-llms.org/",
+"site":"applied-llms.org",
+"min":62,
+"pts":3,
+"hn":"40551803"
+},
+{
+"by":"swyx",
+"t":"The Rise of the AI Engineer",
+"y":2023,
+"tags":[
+"agents"
+],
+"kind":"post",
+"note":"This essay gave the job its name. It explains why an API changed who can build with AI.",
+"url":"https://www.latent.space/p/ai-engineer",
+"site":"latent.space",
+"min":11,
+"pts":219,
+"hn":"36538423"
+},
+{
+"by":"Paper",
+"t":"Attention Is All You Need",
+"y":2017,
+"tags":[
+"attention"
+],
+"kind":"paper",
+"note":"This paper introduced the transformer. Read it after you do the attention unit, and it will be clear.",
+"url":"https://arxiv.org/abs/1706.03762",
+"site":"arxiv.org",
+"min":3,
+"pts":173,
+"hn":"34649113"
+},
+{
+"by":"Paper",
+"t":"LoRA: Low-Rank Adaptation",
+"y":2021,
+"tags":[
+"training"
+],
+"kind":"paper",
+"note":"Freeze the model, and train two thin matrices. The method is now standard.",
+"url":"https://arxiv.org/abs/2106.09685",
+"site":"arxiv.org",
+"min":3,
+"pts":42,
+"hn":"35833868"
+},
+{
+"by":"Paper",
+"t":"Retrieval-Augmented Generation",
+"y":2020,
+"tags":[
+"retrieval"
+],
+"kind":"paper",
+"note":"The name RAG comes from this paper.",
+"url":"https://arxiv.org/abs/2005.11401",
+"site":"arxiv.org",
+"min":3,
+"pts":2,
+"hn":"38491409"
+},
+{
+"by":"Paper",
+"t":"Lost in the Middle",
+"y":2023,
+"tags":[
+"context"
+],
+"kind":"paper",
+"note":"Models find facts at the start and at the end of a long text. They miss facts in the middle.",
+"url":"https://arxiv.org/abs/2307.03172",
+"site":"arxiv.org",
+"min":3,
+"pts":15,
+"hn":"36973897"
+},
+{
+"by":"Paper",
+"t":"ReAct: Reasoning and Acting",
+"y":2022,
+"tags":[
+"agents"
+],
+"kind":"paper",
+"note":"The model thinks, acts, and looks at the result. Most agents still use this pattern.",
+"url":"https://arxiv.org/abs/2210.03629",
+"site":"arxiv.org",
+"min":3,
+"pts":3,
+"hn":"42535956"
+},
+{
+"by":"Paper",
+"t":"Efficient Memory Management with PagedAttention",
+"y":2023,
+"tags":[
+"inference"
+],
+"kind":"paper",
+"note":"This is the paper behind vLLM. It is a good example of systems research.",
+"url":"https://arxiv.org/abs/2309.06180",
+"site":"arxiv.org",
+"min":3,
+"pts":102,
+"hn":"37509659"
+},
+{
+"by":"Paper",
+"t":"Training Compute-Optimal Large Language Models",
+"y":2022,
+"tags":[
+"training"
+],
+"kind":"paper",
+"note":"The Chinchilla paper showed that many large models had too little data for their size.",
+"url":"https://arxiv.org/abs/2203.15556",
+"site":"arxiv.org",
+"min":3,
+"pts":8,
+"hn":"30892096"
+},
+{
+"by":"Paper",
+"t":"DeepSeek-R1",
+"y":2025,
+"tags":[
+"training"
+],
+"kind":"paper",
+"note":"A model learned to reason with rewards and few human examples. The paper is open and clear.",
+"url":"https://arxiv.org/abs/2501.12948",
+"site":"arxiv.org",
+"min":6,
+"pts":1351,
+"hn":"42823568"
+},
+{
+"by":"Paper",
+"t":"Judging LLM-as-a-Judge",
+"y":2023,
+"tags":[
+"evals"
+],
+"kind":"paper",
+"note":"How good is a model as a judge? The authors measured its errors, such as a preference for long answers.",
+"url":"https://arxiv.org/abs/2306.05685",
+"site":"arxiv.org",
+"min":3,
+"pts":1,
+"hn":"39934427"
+}
+]

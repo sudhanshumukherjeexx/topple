@@ -1,0 +1,31 @@
+Pinterest|https://medium.com/feed/pinterest-engineering
+Airbnb|https://medium.com/feed/airbnb-engineering
+Netflix|https://netflixtechblog.com/feed
+Meta|https://engineering.fb.com/feed/
+Apple|https://machinelearning.apple.com/rss.xml
+OpenAI|https://openai.com/news/rss.xml
+Google|https://research.google/blog/rss/
+Google DeepMind|https://deepmind.google/blog/rss.xml
+Cloudflare|https://blog.cloudflare.com/rss/
+GitHub|https://github.blog/engineering/feed/
+Dropbox|https://dropbox.tech/feed
+Discord|https://discord.com/blog/rss.xml
+Slack|https://slack.engineering/feed/
+Spotify|https://engineering.atspotify.com/feed/
+Stripe|https://stripe.com/blog/feed.rss
+Shopify|https://shopify.engineering/blog.atom
+Hugging Face|https://huggingface.co/blog/feed.xml
+Databricks|https://www.databricks.com/feed
+Instacart|https://tech.instacart.com/feed
+Lyft|https://eng.lyft.com/feed
+Figma|https://www.figma.com/blog/feed/atom.xml
+AWS|https://aws.amazon.com/blogs/machine-learning/feed/
+All Things Distributed|https://www.allthingsdistributed.com/atom.xml
+Simon Willison|https://simonwillison.net/atom/entries/
+Lilian Weng|https://lilianweng.github.io/index.xml
+Eugene Yan|https://eugeneyan.com/rss/
+Hamel Husain|https://hamel.dev/index.xml
+Chip Huyen|https://huyenchip.com/feed.xml
+Sebastian Raschka|https://magazine.sebastianraschka.com/feed
+Andrej Karpathy|https://karpathy.bearblog.dev/feed/
+Latent Space|https://www.latent.space/feed

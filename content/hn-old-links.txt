@@ -1,0 +1,11 @@
+https://fs.blog/richard-feynman-what-problems-to-solve/|https://lettersofnote.com/2015/10/23/do-not-remain-nameless-to-yourself/
+https://www.themarginalian.org/2017/10/17/richard-feynman-arline-letter/|https://lettersofnote.com/2012/02/15/i-love-my-wife-my-wife-is-dead/
+https://news.lettersofnote.com/p/people-simply-empty-out|http://www.lettersofnote.com/2012/10/people-simply-empty-out.html
+https://a16z.com/its-time-to-build/|https://a16z.com/2020/04/18/its-time-to-build/
+https://openai.com/index/scaling-kubernetes-to-7500-nodes/|https://openai.com/blog/scaling-kubernetes-to-7500-nodes/
+https://github.blog/engineering/the-technology-behind-githubs-new-code-search/|https://github.blog/2023-02-06-the-technology-behind-githubs-new-code-search/
+https://www.notion.com/blog/sharding-postgres-at-notion|https://www.notion.so/blog/sharding-postgres-at-notion
+https://slack.engineering/a-terrible-horrible-no-good-very-bad-day-at-slack/|https://slack.engineering/a-terrible-horrible-no-good-very-bad-day-at-slack-dfe05b485f82
+https://hamel.dev/blog/posts/evals/|https://hamel.dev/blog/posts/evals
+https://www.uber.com/blog/michelangelo-machine-learning-platform/|https://eng.uber.com/michelangelo/
+https://www.wired.com/2012/02/zuck-letter/|http://www.wired.com/epicenter/2012/02/zuck-letter/

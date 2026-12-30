@@ -1,0 +1,3 @@
+# Blogs with no feed: name|page|pattern of a post link
+Anthropic|https://www.anthropic.com/engineering|(?:https://www.anthropic.com)?/(?:engineering|research)/[a-z0-9-]{8,}
+LinkedIn|https://www.linkedin.com/blog/engineering|https://www.linkedin.com/blog/engineering/(?!culture|talent)[a-z-]+/[a-z0-9-]+

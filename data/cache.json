@@ -1,0 +1,2000 @@
+{
+"http://johnsalvatier.org/blog/2017/reality-has-a-surprising-amount-of-detail": {
+"code": "200",
+"hn": "16184255",
+"points": 699,
+"words": 2388
+},
+"http://www.catb.org/~esr/faqs/smart-questions.html": {
+"code": "200",
+"hn": "35200017",
+"points": 96,
+"words": 11574
+},
+"http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/": {
+"code": "200",
+"hn": "35939383",
+"points": 241,
+"words": 978
+},
+"http://www.incompleteideas.net/IncIdeas/BitterLesson.html": {
+"code": "200",
+"hn": "19393432",
+"points": 152,
+"words": 1125
+},
+"http://www.structuredprocrastination.com/": {
+"code": "200",
+"hn": "45488261",
+"points": 486,
+"words": 1187
+},
+"https://a16z.com/good-product-manager-bad-product-manager/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1902
+},
+"https://a16z.com/its-time-to-build/": {
+"code": "200",
+"hn": "22911533",
+"points": 1820,
+"words": 3114
+},
+"https://a16z.com/the-struggle/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2381
+},
+"https://a16z.com/why-software-is-eating-the-world/": {
+"code": "200",
+"hn": "42760297",
+"points": 3,
+"words": 3353
+},
+"https://abc.xyz/investor/founders-letters/ipo-letter/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 4353
+},
+"https://ai.meta.com/blog/meta-llama-quantized-lightweight-models/": {
+"code": "400",
+"hn": "41938473",
+"points": 508,
+"words": 0
+},
+"https://andymatuschak.org/books/": {
+"code": "200",
+"hn": "19887424",
+"points": 195,
+"words": 4863
+},
+"https://applied-llms.org/": {
+"code": "200",
+"hn": "40551803",
+"points": 3,
+"words": 14287
+},
+"https://archive.nytimes.com/6thfloor.blogs.nytimes.com/2013/07/31/george-saunderss-advice-to-graduates/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1885
+},
+"https://archive.nytimes.com/www.nytimes.com/books/99/03/28/specials/dillard-drop.html": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1961
+},
+"https://arxiv.org/abs/1706.03762": {
+"code": "200",
+"hn": "34649113",
+"points": 173,
+"words": 741
+},
+"https://arxiv.org/abs/2005.11401": {
+"code": "200",
+"hn": "38491409",
+"points": 2,
+"words": 783
+},
+"https://arxiv.org/abs/2106.09685": {
+"code": "200",
+"hn": "35833868",
+"points": 42,
+"words": 750
+},
+"https://arxiv.org/abs/2203.15556": {
+"code": "200",
+"hn": "30892096",
+"points": 8,
+"words": 728
+},
+"https://arxiv.org/abs/2210.03629": {
+"code": "200",
+"hn": "42535956",
+"points": 3,
+"words": 768
+},
+"https://arxiv.org/abs/2306.05685": {
+"code": "200",
+"hn": "39934427",
+"points": 1,
+"words": 733
+},
+"https://arxiv.org/abs/2307.03172": {
+"code": "200",
+"hn": "36973897",
+"points": 15,
+"words": 719
+},
+"https://arxiv.org/abs/2309.06180": {
+"code": "200",
+"hn": "37509659",
+"points": 102,
+"words": 692
+},
+"https://arxiv.org/abs/2501.12948": {
+"code": "200",
+"hn": "42823568",
+"points": 1351,
+"words": 1266
+},
+"https://augmentingcognition.com/ltm.html": {
+"code": "200",
+"hn": "17460513",
+"points": 202,
+"words": 18813
+},
+"https://austinkleon.com/2011/03/30/how-to-steal-like-an-artist-and-9-other-things-nobody-told-me/": {
+"code": "200",
+"hn": "2394285",
+"points": 49,
+"words": 626
+},
+"https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/": {
+"code": "200",
+"hn": "29295397",
+"points": 3,
+"words": 2370
+},
+"https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/": {
+"code": "200",
+"hn": "28818622",
+"points": 243,
+"words": 5609
+},
+"https://basecamp.com/gettingreal": {
+"code": "200",
+"hn": "36652778",
+"points": 4,
+"words": 546
+},
+"https://bbycroft.net/llm": {
+"code": "200",
+"hn": "38505211",
+"points": 1592,
+"words": 5
+},
+"https://blog.cloudflare.com/18-november-2025-outage/": {
+"code": "200",
+"hn": "45973709",
+"points": 1465,
+"words": 2967
+},
+"https://blog.cloudflare.com/code-mode/": {
+"code": "200",
+"hn": "45399204",
+"points": 84,
+"words": 3108
+},
+"https://blog.cloudflare.com/vinext/": {
+"code": "200",
+"hn": "47142156",
+"points": 540,
+"words": 3045
+},
+"https://blog.janestreet.com/can-you-reverse-engineer-our-neural-network/": {
+"code": "200",
+"hn": "47146487",
+"points": 317,
+"words": 2783
+},
+"https://blog.samaltman.com/how-to-be-successful": {
+"code": "200",
+"hn": "18992914",
+"points": 894,
+"words": 3436
+},
+"https://blog.samaltman.com/the-days-are-long-but-the-decades-are-short": {
+"code": "200",
+"hn": "9454440",
+"points": 1163,
+"words": 1284
+},
+"https://blog.samaltman.com/what-i-wish-someone-had-told-me": {
+"code": "200",
+"hn": "38728172",
+"points": 135,
+"words": 359
+},
+"https://blog.vllm.ai/2023/06/20/vllm.html": {
+"code": "200",
+"hn": "36409082",
+"points": 295,
+"words": 1364
+},
+"https://blogs.nvidia.com/blog/huang-ntu-commencement/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 540
+},
+"https://book.stevejobsarchive.com/": {
+"code": "200",
+"hn": "35703781",
+"points": 17,
+"words": 47855
+},
+"https://calteches.library.caltech.edu/51/2/CargoCult.htm": {
+"code": "200",
+"hn": "35041549",
+"points": 174,
+"words": 3843
+},
+"https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 7341
+},
+"https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/": {
+"code": "403",
+"hn": "50703563",
+"points": 269,
+"words": 0
+},
+"https://cdn.akamai.steamstatic.com/apps/valve/Valve_NewEmployeeHandbook.pdf": {
+"code": "200",
+"hn": "45002301",
+"points": 244,
+"words": 0
+},
+"https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/": {
+"code": "200",
+"hn": "14317989",
+"points": 24,
+"words": 1303
+},
+"https://classics.mit.edu/Epictetus/epicench.html": {
+"code": "200",
+"hn": "15941905",
+"points": 4,
+"words": 7523
+},
+"https://cognition.ai/blog/dont-build-multi-agents": {
+"code": "200",
+"hn": "45096962",
+"points": 123,
+"words": 1768
+},
+"https://colah.github.io/posts/2015-08-Backprop/": {
+"code": "200",
+"hn": "39057461",
+"points": 170,
+"words": 2175
+},
+"https://colah.github.io/posts/2015-09-Visual-Information/": {
+"code": "200",
+"hn": "20514755",
+"points": 543,
+"words": 7586
+},
+"https://collabfund.com/blog/ideas-that-changed-my-life/": {
+"code": "200",
+"hn": "33907245",
+"points": 233,
+"words": 1089
+},
+"https://collabfund.com/blog/the-psychology-of-money/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 8017
+},
+"https://courses.cs.umbc.edu/471/papers/turing.pdf": {
+"code": "200",
+"hn": "49349673",
+"points": 5,
+"words": 0
+},
+"https://cursor.com/blog/composer": {
+"code": "200",
+"hn": "45748725",
+"points": 215,
+"words": 746
+},
+"https://cursor.com/blog/fast-regex-search": {
+"code": "200",
+"hn": "47499242",
+"points": 50,
+"words": 6061
+},
+"https://cursor.com/blog/scaling-agents": {
+"code": "200",
+"hn": "46624541",
+"points": 290,
+"words": 1069
+},
+"https://danluu.com/look-stupid/": {
+"code": "200",
+"hn": "28942189",
+"points": 1859,
+"words": 5718
+},
+"https://danluu.com/p95-skill/": {
+"code": "200",
+"hn": "22265197",
+"points": 444,
+"words": 7236
+},
+"https://developers.google.com/machine-learning/guides/rules-of-ml": {
+"code": "200",
+"hn": "42259237",
+"points": 84,
+"words": 9980
+},
+"https://developers.googleblog.com/en/gemma-3-quantized-aware-trained-state-of-the-art-ai-to-consumer-gpus/": {
+"code": "200",
+"hn": "43743337",
+"points": 602,
+"words": 1242
+},
+"https://discord.com/blog/developing-rapidly-with-generative-ai": {
+"code": "200",
+"hn": "40130506",
+"points": 3,
+"words": 706
+},
+"https://discord.com/blog/how-discord-stores-trillions-of-messages": {
+"code": "200",
+"hn": "41683293",
+"points": 435,
+"words": 3817
+},
+"https://distill.pub/2017/momentum/": {
+"code": "200",
+"hn": "14034426",
+"points": 503,
+"words": 17083
+},
+"https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/": {
+"code": "200",
+"hn": "17764576",
+"points": 114,
+"words": 9904
+},
+"https://dropbox.tech/machine-learning/building-dash-rag-multi-step-ai-agents-business-users": {
+"code": "200",
+"hn": "43847052",
+"points": 12,
+"words": 3399
+},
+"https://emersoncentral.com/texts/essays-first-series/self-reliance/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 12448
+},
+"https://en.wikisource.org/wiki/Open_Letter_to_Hobbyists": {
+"code": "429",
+"hn": null,
+"points": 0,
+"words": 0
+},
+"https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/": {
+"code": "200",
+"hn": "28762611",
+"points": 473,
+"words": 1136
+},
+"https://engineering.fb.com/2022/06/08/core-data/cache-invalidation/": {
+"code": "200",
+"hn": "31671252",
+"points": 280,
+"words": 3062
+},
+"https://engineering.fb.com/2023/08/09/ml-applications/scaling-instagram-explore-recommendations-system/": {
+"code": "200",
+"hn": "38504180",
+"points": 1,
+"words": 2157
+},
+"https://engineering.fb.com/2024/03/12/data-center-engineering/building-metas-genai-infrastructure/": {
+"code": "200",
+"hn": "39680997",
+"points": 664,
+"words": 2008
+},
+"https://engineering.fb.com/2024/06/12/data-infrastructure/training-large-language-models-at-scale-meta/": {
+"code": "200",
+"hn": "40664339",
+"points": 404,
+"words": 1493
+},
+"https://eugeneyan.com/writing/first-rule-of-ml/": {
+"code": "200",
+"hn": "28613099",
+"points": 765,
+"words": 1479
+},
+"https://eugeneyan.com/writing/llm-patterns/": {
+"code": "200",
+"hn": "36965993",
+"points": 436,
+"words": 13595
+},
+"https://eugeneyan.com/writing/recsys-llm/": {
+"code": "200",
+"hn": "43450732",
+"points": 408,
+"words": 8563
+},
+"https://eugeneyan.com/writing/system-design-for-discovery/": {
+"code": "200",
+"hn": "36904158",
+"points": 63,
+"words": 2468
+},
+"https://fee.org/resources/i-pencil/": {
+"code": "200",
+"hn": "35494372",
+"points": 6,
+"words": 3833
+},
+"https://fermatslibrary.com/s/the-mundanity-of-excellence-an-ethnographic-report-on-stratification-and-olympic-swimmers": {
+"code": "200",
+"hn": "18442600",
+"points": 115,
+"words": 1953
+},
+"https://fleuret.org/francois/lbdl.html": {
+"code": "200",
+"hn": "37085365",
+"points": 58,
+"words": 431
+},
+"https://fly.io/blog/everyone-write-an-agent/": {
+"code": "200",
+"hn": "45840088",
+"points": 1070,
+"words": 2587
+},
+"https://fly.io/blog/wrong-about-gpu/": {
+"code": "200",
+"hn": "43053844",
+"points": 921,
+"words": 1728
+},
+"https://fs.blog/david-foster-wallace-this-is-water/": {
+"code": "200",
+"hn": "43950280",
+"points": 11,
+"words": 3968
+},
+"https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/": {
+"code": "200",
+"hn": "49046509",
+"points": 2,
+"words": 13443
+},
+"https://fs.blog/great-talks/psychology-human-misjudgment/": {
+"code": "200",
+"hn": "38583674",
+"points": 3,
+"words": 24615
+},
+"https://fs.blog/hunter-s-thompson-to-hume-logan/": {
+"code": "200",
+"hn": "43006847",
+"points": 2,
+"words": 1573
+},
+"https://fs.blog/richard-feynman-what-problems-to-solve/": {
+"code": "200",
+"hn": "23808400",
+"points": 782,
+"words": 773
+},
+"https://gist.github.com/chitchcock/1281611": {
+"code": "200",
+"hn": "37705633",
+"points": 26,
+"words": 4573
+},
+"https://github.blog/ai-and-ml/github-copilot/how-github-copilot-is-getting-better-at-understanding-your-code/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2235
+},
+"https://github.blog/engineering/the-technology-behind-githubs-new-code-search/": {
+"code": "200",
+"hn": "34680903",
+"points": 750,
+"words": 3270
+},
+"https://govleaders.org/rickover.htm": {
+"code": "200",
+"hn": "28574622",
+"points": 99,
+"words": 2884
+},
+"https://grugbrain.dev/": {
+"code": "200",
+"hn": "44303542",
+"points": 1087,
+"words": 4704
+},
+"https://gwern.net/blog/2026/make-me-care": {
+"code": "200",
+"hn": "46757067",
+"points": 813,
+"words": 1673
+},
+"https://hamel.dev/blog/posts/evals-faq/": {
+"code": "200",
+"hn": "44430117",
+"points": 189,
+"words": 18468
+},
+"https://hamel.dev/blog/posts/evals/": {
+"code": "200",
+"hn": "40068411",
+"points": 2,
+"words": 3921
+},
+"https://hamel.dev/blog/posts/llm-judge/": {
+"code": "200",
+"hn": "41995253",
+"points": 82,
+"words": 7551
+},
+"https://hbr.org/1996/01/what-i-learned-from-warren-buffett": {
+"code": "200",
+"hn": "33695492",
+"points": 2,
+"words": 85
+},
+"https://hbr.org/2005/01/managing-oneself": {
+"code": "200",
+"hn": "40899281",
+"points": 125,
+"words": 85
+},
+"https://hbr.org/2007/07/the-making-of-an-expert": {
+"code": "200",
+"hn": "20597214",
+"points": 10,
+"words": 85
+},
+"https://hbr.org/2008/09/how-pixar-fosters-collective-creativity": {
+"code": "200",
+"hn": "28114801",
+"points": 4,
+"words": 85
+},
+"https://hbr.org/2010/07/how-will-you-measure-your-life": {
+"code": "200",
+"hn": "9185196",
+"points": 41,
+"words": 85
+},
+"https://horace.io/brrr_intro.html": {
+"code": "200",
+"hn": "48246889",
+"points": 199,
+"words": 3447
+},
+"https://how.complexsystems.fail/": {
+"code": "200",
+"hn": "49409473",
+"points": 389,
+"words": 1981
+},
+"https://huggingface.co/blog/agent-intrusion-technical-timeline": {
+"code": "200",
+"hn": "49089500",
+"points": 469,
+"words": 19748
+},
+"https://huggingface.co/blog/moe": {
+"code": "200",
+"hn": "38600452",
+"points": 29,
+"words": 5174
+},
+"https://huggingface.co/blog/rlhf": {
+"code": "200",
+"hn": "33925134",
+"points": 5,
+"words": 4051
+},
+"https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook": {
+"code": "200",
+"hn": "45762160",
+"points": 265,
+"words": 24
+},
+"https://huggingface.co/spaces/nanotron/ultrascale-playbook": {
+"code": "200",
+"hn": "43105474",
+"points": 33,
+"words": 16
+},
+"https://huyenchip.com/2023/04/11/llm-engineering.html": {
+"code": "200",
+"hn": "35565212",
+"points": 249,
+"words": 5736
+},
+"https://huyenchip.com/2023/05/02/rlhf.html": {
+"code": "200",
+"hn": "35807341",
+"points": 4,
+"words": 4729
+},
+"https://huyenchip.com/2025/01/07/agents.html": {
+"code": "200",
+"hn": "42667715",
+"points": 5,
+"words": 8186
+},
+"https://jalammar.github.io/illustrated-gpt2/": {
+"code": "200",
+"hn": "38691583",
+"points": 213,
+"words": 5200
+},
+"https://jalammar.github.io/illustrated-transformer/": {
+"code": "200",
+"hn": "46357675",
+"points": 500,
+"words": 4154
+},
+"https://jalammar.github.io/illustrated-word2vec/": {
+"code": "200",
+"hn": "19498356",
+"points": 348,
+"words": 4585
+},
+"https://jamesclear.com/great-speeches/creative-thinking-by-claude-shannon": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2975
+},
+"https://jamesclear.com/great-speeches/how-to-guarantee-a-life-of-misery-by-charlie-munger": {
+"code": "200",
+"hn": "25640764",
+"points": 2,
+"words": 2193
+},
+"https://jax-ml.github.io/scaling-book/": {
+"code": "200",
+"hn": "42936910",
+"points": 185,
+"words": 2176
+},
+"https://jobs.netflix.com/culture": {
+"code": "200",
+"hn": "14607649",
+"points": 4,
+"words": 2424
+},
+"https://journals.biologists.com/jcs/article/121/11/1771/30038/The-importance-of-stupidity-in-scientific-research": {
+"code": "403",
+"hn": "31977918",
+"points": 92,
+"words": 0
+},
+"https://jsomers.net/blog/speed-matters": {
+"code": "200",
+"hn": "36312295",
+"points": 513,
+"words": 1152
+},
+"https://jvns.ca/blog/brag-documents/": {
+"code": "200",
+"hn": "20665225",
+"points": 347,
+"words": 2837
+},
+"https://karpathy.github.io/2015/05/21/rnn-effectiveness/": {
+"code": "200",
+"hn": "9584325",
+"points": 913,
+"words": 8155
+},
+"https://karpathy.github.io/2019/04/25/recipe/": {
+"code": "200",
+"hn": "19749699",
+"points": 413,
+"words": 3882
+},
+"https://karpathy.github.io/2026/02/12/microgpt/": {
+"code": "200",
+"hn": "47202708",
+"points": 1936,
+"words": 6521
+},
+"https://karpathy.medium.com/software-2-0-a64152b37c35": {
+"code": "403",
+"hn": "34881881",
+"points": 422,
+"words": 0
+},
+"https://kipp.ly/transformer-inference-arithmetic/": {
+"code": "200",
+"hn": "39494970",
+"points": 4,
+"words": 5600
+},
+"https://kk.org/thetechnium/1000-true-fans/": {
+"code": "200",
+"hn": "34130726",
+"points": 259,
+"words": 4754
+},
+"https://kk.org/thetechnium/103-bits-of-advice-i-wish-i-had-known/": {
+"code": "200",
+"hn": "31199300",
+"points": 1109,
+"words": 605
+},
+"https://kk.org/thetechnium/you-are-not-late/": {
+"code": "200",
+"hn": "39508046",
+"points": 313,
+"words": 1091
+},
+"https://lilianweng.github.io/posts/2021-09-25-train-large/": {
+"code": "200",
+"hn": "34752489",
+"points": 216,
+"words": 4558
+},
+"https://lilianweng.github.io/posts/2023-06-23-agent/": {
+"code": "200",
+"hn": "36488871",
+"points": 285,
+"words": 6588
+},
+"https://lilianweng.github.io/posts/2025-05-01-thinking/": {
+"code": "200",
+"hn": "45395133",
+"points": 147,
+"words": 8625
+},
+"https://lilianweng.github.io/posts/2026-07-04-harness/": {
+"code": "200",
+"hn": "49164896",
+"points": 334,
+"words": 6749
+},
+"https://machinelearning.apple.com/research/core-ml-on-device-llama": {
+"code": "200",
+"hn": "42018859",
+"points": 1,
+"words": 5348
+},
+"https://machinelearning.apple.com/research/illusion-of-thinking": {
+"code": "200",
+"hn": "44215273",
+"points": 132,
+"words": 555
+},
+"https://machinelearning.apple.com/research/introducing-apple-foundation-models": {
+"code": "200",
+"hn": "40639506",
+"points": 941,
+"words": 2627
+},
+"https://machinelearning.apple.com/research/persistent-awareness-external-memory": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 410
+},
+"https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms": {
+"code": "200",
+"hn": "44297857",
+"points": 2,
+"words": 3170
+},
+"https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison": {
+"code": "200",
+"hn": "44622608",
+"points": 418,
+"words": 14320
+},
+"https://magazine.sebastianraschka.com/p/understanding-reasoning-llms": {
+"code": "200",
+"hn": "42966720",
+"points": 473,
+"words": 4433
+},
+"https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus": {
+"code": "200",
+"hn": "45352901",
+"points": 120,
+"words": 2330
+},
+"https://mcfunley.com/choose-boring-technology": {
+"code": "200",
+"hn": "9291215",
+"points": 577,
+"words": 1734
+},
+"https://medium.com/@bchesky/7-rejections-7d894cbaa084": {
+"code": "403",
+"hn": "9874521",
+"points": 720,
+"words": 0
+},
+"https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4": {
+"code": "403",
+"hn": "8246213",
+"points": 6,
+"words": 0
+},
+"https://medium.com/@stewart/we-dont-sell-saddles-here-4c59524d650d": {
+"code": "403",
+"hn": "16961656",
+"points": 31,
+"words": 0
+},
+"https://medium.com/airbnb-engineering/castle-training-natural-language-search-before-the-first-real-query-3818ef8b4828": {
+"code": "403",
+"hn": null,
+"points": 0,
+"words": 0
+},
+"https://medium.com/airbnb-engineering/chronon-airbnbs-ml-feature-platform-is-now-open-source-d9c4dba859e8": {
+"code": "403",
+"hn": "39971873",
+"points": 224,
+"words": 0
+},
+"https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4": {
+"code": "403",
+"hn": null,
+"points": 0,
+"words": 0
+},
+"https://medium.com/pinterest-engineering/how-a-one-line-change-decreased-our-build-times-by-99-b98453265370": {
+"code": "403",
+"hn": "24877034",
+"points": 462,
+"words": 0
+},
+"https://medium.com/pinterest-engineering/how-to-review-code-as-a-junior-developer-10ffb7846958": {
+"code": "403",
+"hn": "27807060",
+"points": 133,
+"words": 0
+},
+"https://medium.com/pinterest-engineering/how-we-built-text-to-sql-at-pinterest-30bad30dabff": {
+"code": "403",
+"hn": "40467204",
+"points": 5,
+"words": 0
+},
+"https://modal.com/blog/gpu-utilization-guide": {
+"code": "200",
+"hn": "43920544",
+"points": 154,
+"words": 3021
+},
+"https://monadnock.net/douglass/self-made-men.html": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 12317
+},
+"https://nabeelqu.co/understanding": {
+"code": "429",
+"hn": "23802645",
+"points": 816,
+"words": 0
+},
+"https://nav.al/rich": {
+"code": "200",
+"hn": "27245680",
+"points": 339,
+"words": 43465
+},
+"https://netflixtechblog.com/foundation-model-for-personalized-recommendation-1a0bd8e02d39": {
+"code": "403",
+"hn": "43545691",
+"points": 7,
+"words": 0
+},
+"https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4": {
+"code": "403",
+"hn": "50973078",
+"points": 14,
+"words": 0
+},
+"https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a": {
+"code": "403",
+"hn": "50914920",
+"points": 1,
+"words": 0
+},
+"https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1": {
+"code": "403",
+"hn": "50862311",
+"points": 4,
+"words": 0
+},
+"https://netflixtechblog.com/life-of-a-netflix-partner-engineer-the-case-of-extra-40-ms-b4c2dd278513": {
+"code": "403",
+"hn": "25426195",
+"points": 597,
+"words": 0
+},
+"https://news.harvard.edu/gazette/story/2008/06/text-of-j-k-rowling-speech/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 3037
+},
+"https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/": {
+"code": "200",
+"hn": "14814970",
+"points": 442,
+"words": 2088
+},
+"https://news.lettersofnote.com/p/make-your-soul-grow": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 448
+},
+"https://news.lettersofnote.com/p/nirvana": {
+"code": "200",
+"hn": "30892081",
+"points": 346,
+"words": 2049
+},
+"https://news.lettersofnote.com/p/nothing-good-gets-away": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 567
+},
+"https://news.lettersofnote.com/p/people-simply-empty-out": {
+"code": "200",
+"hn": "6221077",
+"points": 723,
+"words": 867
+},
+"https://news.mit.edu/2013/commencement-address-houston-0607": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2610
+},
+"https://news.utexas.edu/2014/05/16/mcraven-urges-graduates-to-find-courage-to-change-the-world/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 3372
+},
+"https://ngrok.com/blog/prompt-caching/": {
+"code": "200",
+"hn": "46290620",
+"points": 306,
+"words": 6479
+},
+"https://ngrok.com/blog/quantization": {
+"code": "200",
+"hn": "47519295",
+"points": 351,
+"words": 7166
+},
+"https://noidea.dog/glue": {
+"code": "200",
+"hn": "25120504",
+"points": 187,
+"words": 5019
+},
+"https://norvig.com/21-days.html": {
+"code": "403",
+"hn": "39001755",
+"points": 586,
+"words": 0
+},
+"https://openai.com/index/delivering-low-latency-voice-ai-at-scale/": {
+"code": "200",
+"hn": "48013919",
+"points": 510,
+"words": 2891
+},
+"https://openai.com/index/expanding-on-sycophancy/": {
+"code": "200",
+"hn": "43870819",
+"points": 250,
+"words": 2266
+},
+"https://openai.com/index/harness-engineering/": {
+"code": "200",
+"hn": "48416264",
+"points": 297,
+"words": 3062
+},
+"https://openai.com/index/learning-to-reason-with-llms/": {
+"code": "200",
+"hn": "41523070",
+"points": 1654,
+"words": 1887
+},
+"https://openai.com/index/scaling-kubernetes-to-7500-nodes/": {
+"code": "200",
+"hn": "25907312",
+"points": 240,
+"words": 3649
+},
+"https://openai.com/index/scaling-postgresql/": {
+"code": "200",
+"hn": "46725300",
+"points": 348,
+"words": 2493
+},
+"https://openai.com/index/techniques-for-training-large-neural-networks/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1864
+},
+"https://openai.com/index/unrolling-the-codex-agent-loop/": {
+"code": "200",
+"hn": "46737630",
+"points": 456,
+"words": 3821
+},
+"https://openai.com/index/where-the-goblins-came-from/": {
+"code": "200",
+"hn": "47957688",
+"points": 1072,
+"words": 1160
+},
+"https://openai.com/index/why-language-models-hallucinate/": {
+"code": "200",
+"hn": "45147385",
+"points": 278,
+"words": 1370
+},
+"https://pages.cs.wisc.edu/~remzi/Naur.pdf": {
+"code": "200",
+"hn": "10833278",
+"points": 225,
+"words": 0
+},
+"https://patrickcollison.com/advice": {
+"code": "200",
+"hn": "17462237",
+"points": 217,
+"words": 698
+},
+"https://patrickcollison.com/fast": {
+"code": "200",
+"hn": "21848860",
+"points": 1314,
+"words": 1826
+},
+"https://patrickcollison.com/questions": {
+"code": "200",
+"hn": "18105129",
+"points": 1106,
+"words": 3539
+},
+"https://paulbuchheit.blogspot.com/2010/02/if-your-product-is-great-it-doesnt-need.html": {
+"code": "200",
+"hn": "1111826",
+"points": 265,
+"words": 1059
+},
+"https://pmarchive.com/guide_to_personal_productivity.html": {
+"code": "200",
+"hn": "19357028",
+"points": 145,
+"words": 3705
+},
+"https://pmarchive.com/guide_to_startups_part4.html": {
+"code": "200",
+"hn": "26978933",
+"points": 144,
+"words": 2094
+},
+"https://progressive.org/magazine/letter-nephew/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 3400
+},
+"https://randsinrepose.com/archives/bored-people-quit/": {
+"code": "200",
+"hn": "7618657",
+"points": 159,
+"words": 1900
+},
+"https://research.google/blog/looking-back-at-speculative-decoding/": {
+"code": "200",
+"hn": "43216518",
+"points": 36,
+"words": 2134
+},
+"https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/": {
+"code": "200",
+"hn": "46181231",
+"points": 587,
+"words": 1854
+},
+"https://research.google/blog/transformers-in-music-recommendation/": {
+"code": "200",
+"hn": "41293901",
+"points": 211,
+"words": 1666
+},
+"https://research.google/pubs/machine-learning-the-high-interest-credit-card-of-technical-debt/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 188
+},
+"https://rilkepoetry.com/letters-to-a-young-poet/letter-one/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1254
+},
+"https://s2.q4cdn.com/299287126/files/doc_financials/annual/Shareholderletter97.pdf": {
+"code": "200",
+"hn": "31416309",
+"points": 2,
+"words": 0
+},
+"https://sahillavingia.com/reflecting": {
+"code": "200",
+"hn": "37059594",
+"points": 78,
+"words": 3389
+},
+"https://samwho.dev/load-balancing/": {
+"code": "200",
+"hn": "35588797",
+"points": 1143,
+"words": 2562
+},
+"https://security.apple.com/blog/private-cloud-compute/": {
+"code": "200",
+"hn": "40639606",
+"points": 617,
+"words": 3850
+},
+"https://shopify.engineering/building-production-ready-agentic-systems": {
+"code": "200",
+"hn": "44994031",
+"points": 3,
+"words": 1497
+},
+"https://shopify.engineering/evaluating-search-algorithms": {
+"code": "200",
+"hn": "26664976",
+"points": 107,
+"words": 2702
+},
+"https://simonwillison.net/2023/May/2/prompt-injection-explained/": {
+"code": "200",
+"hn": "35929122",
+"points": 508,
+"words": 2667
+},
+"https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/": {
+"code": "200",
+"hn": "41549649",
+"points": 2115,
+"words": 1498
+},
+"https://simonwillison.net/2025/Dec/18/code-proven-to-work/": {
+"code": "200",
+"hn": "46313297",
+"points": 859,
+"words": 1149
+},
+"https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/": {
+"code": "200",
+"hn": "44289295",
+"points": 7,
+"words": 1639
+},
+"https://sive.rs/hellyeah": {
+"code": "200",
+"hn": "48134533",
+"points": 3,
+"words": 37415
+},
+"https://sive.rs/kimo": {
+"code": "200",
+"hn": "32497780",
+"points": 671,
+"words": 734
+},
+"https://slack.engineering/a-terrible-horrible-no-good-very-bad-day-at-slack/": {
+"code": "200",
+"hn": "23755843",
+"points": 631,
+"words": 1792
+},
+"https://spacecraft.ssl.umd.edu/akins_laws.html": {
+"code": "200",
+"hn": "16996306",
+"points": 558,
+"words": 1224
+},
+"https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 633
+},
+"https://standardebooks.org/ebooks/seneca/dialogues/aubrey-stewart/text/on-the-shortness-of-life": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 10638
+},
+"https://stanmed.stanford.edu/before-i-go/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1507
+},
+"https://stevejobsarchive.com/exhibits/objects-of-our-life": {
+"code": "200",
+"hn": "40995515",
+"points": 284,
+"words": 3346
+},
+"https://stevejobsarchive.com/stories/stay-hungry-stay-foolish": {
+"code": "200",
+"hn": "46971248",
+"points": 44,
+"words": 764
+},
+"https://stripe.com/blog/idempotency": {
+"code": "200",
+"hn": "13707681",
+"points": 280,
+"words": 1445
+},
+"https://stripe.com/blog/rate-limiters": {
+"code": "200",
+"hn": "13997029",
+"points": 351,
+"words": 1940
+},
+"https://stripe.dev/blog/meet-stripes-knowledge-ai-platform": {
+"code": "200",
+"hn": "49815982",
+"points": 189,
+"words": 2157
+},
+"https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents": {
+"code": "200",
+"hn": "47110495",
+"points": 93,
+"words": 1746
+},
+"https://tech.instacart.com/supercharging-discovery-in-search-with-llms-556c585d4720": {
+"code": "403",
+"hn": "41873874",
+"points": 1,
+"words": 0
+},
+"https://terrytao.wordpress.com/career-advice/does-one-have-to-be-a-genius-to-do-maths/": {
+"code": "200",
+"hn": "4370338",
+"points": 113,
+"words": 5776
+},
+"https://theamericanscholar.org/solitude-and-leadership/": {
+"code": "200",
+"hn": "1476425",
+"points": 200,
+"words": 6042
+},
+"https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/": {
+"code": "200",
+"hn": "45200925",
+"points": 345,
+"words": 6072
+},
+"https://thinkingmachines.ai/blog/lora/": {
+"code": "200",
+"hn": "45416706",
+"points": 184,
+"words": 7033
+},
+"https://transformer-circuits.pub/2021/framework/index.html": {
+"code": "200",
+"hn": "49672365",
+"points": 107,
+"words": 19428
+},
+"https://vangoghletters.org/vg/letters/let464/letter.html": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1
+},
+"https://vickiboykis.com/2026/06/15/running-local-models-is-good-now/": {
+"code": "200",
+"hn": "48555993",
+"points": 1596,
+"words": 1443
+},
+"https://vickiboykis.com/what_are_embeddings/": {
+"code": "200",
+"hn": "36469910",
+"points": 257,
+"words": 670
+},
+"https://waitbutwhy.com/2014/06/taming-mammoth-let-peoples-opinions-run-life.html": {
+"code": "200",
+"hn": "25564524",
+"points": 14,
+"words": 4290
+},
+"https://waitbutwhy.com/2015/12/the-tail-end.html": {
+"code": "200",
+"hn": "28239424",
+"points": 64,
+"words": 1181
+},
+"https://waitbutwhy.com/2018/04/picking-career.html": {
+"code": "200",
+"hn": "16831623",
+"points": 39,
+"words": 15998
+},
+"https://web.mit.edu/jmorzins/www/C-H-speech.html": {
+"code": "200",
+"hn": "38751452",
+"points": 195,
+"words": 2959
+},
+"https://worrydream.com/LearnableProgramming/": {
+"code": "200",
+"hn": "4577133",
+"points": 1080,
+"words": 9679
+},
+"https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1854
+},
+"https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders": {
+"code": "200",
+"hn": "26819523",
+"points": 131,
+"words": 5667
+},
+"https://www.aerogrammestudio.com/2013/03/07/pixars-22-rules-of-storytelling/": {
+"code": "200",
+"hn": "16563264",
+"points": 513,
+"words": 527
+},
+"https://www.africa.upenn.edu/Articles_Gen/Letter_Birmingham.html": {
+"code": "200",
+"hn": "46683205",
+"points": 481,
+"words": 6955
+},
+"https://www.allthingsdistributed.com/2023/07/building-and-operating-a-pretty-big-storage-system.html": {
+"code": "200",
+"hn": "36894932",
+"points": 804,
+"words": 6316
+},
+"https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues": {
+"code": "200",
+"hn": "45281139",
+"points": 381,
+"words": 2093
+},
+"https://www.anthropic.com/engineering/advanced-tool-use": {
+"code": "200",
+"hn": "46038047",
+"points": 673,
+"words": 3230
+},
+"https://www.anthropic.com/engineering/april-23-postmortem": {
+"code": "200",
+"hn": "47878905",
+"points": 942,
+"words": 1713
+},
+"https://www.anthropic.com/engineering/building-c-compiler": {
+"code": "200",
+"hn": "46903616",
+"points": 735,
+"words": 2455
+},
+"https://www.anthropic.com/engineering/building-effective-agents": {
+"code": "200",
+"hn": "44301809",
+"points": 543,
+"words": 2733
+},
+"https://www.anthropic.com/engineering/code-execution-with-mcp": {
+"code": "200",
+"hn": "45818300",
+"points": 39,
+"words": 1957
+},
+"https://www.anthropic.com/engineering/contextual-retrieval": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2328
+},
+"https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents": {
+"code": "200",
+"hn": "46557448",
+"points": 5,
+"words": 5980
+},
+"https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents": {
+"code": "200",
+"hn": "45418251",
+"points": 148,
+"words": 3121
+},
+"https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents": {
+"code": "200",
+"hn": "46081704",
+"points": 125,
+"words": 2122
+},
+"https://www.anthropic.com/engineering/how-we-contain-claude": {
+"code": "200",
+"hn": "48392082",
+"points": 230,
+"words": 4317
+},
+"https://www.anthropic.com/engineering/multi-agent-research-system": {
+"code": "200",
+"hn": "47903393",
+"points": 3,
+"words": 3777
+},
+"https://www.anthropic.com/engineering/writing-tools-for-agents": {
+"code": "200",
+"hn": "45215755",
+"points": 3,
+"words": 3257
+},
+"https://www.anthropic.com/research/small-samples-poison": {
+"code": "200",
+"hn": "45529587",
+"points": 1202,
+"words": 2030
+},
+"https://www.anthropic.com/research/tracing-thoughts-language-model": {
+"code": "200",
+"hn": "43495617",
+"points": 1072,
+"words": 3176
+},
+"https://www.berkshirehathaway.com/letters/letters.html": {
+"code": "200",
+"hn": "278916",
+"points": 9,
+"words": 130
+},
+"https://www.berkshirehathaway.com/news/nov1025.pdf": {
+"code": "200",
+"hn": "45882837",
+"points": 399,
+"words": 0
+},
+"https://www.berkshirehathaway.com/ownman.pdf": {
+"code": "200",
+"hn": "21827152",
+"points": 21,
+"words": 0
+},
+"https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html": {
+"code": "200",
+"hn": "44294905",
+"points": 135,
+"words": 6861
+},
+"https://www.cs.virginia.edu/~robins/YouAndYourResearch.html": {
+"code": "200",
+"hn": "35776480",
+"points": 186,
+"words": 14454
+},
+"https://www.databricks.com/blog/managing-ai-coding-costs-scale": {
+"code": "200",
+"hn": "49214468",
+"points": 317,
+"words": 2716
+},
+"https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/": {
+"code": "200",
+"hn": "39706968",
+"points": 568,
+"words": 4224
+},
+"https://www.folklore.org/Negative_2000_Lines_Of_Code.html": {
+"code": "200",
+"hn": "44381252",
+"points": 542,
+"words": 553
+},
+"https://www.folklore.org/Saving_Lives.html": {
+"code": "200",
+"hn": "46392538",
+"points": 80,
+"words": 735
+},
+"https://www.henrikkarlsson.xyz/p/attention": {
+"code": "200",
+"hn": "45126503",
+"points": 773,
+"words": 3465
+},
+"https://www.henrikkarlsson.xyz/p/search-query": {
+"code": "200",
+"hn": "38137377",
+"points": 255,
+"words": 3603
+},
+"https://www.henrikkarlsson.xyz/p/unfolding": {
+"code": "200",
+"hn": "41166774",
+"points": 133,
+"words": 3120
+},
+"https://www.jofreeman.com/joreen/tyranny.htm": {
+"code": "200",
+"hn": "42793483",
+"points": 387,
+"words": 6655
+},
+"https://www.justice.gov/sites/default/files/atr/legacy/2006/03/03/20.pdf": {
+"code": "200",
+"hn": "34124348",
+"points": 1,
+"words": 0
+},
+"https://www.kalzumeus.com/2011/10/28/dont-call-yourself-a-programmer/": {
+"code": "206",
+"hn": "3170766",
+"points": 1021,
+"words": 0
+},
+"https://www.kalzumeus.com/2012/01/23/salary-negotiation/": {
+"code": "206",
+"hn": "3501366",
+"points": 596,
+"words": 0
+},
+"https://www.latent.space/p/ai-engineer": {
+"code": "200",
+"hn": "36538423",
+"points": 219,
+"words": 2550
+},
+"https://www.lewissociety.org/innerring/": {
+"code": "200",
+"hn": "38696764",
+"points": 184,
+"words": 3779
+},
+"https://www.linkedin.com/blog/engineering/ai/where-agents-meet-the-browser-building-a-browser-native-agent": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 3834
+},
+"https://www.linkedin.com/blog/engineering/generative-ai/musings-on-building-a-generative-ai-product": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2652
+},
+"https://www.linkedin.com/blog/engineering/search/reimagining-linkedins-search-stack": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 3643
+},
+"https://www.newyorker.com/magazine/2017/06/05/the-work-you-do-the-person-you-are": {
+"code": "200",
+"hn": "27694872",
+"points": 4,
+"words": 774
+},
+"https://www.newyorker.com/magazine/2018/12/10/the-friendship-that-made-google-huge": {
+"code": "200",
+"hn": "18588697",
+"points": 532,
+"words": 6657
+},
+"https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 3046
+},
+"https://www.nobelprize.org/prizes/literature/2016/dylan/lecture/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 4265
+},
+"https://www.notion.com/blog/sharding-postgres-at-notion": {
+"code": "200",
+"hn": "28776786",
+"points": 471,
+"words": 2531
+},
+"https://www.nytimes.com/2015/02/19/opinion/oliver-sacks-on-learning-he-has-terminal-cancer.html": {
+"code": "403",
+"hn": "9073504",
+"points": 625,
+"words": 0
+},
+"https://www.oaktreecapital.com/docs/default-source/memos/2006-09-07-dare-to-be-great.pdf": {
+"code": "200",
+"hn": "44146998",
+"points": 3,
+"words": 0
+},
+"https://www.openculture.com/2014/01/leonardo-da-vincis-handwritten-resume-1482.html": {
+"code": "200",
+"hn": "7102356",
+"points": 2,
+"words": 2688
+},
+"https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/": {
+"code": "200",
+"hn": "34277254",
+"points": 121,
+"words": 5689
+},
+"https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/": {
+"code": "200",
+"hn": "47884768",
+"points": 298,
+"words": 2809
+},
+"https://www.paulgraham.com/brandage.html": {
+"code": "200",
+"hn": "47264756",
+"points": 498,
+"words": 7731
+},
+"https://www.paulgraham.com/cities.html": {
+"code": "200",
+"hn": "7083151",
+"points": 185,
+"words": 3664
+},
+"https://www.paulgraham.com/ds.html": {
+"code": "200",
+"hn": "6041765",
+"points": 1275,
+"words": 4424
+},
+"https://www.paulgraham.com/early.html": {
+"code": "200",
+"hn": "24836090",
+"points": 577,
+"words": 2542
+},
+"https://www.paulgraham.com/foundermode.html": {
+"code": "200",
+"hn": "41415023",
+"points": 1330,
+"words": 1259
+},
+"https://www.paulgraham.com/genius.html": {
+"code": "200",
+"hn": "21613357",
+"points": 1164,
+"words": 2648
+},
+"https://www.paulgraham.com/greatwork.html": {
+"code": "200",
+"hn": "36550615",
+"points": 1008,
+"words": 11947
+},
+"https://www.paulgraham.com/hs.html": {
+"code": "200",
+"hn": "536485",
+"points": 54,
+"words": 5086
+},
+"https://www.paulgraham.com/hwh.html": {
+"code": "200",
+"hn": "27675603",
+"points": 1223,
+"words": 3360
+},
+"https://www.paulgraham.com/lesson.html": {
+"code": "200",
+"hn": "21729619",
+"points": 1333,
+"words": 4057
+},
+"https://www.paulgraham.com/love.html": {
+"code": "200",
+"hn": "714816",
+"points": 59,
+"words": 4753
+},
+"https://www.paulgraham.com/makersschedule.html": {
+"code": "200",
+"hn": "16922147",
+"points": 383,
+"words": 1183
+},
+"https://www.paulgraham.com/mean.html": {
+"code": "200",
+"hn": "8673760",
+"points": 489,
+"words": 1165
+},
+"https://www.paulgraham.com/noob.html": {
+"code": "200",
+"hn": "22180374",
+"points": 602,
+"words": 393
+},
+"https://www.paulgraham.com/own.html": {
+"code": "200",
+"hn": "27433040",
+"points": 723,
+"words": 2537
+},
+"https://www.paulgraham.com/persistence.html": {
+"code": "200",
+"hn": "40907155",
+"points": 557,
+"words": 1966
+},
+"https://www.paulgraham.com/say.html": {
+"code": "200",
+"hn": "21229032",
+"points": 241,
+"words": 5588
+},
+"https://www.paulgraham.com/schlep.html": {
+"code": "200",
+"hn": "3465521",
+"points": 604,
+"words": 856
+},
+"https://www.paulgraham.com/startupideas.html": {
+"code": "200",
+"hn": "4806852",
+"points": 914,
+"words": 7299
+},
+"https://www.paulgraham.com/superlinear.html": {
+"code": "200",
+"hn": "37919949",
+"points": 237,
+"words": 4313
+},
+"https://www.paulgraham.com/talk.html": {
+"code": "200",
+"hn": "10448445",
+"points": 647,
+"words": 718
+},
+"https://www.paulgraham.com/taste.html": {
+"code": "200",
+"hn": "9641377",
+"points": 70,
+"words": 4359
+},
+"https://www.paulgraham.com/think.html": {
+"code": "200",
+"hn": "25227651",
+"points": 1090,
+"words": 3498
+},
+"https://www.paulgraham.com/top.html": {
+"code": "200",
+"hn": "1536356",
+"points": 650,
+"words": 1192
+},
+"https://www.paulgraham.com/useful.html": {
+"code": "200",
+"hn": "22381861",
+"points": 821,
+"words": 2877
+},
+"https://www.paulgraham.com/vb.html": {
+"code": "200",
+"hn": "10917446",
+"points": 970,
+"words": 1695
+},
+"https://www.paulgraham.com/worked.html": {
+"code": "200",
+"hn": "26155350",
+"points": 986,
+"words": 13903
+},
+"https://www.pbs.org/johngardner/sections/writings_speech_1.html": {
+"code": "200",
+"hn": "521223",
+"points": 46,
+"words": 4176
+},
+"https://www.presidency.ucsb.edu/documents/address-the-sorbonne-paris-france-citizenship-republic": {
+"code": "403",
+"hn": null,
+"points": 0,
+"words": 0
+},
+"https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 743
+},
+"https://www.rice.edu/jfk-speech": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2279
+},
+"https://www.technologyreview.com/2014/10/20/169899/isaac-asimov-asks-how-do-people-get-new-ideas/": {
+"code": "200",
+"hn": "28441767",
+"points": 5,
+"words": 2188
+},
+"https://www.tesla.com/blog/secret-tesla-motors-master-plan-just-between-you-and-me": {
+"code": "403",
+"hn": "20340768",
+"points": 4,
+"words": 0
+},
+"https://www.theguardian.com/lifeandstyle/2020/sep/04/oliver-burkemans-last-column-the-eight-secrets-to-a-fairly-fulfilled-life": {
+"code": "200",
+"hn": "31468956",
+"points": 18,
+"words": 1743
+},
+"https://www.themarginalian.org/2012/02/07/david-ogilvy-on-writing/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1410
+},
+"https://www.themarginalian.org/2012/08/10/10-rules-for-students-and-teachers-john-cage-corita-kent/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1578
+},
+"https://www.themarginalian.org/2013/10/23/7-lessons-from-7-years/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2317
+},
+"https://www.themarginalian.org/2015/10/02/martha-graham-creativity-divine-dissatisfaction/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1607
+},
+"https://www.themarginalian.org/2016/09/09/do-sol-lewitt-eva-hesse-letter/": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 2479
+},
+"https://www.themarginalian.org/2017/10/17/richard-feynman-arline-letter/": {
+"code": "200",
+"hn": "40521963",
+"points": 450,
+"words": 3726
+},
+"https://www.theredhandfiles.com/chat-gpt-what-do-you-think/": {
+"code": "200",
+"hn": "34404396",
+"points": 87,
+"words": 967
+},
+"https://www.uber.com/blog/genie-ubers-gen-ai-on-call-copilot/": {
+"code": "406",
+"hn": "41873478",
+"points": 2,
+"words": 0
+},
+"https://www.uber.com/blog/michelangelo-machine-learning-platform/": {
+"code": "406",
+"hn": "15180608",
+"points": 268,
+"words": 0
+},
+"https://www.ursulakleguin.com/lefthand-mills-college": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 1381
+},
+"https://www.vitsoe.com/us/about/good-design": {
+"code": "200",
+"hn": "5550412",
+"points": 68,
+"words": 897
+},
+"https://www.vogue.com/article/joan-didion-self-respect-essay-1961": {
+"code": "200",
+"hn": "30119891",
+"points": 67,
+"words": 1940
+},
+"https://www.vulture.com/2018/11/jerry-saltz-how-to-be-an-artist.html": {
+"code": "200",
+"hn": "29783408",
+"points": 2,
+"words": 6762
+},
+"https://www.w3.org/History/1945/vbush/vbush-all.shtml": {
+"code": "200",
+"hn": null,
+"points": 0,
+"words": 8172
+},
+"https://www.wellesley.edu/events/commencement/archives/1996commencement": {
+"code": "403",
+"hn": null,
+"points": 0,
+"words": 0
+},
+"https://www.wired.com/2012/02/zuck-letter/": {
+"code": "200",
+"hn": "12323378",
+"points": 1,
+"words": 2217
+},
+"https://www8.gsb.columbia.edu/sites/valueinvesting/files/files/Buffett1984.pdf": {
+"code": "403",
+"hn": "37592546",
+"points": 2,
+"words": 0
+}
+}

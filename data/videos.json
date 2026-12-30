@@ -1,0 +1,368 @@
+[
+{
+"id":"zduSFxRajkE",
+"t":"Let's build the GPT Tokenizer",
+"by":"Andrej Karpathy",
+"tags":[
+"tokens"
+],
+"note":"He writes a full tokenizer from an empty file. You will see why many strange model errors start here."
+},
+{
+"id":"fNk_zzaMoSs",
+"t":"Vectors: Essence of Linear Algebra, Chapter 1",
+"by":"3Blue1Brown",
+"tags":[
+"vectors"
+],
+"note":"If math makes you nervous, start with this video. It shows vectors as arrows that move."
+},
+{
+"id":"aircAruvnKk",
+"t":"But What Is a Neural Network?",
+"by":"3Blue1Brown",
+"tags":[
+"learning"
+],
+"note":"This is the best first video on neural networks. It uses pictures of written numbers."
+},
+{
+"id":"IHZwWFHWa-w",
+"t":"Gradient Descent, How Neural Networks Learn",
+"by":"3Blue1Brown",
+"tags":[
+"learning"
+],
+"note":"See the loss as a landscape. Training is a walk down the hill."
+},
+{
+"id":"Ilg3gGewQ5U",
+"t":"Backpropagation, Intuitively",
+"by":"3Blue1Brown",
+"tags":[
+"learning"
+],
+"note":"He explains how one example changes each weight, without difficult math."
+},
+{
+"id":"VMj-3S1tku0",
+"t":"The Spelled-Out Intro to Neural Networks and Backpropagation",
+"by":"Andrej Karpathy",
+"tags":[
+"learning"
+],
+"note":"Build a small training engine in pure Python. After this video, PyTorch has no more secrets."
+},
+{
+"id":"PaCmpygFfXo",
+"t":"The Spelled-Out Intro to Language Modeling: Building Makemore",
+"by":"Andrej Karpathy",
+"tags":[
+"next-token"
+],
+"note":"He makes a model that writes names. First he counts, then he trains the same thing."
+},
+{
+"id":"LPZh9BOjkQs",
+"t":"Large Language Models Explained Briefly",
+"by":"3Blue1Brown",
+"tags":[
+"next-token"
+],
+"note":"This is the short version. Send it to a person who asks what you study."
+},
+{
+"id":"wjZofJX0v4M",
+"t":"Transformers, the Tech Behind LLMs",
+"by":"3Blue1Brown",
+"tags":[
+"attention"
+],
+"note":"Follow a sentence through GPT, with excellent animations."
+},
+{
+"id":"eMlx5fFNoYc",
+"t":"Attention in Transformers, Step by Step",
+"by":"3Blue1Brown",
+"tags":[
+"attention"
+],
+"note":"Watch this after you do the attention unit by hand. The two together make it permanent."
+},
+{
+"id":"9-Jl0dxWQs8",
+"t":"How Might LLMs Store Facts",
+"by":"3Blue1Brown",
+"tags":[
+"attention"
+],
+"note":"Where does the model keep the fact that a player plays basketball? This video looks inside."
+},
+{
+"id":"kCc8FmEb1nY",
+"t":"Let's Build GPT: From Scratch, in Code",
+"by":"Andrej Karpathy",
+"tags":[
+"attention"
+],
+"note":"This is the most famous video in the field. Type each line with him, and do not only watch."
+},
+{
+"id":"bCz4OMemCcA",
+"t":"Attention Is All You Need: Model Explanation",
+"by":"Umar Jamil",
+"tags":[
+"attention"
+],
+"note":"He goes through the original paper with drawings and math."
+},
+{
+"id":"l8pRSuU81PU",
+"t":"Let's Reproduce GPT-2 (124M)",
+"by":"Andrej Karpathy",
+"tags":[
+"training",
+"attention"
+],
+"note":"This is the large next step. He trains a real model and makes it fast."
+},
+{
+"id":"quh7z1q7-uc",
+"t":"Building LLMs from the Ground Up: A 3-Hour Coding Workshop",
+"by":"Sebastian Raschka",
+"tags":[
+"attention",
+"training"
+],
+"note":"He goes from data to a tuned model in one workshop."
+},
+{
+"id":"7xTGNNLPyMI",
+"t":"Deep Dive into LLMs Like ChatGPT",
+"by":"Andrej Karpathy",
+"tags":[
+"training"
+],
+"note":"He explains the full life of a chat model, from internet text to rewards. You need no math."
+},
+{
+"id":"9vM4p9NN0Ts",
+"t":"Stanford CS229: Building Large Language Models",
+"by":"Yann Dubois, Stanford",
+"tags":[
+"training"
+],
+"note":"This lecture speaks about the parts that matter in practice: data, evaluation, and systems."
+},
+{
+"id":"SQ3fZ1sAqXI",
+"t":"Stanford CS336: Language Modeling from Scratch, Lecture 1",
+"by":"Stanford Online",
+"tags":[
+"training",
+"tokens"
+],
+"note":"This is the start of a full university course. It is difficult, and it is free."
+},
+{
+"id":"PXWYUTMt-AU",
+"t":"LoRA Explained Visually, with PyTorch Code",
+"by":"Umar Jamil",
+"tags":[
+"training"
+],
+"note":"He explains the idea and then writes it without a library."
+},
+{
+"id":"2MBJOuVq380",
+"t":"Reinforcement Learning from Human Feedback",
+"by":"Hugging Face",
+"tags":[
+"training"
+],
+"note":"Learn how human choices become a reward for the model."
+},
+{
+"id":"bAWV_yrqx4w",
+"t":"GRPO Explained: DeepSeekMath",
+"by":"Yannic Kilcher",
+"tags":[
+"training"
+],
+"note":"GRPO is the method behind many reasoning models. He reads the paper with you."
+},
+{
+"id":"Mn_9W1nCFLo",
+"t":"LLaMA Explained: KV Cache, Rotary Embeddings, and More",
+"by":"Umar Jamil",
+"tags":[
+"inference",
+"attention"
+],
+"note":"He explains each part that changed after the first transformer."
+},
+{
+"id":"5ZlavKF_98U",
+"t":"Fast LLM Serving with vLLM and PagedAttention",
+"by":"Anyscale",
+"tags":[
+"inference"
+],
+"note":"The makers of vLLM explain how they got more users on one GPU."
+},
+{
+"id":"S-8yr_RibJ4",
+"t":"Speculative Decoding: When Two LLMs Are Faster than One",
+"by":"Efficient NLP",
+"tags":[
+"inference"
+],
+"note":"This short video shows why two models can be faster than one."
+},
+{
+"id":"h9Z4oGN89MU",
+"t":"How Do Graphics Cards Work?",
+"by":"Branch Education",
+"tags":[
+"inference"
+],
+"note":"Look inside a GPU with 3D animation. It makes the word 'parallel' clear."
+},
+{
+"id":"sVcwVQRHIc8",
+"t":"Learn RAG from Scratch",
+"by":"freeCodeCamp, LangChain",
+"tags":[
+"retrieval"
+],
+"note":"This is a full course on retrieval in one video, with code."
+},
+{
+"id":"BsWxPI9UM4c",
+"t":"Why AI Evals Are the Hottest New Skill",
+"by":"Hamel Husain and Shreya Shankar",
+"tags":[
+"evals"
+],
+"note":"They do a real error analysis on the screen. Copy their method."
+},
+{
+"id":"D7_ipDqhtwk",
+"t":"How We Build Effective Agents",
+"by":"Barry Zhang, Anthropic",
+"tags":[
+"agents"
+],
+"note":"He gives three rules in 15 minutes. The first rule: do not build agents for everything."
+},
+{
+"id":"LP5OCa20Zpg",
+"t":"Tips for Building AI Agents",
+"by":"Anthropic",
+"tags":[
+"agents"
+],
+"note":"The authors of the famous guide discuss what they learned after it."
+},
+{
+"id":"kQmXtrmQ5Zg",
+"t":"Building Agents with Model Context Protocol",
+"by":"Mahesh Murag, Anthropic",
+"tags":[
+"agents"
+],
+"note":"This is a full workshop on MCP from a person who works on it."
+},
+{
+"id":"ysPbXH0LpIE",
+"t":"Prompting 101",
+"by":"Anthropic",
+"tags":[
+"context"
+],
+"note":"Two engineers make one prompt better, step by step, on a real task."
+},
+{
+"id":"EWvNQjAaOHw",
+"t":"How I Use LLMs",
+"by":"Andrej Karpathy",
+"tags":[
+"context"
+],
+"note":"See how an expert uses these tools each day."
+},
+{
+"id":"jkrNMKz9pWU",
+"t":"A Hackers' Guide to Language Models",
+"by":"Jeremy Howard",
+"tags":[
+"next-token",
+"training"
+],
+"note":"He uses code to show what models can do and cannot do."
+},
+{
+"id":"2vlCqD6igVA",
+"t":"Improving Recommendation Systems and Search in the Age of LLMs",
+"by":"Eugene Yan",
+"tags":[
+"systems"
+],
+"note":"He gives a fast summary of what large companies do now."
+},
+{
+"id":"LCEmiRjPEtQ",
+"t":"Software Is Changing (Again)",
+"by":"Andrej Karpathy",
+"tags":[
+"agents",
+"systems"
+],
+"note":"He says that we now program computers in English. It is one of the most discussed talks of 2025."
+},
+{
+"id":"OFS90-FX6pg",
+"t":"The 35 Year History of ChatGPT",
+"by":"Art of the Problem",
+"tags":[
+"next-token"
+],
+"note":"Learn where the idea of next-token prediction came from."
+},
+{
+"id":"SxdOUGdseq4",
+"t":"Simple Made Easy",
+"by":"Rich Hickey",
+"tags":[
+"production"
+],
+"note":"Simple and easy are not the same. This talk will change how you design software."
+},
+{
+"id":"PUv66718DII",
+"t":"Inventing on Principle",
+"by":"Bret Victor",
+"tags":[
+"craft"
+],
+"note":"Find a principle, and give your work to it. The demos in this talk are still ahead of our tools."
+},
+{
+"id":"UF8uR6Z6KLc",
+"t":"Stanford Commencement Address, 2005",
+"by":"Steve Jobs",
+"tags":[
+"craft"
+],
+"note":"Watch the speech after you read it. It takes 15 minutes."
+},
+{
+"id":"a1zDuOPkMSw",
+"t":"You and Your Research",
+"by":"Richard Hamming",
+"tags":[
+"craft"
+],
+"note":"He asks why you do not work on the important problems."
+}
+]
