@@ -1,6 +1,6 @@
 ---
 name: update-topple
-description: Check and update Topple, the 3D domino course on AI engineering on GitHub: dead links, old facts, code tests, new engineering posts. Use for "check Topple", "update the course", "update both sites", or an error in a unit.
+description: Check and update Topple, the 3D domino course on AI engineering on GitHub. It covers dead links, old facts, code tests and new engineering posts. Use for "check Topple", "update the course", "update both sites", or an error in a unit.
 ---
 
 # Update Topple
