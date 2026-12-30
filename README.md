@@ -89,7 +89,7 @@ GitHub runs `.github/workflows/refresh.yml` each day. It collects new posts from
 
 ## Read more
 
-[Old News](https://sudhanshumukherjeexx.github.io/old-news/) is the library of this project. It has more than 800 essays, memos, letters, and blog posts that are free to read.
+[Take Five](https://sudhanshumukherjeexx.github.io/old-news/) is the library of this project. It gives you five good things to read, from a vault of more than 800 free essays, memos, letters, and blog posts.
 
 ## Credits
 

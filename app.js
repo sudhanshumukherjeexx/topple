@@ -74,7 +74,7 @@ app.addEventListener('click', e => {
 });
 
 /* ---------- the domino chain ---------- */
-const root = document.documentElement, calm = matchMedia('(prefers-reduced-motion:reduce)').matches, LIBRARY = window.LIBRARY_URL || '../old-news/';
+const root = document.documentElement, calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let LIBRARY = window.LIBRARY_URL || '../old-news/';
 const can3D = () => { if (st.flat.on || calm || navigator.connection?.saveData) return false; try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } };
 /* [name, colour of the page, 1 = light title, what the machine shows] */
 const STOPS = [
@@ -118,7 +118,7 @@ function home(){
   app.innerHTML = `<div id="ride">${STOPS.map(([id, c, l, text], i) => { const u = D.course.find(x => x.id === id), pic = flat ? `<img src="img/${id}.webp" alt="" width="620" height="500" ${i > 1 ? 'loading="lazy"' : ''}>` : '';
     const shell = (h, top, b) => `<section class="stop ${l ? 'pale' : ''}" id="s-${id}" data-i="${i}" ${flat ? `style="background:${c}"` : ''}><div class="col">${h}${pic}<div class="tile"><div class="cap">${top}</div>${b}</div></div></section>`;
     if (!i) return shell('<h1><span>How AI</span> thinks</h1>', `${domino(1)}<b>A free course</b>`, `<p>One word pushes the next, like a line of dominoes. See the 14 parts of a language model. Then build each part yourself.</p><p class="acts"><a class="btn full" href="#${n.id}">${done ? 'Continue' : 'Start'}: ${esc(NAMES[n.id])}</a><a class="btn" href="#course">See all units</a></p>`);
-    if (i === last) return shell('<h2>Never stop</h2>', `${domino(12)}<b>The library</b>`, `<p>Old News has more than 800 essays, memos, letters, and blog posts. All are free to read. Each day has a new front page.</p><p class="acts"><a class="btn full" href="${LIBRARY}" ${IN_CLAUDE ? 'target="_blank" rel="noopener"' : ''}>Open Old News</a><a class="btn" href="#blogs">Engineering blogs</a></p>`);
+    if (i === last) return shell('<h2>Never stop</h2>', `${domino(12)}<b>The library</b>`, `<p>Take Five gives you five good things to read. They come from more than 800 free essays, memos, letters, and blog posts.</p><p class="acts"><a class="btn full" data-lib href="${LIBRARY}" ${IN_CLAUDE ? 'target="_blank" rel="noopener"' : ''}>Open Take Five</a><a class="btn" href="#blogs">Engineering blogs</a></p>`);
     const play = id === 'tokens' ? `<form class="try" data-try><input id="mine" maxlength="160" autocomplete="off" aria-label="Your sentence" value="${esc(D.start.text)}"><button class="btn">Cut it</button></form>` : id === 'next-token' ? `<p class="story" aria-live="polite"><span id="story"></span></p>` : '';
     return shell(`<h2>${NAMES[id]}</h2>`, `${domino(i)}<b>Unit ${i} of ${total}</b>${lit(u) ? '<span>Complete</span>' : ''}`, `<p>${text}</p>${play}<p class="acts"><a class="btn full" href="#${id}">${lit(u) ? 'Open again' : 'Open this unit'}</a>${id === 'next-token' ? '<button class="btn" data-word="1">Add one token</button><button class="btn" data-word="24">Write more</button>' : ''}</p>`); }).join('')}</div>
     <nav id="rail" aria-label="Parts">${STOPS.map(([id], i) => `<a href="#" data-go="${i}" aria-label="${NAME(i)}" title="${NAME(i)}" class="${D.course.some(u => u.id === id && lit(u)) ? 'lit' : ''}"></a>`).join('')}</nav>`;
@@ -266,6 +266,7 @@ function show(){
   if (!first) { scrollTo(0, 0); const t = $('h1', app); t.tabIndex = -1; t.focus({preventScroll:true}); } first = false;
 }
 { const l = $('#lib'); l.href = LIBRARY; if (IN_CLAUDE) { l.target = '_blank'; l.rel = 'noopener'; } }
+if (!window.LIBRARY_URL && !IN_CLAUDE) fetch('../take-five/data/fresh.json', {method:'HEAD'}).then(r => { if (!r.ok) return; LIBRARY = '../take-five/'; document.querySelectorAll('#lib,[data-lib]').forEach(a => a.href = LIBRARY); }).catch(() => {});   // the library can be at its new address or at its old one
 Promise.all(['course', 'blogs', 'videos', 'fresh', 'start'].map(f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); }).then(j => D[f] = j)))
   .then(() => { route(); addEventListener('hashchange', route); })
   .catch(() => { app.innerHTML = '<div class="band"><div class="in"><h1>The page did not load</h1><p>Check your connection, and load the page again. If you opened this file on your computer, start a small server first: <code>python3 -m http.server</code></p></div></div>'; });
