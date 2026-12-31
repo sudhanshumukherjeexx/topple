@@ -75,7 +75,7 @@ app.addEventListener('click', e => {
 });
 
 /* ---------- the domino chain ---------- */
-const root = document.documentElement, calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let LIBRARY = window.LIBRARY_URL || '../old-news/';
+const root = document.documentElement, calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let LIBRARY = window.LIBRARY_URL || '../take-five/';
 const can3D = () => { if (st.flat.on || calm || navigator.connection?.saveData) return false; try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } };
 /* [name, colour of the page, 1 = light title, what the machine shows] */
 const STOPS = [
@@ -267,7 +267,6 @@ function show(){
   if (!first) { scrollTo(0, 0); const t = $('h1', app); t.tabIndex = -1; t.focus({preventScroll:true}); } first = false;
 }
 { const l = $('#lib'); l.href = LIBRARY; if (IN_CLAUDE) { l.target = '_blank'; l.rel = 'noopener'; } }
-if (!window.LIBRARY_URL && !IN_CLAUDE) fetch('../take-five/data/fresh.json', {method:'HEAD'}).then(r => { if (!r.ok) return; LIBRARY = '../take-five/'; document.querySelectorAll('#lib,[data-lib]').forEach(a => a.href = LIBRARY); }).catch(() => {});   // the library can be at its new address or at its old one
 Promise.all(['course', 'blogs', 'videos', 'fresh', 'start'].map(f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); }).then(j => D[f] = j)))
   .then(() => { route(); addEventListener('hashchange', route); })
   .catch(() => { app.innerHTML = '<div class="band"><div class="in"><h1>The page did not load</h1><p>Check your connection, and load the page again. If you opened this file on your computer, start a small server first: <code>python3 -m http.server</code></p></div></div>'; });
