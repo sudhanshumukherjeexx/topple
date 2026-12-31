@@ -1,11 +1,41 @@
 {
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "blogs": 33,
 "posts": [
+{
+"by": "Sebastian Raschka",
+"t": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+"url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+"d": "2026-12-31"
+},
+{
+"by": "AWS",
+"t": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+"d": "2026-12-31"
+},
+{
+"by": "AWS",
+"t": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+"d": "2026-12-31"
+},
+{
+"by": "Latent Space",
+"t": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+"url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+"d": "2026-12-30"
+},
 {
 "by": "GitHub",
 "t": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
 "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+"d": "2026-12-30"
+},
+{
+"by": "AWS",
+"t": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+"url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
 "d": "2026-12-30"
 },
 {
@@ -72,24 +102,6 @@
 "by": "GitHub",
 "t": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
 "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-"d": "2026-12-28"
-},
-{
-"by": "AWS",
-"t": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-"url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-"d": "2026-12-28"
-},
-{
-"by": "AWS",
-"t": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-"url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-"d": "2026-12-28"
-},
-{
-"by": "AWS",
-"t": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-"url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
 "d": "2026-12-28"
 },
 {
@@ -282,12 +294,6 @@
 "by": "OpenAI",
 "t": "How we built Intelligent UI in ChatGPT",
 "url": "https://openai.com/index/how-we-built-intelligent-ui",
-"d": "2026-12-18"
-},
-{
-"by": "Latent Space",
-"t": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-"url": "https://latent.space/p/databricks-unity-ontology/",
 "d": "2026-12-18"
 },
 {
@@ -817,12 +823,6 @@
 "t": "How To Use Decision Models for Evals",
 "url": "https://hamel.dev/blog/posts/decision-model-evals/",
 "d": "2026-10-20"
-},
-{
-"by": "Spotify",
-"t": "Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM",
-"url": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm/",
-"d": "2026-10-16"
 }
 ]
 }
