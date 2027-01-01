@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "blogs": 33,
 "posts": [
 {
@@ -9,21 +9,15 @@
 "d": "2026-12-31"
 },
 {
-"by": "AWS",
-"t": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
-"url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
-"d": "2026-12-31"
-},
-{
-"by": "AWS",
-"t": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
-"url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
-"d": "2026-12-31"
-},
-{
 "by": "Latent Space",
 "t": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
 "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+"d": "2026-12-30"
+},
+{
+"by": "Hugging Face",
+"t": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+"url": "https://huggingface.co/blog/agentic-resource-discovery",
 "d": "2026-12-30"
 },
 {
@@ -102,6 +96,18 @@
 "by": "GitHub",
 "t": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
 "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+"d": "2026-12-28"
+},
+{
+"by": "AWS",
+"t": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+"url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+"d": "2026-12-28"
+},
+{
+"by": "AWS",
+"t": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+"url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
 "d": "2026-12-28"
 },
 {
@@ -432,12 +438,6 @@
 "by": "Netflix",
 "t": "How Netflix Sees Inside GenAI Requests",
 "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
-"d": "2026-12-15"
-},
-{
-"by": "Hugging Face",
-"t": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-"url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
 "d": "2026-12-15"
 },
 {
